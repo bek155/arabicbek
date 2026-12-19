@@ -37,9 +37,14 @@ for char, name in re.findall(r'\["([' + AR + r']+)", "([' + AR + r']+)", ', sour
     if len(char) == 1:
         aliases[normalize(char)] = normalize(name)
 # Keep exact original phrase keys; use named letters for isolated unvocalized letters.
+aliases.update({
+    "ـَ": "فَتْحَةٌ", "ـِ": "كَسْرَةٌ", "ـُ": "ضَمَّةٌ", "ـْ": "سُكُونٌ",
+    "ـّ": "شَدَّةٌ", "ـً": "بًا", "ـٍ": "بٍ", "ـٌ": "بٌ", "ـً ـٍ ـٌ": "تَنْوِينٌ",
+    "ـة": "تَاءٌ مَرْبُوطَةٌ", "ـي": "يَاءٌ", "هـ": "هَاءٌ",
+})
 targets = sorted({aliases.get(s, s) for s in texts})
 if __name__ == "__main__":
-    from piper import PiperVoice
+    from piper_tts import PiperVoice
     OUT.mkdir(exist_ok=True)
     base = "https://huggingface.co/rhasspy/piper-voices/resolve/main/ar/ar_JO/clartts/medium/"
     model = "ar_JO-clartts-medium.onnx"
