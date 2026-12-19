@@ -1,0 +1,1 @@
+Synthetic Arabic pronunciation: Piper ar_JO-clartts-medium; ClArTTS corpus (CC BY 4.0). See MODEL_CARD.txt and https://huggingface.co/rhasspy/piper-voices/tree/main/ar/ar_JO/clartts/medium .
