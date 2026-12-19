@@ -1,6 +1,6 @@
 const CACHE_PREFIX = 'arabicbek:' + self.registration.scope + ':';
-const CACHE_NAME = CACHE_PREFIX + 'v4';
-const STATIC_ASSETS = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon.svg'];
+const CACHE_NAME = CACHE_PREFIX + 'v5';
+const STATIC_ASSETS = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon.svg', './audio/index.js'];
 const ASSET_URLS = new Set(STATIC_ASSETS.map(p => new URL(p, self.registration.scope).href));
 
 self.addEventListener('install', event => {
@@ -31,6 +31,36 @@ self.addEventListener('fetch', event => {
         return (await cache.match('./index.html')) || new Response('Hozir internet mavjud emas.', {status: 503, headers: {'Content-Type': 'text/plain; charset=utf-8'}});
       }
     })());
+    return;
+  }
+  const audioPath = new URL('./audio/', self.registration.scope).pathname;
+  if (url.pathname.startsWith(audioPath) && /\.mp3$/.test(url.pathname)) {
+    event.respondWith((async () => {
+      const cache = await caches.open(CACHE_NAME);
+      const full = new Request(url.href);
+      let res = await cache.match(full);
+      if (!res) {
+        try {
+          res = await fetch(full);
+          if (res.ok && res.status === 200) await cache.put(full, res.clone());
+        } catch (_) { return new Response('', {status:503}); }
+      }
+      if (!req.headers.has('range') || res.status !== 200) return res;
+      const bytes = await res.arrayBuffer();
+      const match = /^bytes=(\d*)-(\d*)$/.exec(req.headers.get('range'));
+      if (!match) return new Response(null,{status:416});
+      const start = match[1] ? Number(match[1]) : Math.max(0,bytes.byteLength-Number(match[2]));
+      const end = match[1] && match[2] ? Math.min(Number(match[2]),bytes.byteLength-1) : bytes.byteLength-1;
+      if(start>end || start>=bytes.byteLength)return new Response(null,{status:416,headers:{'Content-Range':'bytes */'+bytes.byteLength}});
+      return new Response(bytes.slice(start,end+1),{status:206,headers:{'Content-Type':'audio/mpeg','Accept-Ranges':'bytes','Content-Range':'bytes '+start+'-'+end+'/'+bytes.byteLength}});
+    })());
+    return;
+  }
+  if (url.pathname === audioPath+'index.js') {
+    event.respondWith(caches.open(CACHE_NAME).then(async cache => {
+      try {const res=await fetch(req);if(res.ok)await cache.put(req,res.clone());return res;}
+      catch (_) {return (await cache.match(req)) || new Response('window.ARABICBEK_AUDIO={};',{headers:{'Content-Type':'application/javascript'}});}
+    }));
     return;
   }
   if (!ASSET_URLS.has(url.href)) return;

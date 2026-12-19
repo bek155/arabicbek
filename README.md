@@ -36,3 +36,7 @@ Dastlab faqat Auth ishlaydi: email hisobining username'i Auth metadata'da, o‘q
 
 ## 4-versiya: Supabase loyihasi
 Arabicbek alohida loyiha (Mumbai, Free tashkilot) bilan bog‘langan. Hozir faqat Auth ishlatishga mo‘ljallangan. Email tasdiqlash URL va SMTP sozlamalarini Dashboard orqali tekshirish talab etiladi; standart SMTP tashkilot a’zolari bilan cheklangan. Ommaviy ro‘yxatdan o‘tishni server tomonda sinovdan o‘tkazmasdan tasdiqlangan deb hisoblamang.
+
+## Arabcha MP3 talaffuz
+
+`audio/index.js` va MP3 fayllari GitHub Actions orqali Piper ClArTTS modeli yordamida yaratiladi. Brauzer ovoz paketidan mustaqil ishlaydi; birinchi tinglashda internet kerak, avval tinglangan fayllar PWA keshida saqlanishi mumkin. Yangi darslarga audio qo‘shishda Generate Arabic pronunciation workflow'ini qayta ishga tushiring. Sun’iy talaffuzni o‘qituvchi tekshirishi tavsiya etiladi.

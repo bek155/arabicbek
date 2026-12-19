@@ -1,0 +1,1 @@
+window.ARABICBEK_AUDIO = {};

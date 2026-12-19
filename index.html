@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <script>
-var APP_VERSION = 4;
+var APP_VERSION = 5;
 // Clear sensitive Auth redirect fragments before rendering or loading third-party resources.
 var arabicbekAuthReturn = null;
 try{
@@ -33,7 +33,7 @@ try{document.documentElement.setAttribute('data-theme',arabicbekStorage.getItem(
 </script>
 <!-- Har yangi versiyani chiqarishda APP_VERSION, sw.js CACHE_NAME va ushbu ro‘yxatni yangilang. -->
 <script id="releaseNotes" type="application/json">
-[{"version":4,"notes":["Arabicbek alohida Supabase Auth loyihasiga ulandi.","Email hisoblari va qurilmadagi UID bo‘yicha alohida natijalar tayyor. Email tasdiqlash imkoniyati server sozlamalariga bog‘liq."]},{"version":3,"notes":["Deutschbek singari email bilan kirish, ro‘yxatdan o‘tish va mehmon rejimi qayta ko‘rsatildi.","Hisoblarni alohida saqlash va autentifikatsiya tayyorlandi; Supabase ulanishi talab etiladi."]},{"version":2,"notes":["GitHub Pages uchun fayl nomlari, ikonkalar va oflayn saqlash tuzatildi.","Dastlabki 5 ta dars mehmon rejimida sinov uchun tayyorlandi.","Bulutli hisob va to‘lovlar to‘liq xavfsizlik sinovidan keyin yoqiladi."]},{"version":1,"notes":["Arabicbek ilovasining 1-versiyasi ishga tushirildi.","A1 bosqichining dastlabki 5 ta to‘liq darsi (28 harfli arab alifbosi, harakatlar, salomlashish, oila va sonlar) ochildi.","Arabcha talaffuz (TTS), so‘z kartochkalari, moslashtirish, marra, reyting va admin panel qo‘shildi."]}]
+[{"version":5,"notes":["Arabcha talaffuz uchun ilova ichidagi MP3 audio kutubxonasi va ketma-ket tinglash qo‘shildi."]},{"version":4,"notes":["Arabicbek alohida Supabase Auth loyihasiga ulandi.","Email hisoblari va qurilmadagi UID bo‘yicha alohida natijalar tayyor. Email tasdiqlash imkoniyati server sozlamalariga bog‘liq."]},{"version":3,"notes":["Deutschbek singari email bilan kirish, ro‘yxatdan o‘tish va mehmon rejimi qayta ko‘rsatildi.","Hisoblarni alohida saqlash va autentifikatsiya tayyorlandi; Supabase ulanishi talab etiladi."]},{"version":2,"notes":["GitHub Pages uchun fayl nomlari, ikonkalar va oflayn saqlash tuzatildi.","Dastlabki 5 ta dars mehmon rejimida sinov uchun tayyorlandi.","Bulutli hisob va to‘lovlar to‘liq xavfsizlik sinovidan keyin yoqiladi."]},{"version":1,"notes":["Arabicbek ilovasining 1-versiyasi ishga tushirildi.","A1 bosqichining dastlabki 5 ta to‘liq darsi (28 harfli arab alifbosi, harakatlar, salomlashish, oila va sonlar) ochildi.","Arabcha talaffuz (TTS), so‘z kartochkalari, moslashtirish, marra, reyting va admin panel qo‘shildi."]}]
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Arabicbek — Arab tili darslari</title>
@@ -412,6 +412,7 @@ window.ARABICBEK_CONFIG = {
   repositoryUrl: "https://github.com/bek155/arabicbek"
 };
 </script>
+<script src="audio/index.js"></script>
 <script>
 "use strict";
 
@@ -432,7 +433,7 @@ var UPDATE_URL = (location.protocol === 'http:' || location.protocol === 'https:
   ? (function(){ var u = new URL('index.html', location.href); u.searchParams.set('release-check','1'); u.hash=''; return u.href; })()
   : '';
 
-var ARABIC_AUDIO = {};
+var ARABIC_AUDIO = window.ARABICBEK_AUDIO || {};
 
 // ===== ARAB ALIFBOSI (28 ta harf) VA HARAKATLAR =====
 var ARABIC_ALPHABET = [
@@ -984,43 +985,62 @@ function hasAr(){
 function hasArabicChars(txt){
   return /[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF]/.test(String(txt||''));
 }
-function speak(t, queue, force){
-  if((!VOICE && !force) || !t) return;
-  var txt = String(t).trim();
-  if(!txt || !hasArabicChars(txt)) return;
-  if(bundledAudio) bundledAudio.pause();
-  var clip = ARABIC_AUDIO[txt];
-  if(clip){
-    if(HAS_TTS && !queue) speechSynthesis.cancel();
-    bundledAudio = new Audio(clip);
-    bundledAudio.play().catch(function(){toast('Ovozni ijro etib bo‘lmadi. Qayta urinib ko‘ring.')});
-    return;
-  }
-  if(HAS_BRIDGE){
-    try{ window.AndroidBridge.speakAr(txt); return; }catch(e){}
-  }
-  if(!HAS_TTS){
-    toast('Qurilmada ovoz tizimi (TTS) topilmadi.');
-    return;
-  }
-  try{
-    loadVoices();
-    if(!AR_VOICES.length){
-      toast('Qurilmangizda arabcha ovoz topilmadi. Sozlamalar → Til → Matnni ovozga aylantirish bo‘limidan Arab tilini (ar-SA) yuklab oling.');
-      return;
-    }
-    if(!queue) speechSynthesis.cancel();
-    var u = new SpeechSynthesisUtterance(txt);
-    u.lang = AR_VOICES[0].lang || 'ar-SA';
-    u.rate = 0.85;
-    u.pitch = 1.0;
-    u.voice = AR_VOICES[0];
-    speechSynthesis.speak(u);
-  }catch(e){
-    toast('Ovozni ijro etishda xato yuz berdi.');
-  }
+// Match the same normalized Arabic strings used by the MP3 builder.
+function audioKey(t){return String(t||'').normalize('NFC').trim().replace(/\s+/g,' ');}
+function audioParts(t){
+  var key=audioKey(t);
+  if(ARABIC_AUDIO[key]) return [key];
+  var parts=key.match(/[\u0600-\u06ff\u0750-\u077f\u08a0-\u08ff]+(?:\s+[\u0600-\u06ff\u0750-\u077f\u08a0-\u08ff]+)*/g)||[];
+  return parts.filter(function(p){return /[\u0621-\u064a\u066e-\u06d3\u0750-\u077f\u08a0-\u08c9]/.test(p);});
 }
-
+var speechQueue=[], speechEpoch=0, speechBusy=false;
+function stopSpeech(){
+  speechEpoch++; speechQueue=[]; speechBusy=false;
+  if(bundledAudio){bundledAudio.pause();bundledAudio=null;}
+  if(HAS_TTS)try{speechSynthesis.cancel()}catch(e){}
+}
+function playNextSpeech(){
+  if(speechBusy || !speechQueue.length) return;
+  var txt=speechQueue.shift(), epoch=speechEpoch, clip=ARABIC_AUDIO[txt];
+  speechBusy=true;
+  function done(){
+    if(epoch!==speechEpoch)return;
+    speechBusy=false; bundledAudio=null; playNextSpeech();
+  }
+  function nativeSpeech(){
+    if(epoch!==speechEpoch)return;
+    if(HAS_BRIDGE){try{window.AndroidBridge.speakAr(txt);done();return}catch(e){}}
+    loadVoices();
+    if(HAS_TTS && AR_VOICES.length){
+      try{
+        var u=new SpeechSynthesisUtterance(txt); u.lang=AR_VOICES[0].lang||'ar-SA';
+        u.voice=AR_VOICES[0];u.rate=0.85;u.onend=done;u.onerror=done;
+        speechSynthesis.speak(u);return;
+      }catch(e){}
+    }
+    toast(clip?'Audio ochilmadi. Internet va ovoz sozlamalarini tekshirib, qayta urinib ko‘ring.':'Bu matn uchun audio hali tayyorlanmagan.');
+    done();
+  }
+  if(clip){
+    try{
+      var au=new Audio(clip), settled=false;bundledAudio=au;
+      function finish(){if(settled)return;settled=true;done();}
+      function fail(){if(settled)return;settled=true;if(epoch!==speechEpoch)return;au.pause();nativeSpeech();}
+      au.onended=finish;au.onerror=fail;
+      var playing=au.play();if(playing&&playing.catch)playing.catch(fail);
+    }catch(e){nativeSpeech();}
+    return;
+  }
+  nativeSpeech();
+}
+function speak(t, queue, force){
+  if((!VOICE&&!force)||!t||!hasArabicChars(t))return;
+  if(!queue)stopSpeech();
+  var parts=audioParts(t);
+  if(!parts.length)return;
+  speechQueue.push.apply(speechQueue,parts);
+  playNextSpeech();
+}
 // ===== XOTIRA (arabicbek: prefiksi bilan) =====
 var COURSE_PROGRESS_VERSIONS = {A1:'ar1'};
 function lessonProgressKey(prefix,id,i,suffix){
@@ -1413,7 +1433,7 @@ function read(id,i,t){
   t.text.forEach(function(p,k){h+='<p class="art"'+dirTag(p)+'><b>'+(k+1)+'.</b> '+esc(p)+'</p>'});
   $("#view").innerHTML=h+'<button class="btn" id="go">Testga o‘tish</button>';
   $("#bk").onclick=function(){menu(id,i,t)}; $("#go").onclick=function(){quiz(id,i,t,0,0)};
-  var sl=$("#sall"); if(sl)sl.onclick=function(){speechSynthesis.cancel(); t.text.forEach(function(p){speak(p,true,true)})}; window.scrollTo(0,0);
+  var sl=$("#sall"); if(sl)sl.onclick=function(){stopSpeech(); t.text.forEach(function(p){speak(p,true,true)})}; window.scrollTo(0,0);
 }
 function cards(id,i,t,k,flip){
   var w=t.words[k], n=t.words.length; if(!flip)actAdd(0,1,0);
@@ -2033,7 +2053,7 @@ function marra(){
 // ===== IMTIHONGA TAYYORGARLIK =====
 var EX = {t:null, mode:store.get("exmode")||"practice", rec:null, au:null};
 function exKey(e,l,s,i){ return e+"|"+(l||"-")+"|"+s+"|"+i; }
-function exStop(){ if(bundledAudio) bundledAudio.pause(); if(EX.t){clearInterval(EX.t);EX.t=null} if(EX.au){ try{EX.au.pause()}catch(x){} EX.au=null; } try{ if(window.speechSynthesis) speechSynthesis.cancel() }catch(x){} if(EX.rec&&EX.rec.state==="recording"){ try{EX.rec.stop()}catch(x){} } }
+function exStop(){ stopSpeech(); if(EX.t){clearInterval(EX.t);EX.t=null} if(EX.au){ try{EX.au.pause()}catch(x){} EX.au=null; } try{ if(window.speechSynthesis) speechSynthesis.cancel() }catch(x){} if(EX.rec&&EX.rec.state==="recording"){ try{EX.rec.stop()}catch(x){} } }
 function exTimer(sec,el,onEnd,down){
   var s=down?sec:0; function f(){ el.textContent=Math.floor(s/60)+":"+("0"+(s%60)).slice(-2); }
   f(); if(EX.t) clearInterval(EX.t);
@@ -2110,7 +2130,7 @@ function examRun(eid,lv,sk,i){
     exBindOpts(); $("#exsub").onclick=function(){ exGrade(it,k) };
     exTimer((it.mins||10)*60,$("#tmr"),function(){ if(exam&&!$("#exsub").hidden){ toast("Vaqt tugadi"); exGrade(it,k) } },true);
   } else if(sk==="hoeren"){
-    var left=exam?(it.plays||2):999, tts=("speechSynthesis" in window), mp3=(it.mp3||ARABIC_AUDIO[it.tr]||"").trim(), hasAud=!!(mp3||it.tr);
+    var left=exam?(it.plays||2):999, tts=("speechSynthesis" in window), mp3=(it.mp3||ARABIC_AUDIO[audioKey(it.tr)]||"").trim(), hasAud=!!(mp3||it.tr);
     $("#view").innerHTML=head+'<div class="mc"><button class="btn" id="exp"'+(hasAud?'':' disabled')+'>🎧 Tinglash</button><p class="m" id="exl" style="margin:8px 0 0"></p>'+(mp3?"":(it.tr?'<p class="m" style="font-size:12px;margin:6px 0 0">Audio telefon ovozi (TTS) orqali o‘qiladi.</p>':'<p class="m" style="font-size:12px;margin:6px 0 0">Audio va transkript kiritilmagan.</p>'))+'</div>'+exOptsHtml(it.qs)+'<button class="btn" id="exsub">Tekshirish</button><div id="exr" class="mc"></div>';
     var upd=function(){ $("#exl").textContent=exam?("Qolgan tinglash: "+left):"Tinglash soni cheklanmagan"; $("#exp").disabled=!hasAud||left<=0; };
     upd(); exBindOpts(); var au=mp3?new Audio(mp3):null, busy=false; EX.au=au;
@@ -3214,10 +3234,9 @@ $("#vz").onclick=function(){
   VOICE=!VOICE; store.set('voice',VOICE); vIcon();
   if(VOICE){
     speak('السَّلَامُ عَلَيْكُمْ',false,true);
-    toast(hasAr()?'Ovoz yoqildi.':'Ovoz yoqildi. Telefonda arabcha ovoz topilmasa: Sozlamalar → Til → TTS dan Arab tilini (ar-SA) yuklab oling.');
+    toast('Ovoz yoqildi.');
   } else {
-    if(bundledAudio) bundledAudio.pause();
-    try{if(HAS_TTS)speechSynthesis.cancel()}catch(e){}
+    stopSpeech();
     toast('Ovoz o‘chirildi.');
   }
 };
