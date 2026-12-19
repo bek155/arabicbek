@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <script>
-var APP_VERSION = 2;
+var APP_VERSION = 3;
 var arabicbekStorage = {
   prefix: 'arabicbek:',
   getItem: function(key){try{return localStorage.getItem(this.prefix+key)}catch(e){return null}},
@@ -21,7 +21,7 @@ try{document.documentElement.setAttribute('data-theme',arabicbekStorage.getItem(
 </script>
 <!-- Har yangi versiyani chiqarishda APP_VERSION, sw.js CACHE_NAME va ushbu ro‘yxatni yangilang. -->
 <script id="releaseNotes" type="application/json">
-[{"version":2,"notes":["GitHub Pages uchun fayl nomlari, ikonkalar va oflayn saqlash tuzatildi.","Dastlabki 5 ta dars mehmon rejimida sinov uchun tayyorlandi.","Bulutli hisob va to‘lovlar to‘liq xavfsizlik sinovidan keyin yoqiladi."]},{"version":1,"notes":["Arabicbek ilovasining 1-versiyasi ishga tushirildi.","A1 bosqichining dastlabki 5 ta to‘liq darsi (28 harfli arab alifbosi, harakatlar, salomlashish, oila va sonlar) ochildi.","Arabcha talaffuz (TTS), so‘z kartochkalari, moslashtirish, marra, reyting va admin panel qo‘shildi."]}]
+[{"version":3,"notes":["Deutschbek singari email bilan kirish, ro‘yxatdan o‘tish va mehmon rejimi qayta ko‘rsatildi.","Hisoblarni alohida saqlash va autentifikatsiya tayyorlandi; Supabase ulanishi talab etiladi."]},{"version":2,"notes":["GitHub Pages uchun fayl nomlari, ikonkalar va oflayn saqlash tuzatildi.","Dastlabki 5 ta dars mehmon rejimida sinov uchun tayyorlandi.","Bulutli hisob va to‘lovlar to‘liq xavfsizlik sinovidan keyin yoqiladi."]},{"version":1,"notes":["Arabicbek ilovasining 1-versiyasi ishga tushirildi.","A1 bosqichining dastlabki 5 ta to‘liq darsi (28 harfli arab alifbosi, harakatlar, salomlashish, oila va sonlar) ochildi.","Arabcha talaffuz (TTS), so‘z kartochkalari, moslashtirish, marra, reyting va admin panel qo‘shildi."]}]
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Arabicbek — Arab tili darslari</title>
@@ -108,7 +108,7 @@ nav.tabs button[aria-current=true]{color:var(--ink);background:var(--bg);box-sha
 .hide{display:none!important;height:0!important;overflow:hidden!important;visibility:hidden!important;pointer-events:none!important;margin:0!important;padding:0!important}
 #login.hide{display:none!important}
 body.logged-in #login{display:none!important;height:0!important;overflow:hidden!important}
-#login .pad{max-width:548px;margin:6vh auto 0;padding:20px}
+#login .pad{max-width:500px;margin:clamp(10px,4vh,32px) auto 0;padding:20px 24px 28px}
 .login-brand{display:flex;align-items:center;gap:10px;margin-bottom:16px;font-size:22px;font-weight:800}
 .login-brand img{border-radius:10px}
 .login-hero,.course-hero{
@@ -126,7 +126,16 @@ body.logged-in #login{display:none!important;height:0!important;overflow:hidden!
   position:absolute;right:4%;bottom:-10%;z-index:-1;
   color:#e9c46a;opacity:.28;font-weight:700;font-size:clamp(130px,32vw,240px);line-height:1;
 }
-#login .btn.alt{background:var(--ac);color:#fff;border-color:var(--ac)}
+#login .btn.alt{background:var(--card);color:var(--ink);border-color:var(--line)}
+#login .login-subtitle{margin-top:6px;margin-bottom:18px}
+#login .auth-label{display:block;font-weight:600;font-size:14px;margin:0 0 5px}
+#login .auth-status{font-size:13px;line-height:1.45;color:var(--mute);padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);margin:0 0 12px}
+#login .auth-success{font-size:14px;line-height:1.45;color:var(--ac);margin:0 0 12px}
+#login .or{display:flex;align-items:center;gap:10px}
+#login .or::before,#login .or::after{content:"";height:1px;background:var(--line);flex:1}
+#login input{margin-bottom:12px}
+#login .seg button{font-size:14px;min-height:44px}
+#login .seg button[aria-pressed=true]{color:var(--ink);font-weight:800}
 #login .err:empty{display:none}
 .course-hero p{margin:0 0 10px;color:#f5dfa0;font-size:14px;font-weight:700}
 .course-progress{display:grid;width:min(62%,250px);gap:6px;margin:18px 0 14px;font-size:12px;color:#e3f3ed}
@@ -296,24 +305,31 @@ details.adm-help pre{white-space:pre-wrap;background:var(--bg);border:1px solid 
 <section id="login">
   <div class="pad">
     <div class="login-brand"><img src="icon-192.png" width="36" height="36" alt=""> <span translate="no">Arabicbek</span></div>
-    <div class="login-hero">
-      <h1>Arab tilini<br>noldan o‘rganing</h1>
-      <p>28 harfli arab alifbosi va harakatlardan erkin muloqotgacha.</p>
-      <span lang="ar" aria-hidden="true">ض</span>
-    </div>
+    <h2>Arab tilini o‘rganing</h2>
+    <p class="m login-subtitle">Hisobingizga kiring yoki yangi hisob yarating.</p>
     <div id="cloudbox">
-      <div class="seg"><button id="sgIn" aria-pressed="true">Kirish</button><button id="sgUp" aria-pressed="false">Ro‘yxatdan o‘tish</button></div>
-      <input id="cu" type="text" placeholder="Ism (username)" class="hide" maxlength="24" autocomplete="username">
-      <input id="ce" type="email" inputmode="email" placeholder="E-mail: ism@gmail.com" autocomplete="email">
-      <input id="cp" type="password" placeholder="Parol (kamida 6 belgi)" autocomplete="current-password">
-      <p class="err" id="cerr" role="alert"></p>
-      <button class="btn" id="cgo">Kirish</button>
+      <div class="seg"><button type="button" id="sgIn" aria-pressed="true">Kirish</button><button type="button" id="sgUp" aria-pressed="false">Ro‘yxatdan o‘tish</button></div>
+      <p id="authStatus" class="auth-status" role="status" hidden></p>
+      <form id="cloudForm" novalidate>
+        <label id="cuLabel" for="cu" class="auth-label hide">Ism (username)</label>
+        <input id="cu" type="text" placeholder="Ism (username)" class="hide" maxlength="24" autocomplete="username" autocapitalize="none" spellcheck="false">
+        <label for="ce" class="auth-label">E-mail</label>
+        <input id="ce" type="email" inputmode="email" placeholder="ism@gmail.com" autocomplete="email" autocapitalize="none" spellcheck="false">
+        <label for="cp" class="auth-label">Parol</label>
+        <input id="cp" type="password" placeholder="Kamida 6 belgi" autocomplete="current-password">
+        <p class="err" id="cerr" role="alert"></p>
+        <p class="auth-success" id="authSuccess" role="status" hidden></p>
+        <button class="btn" id="cgo" type="submit">Kirish</button>
+      </form>
       <div class="or">yoki</div>
     </div>
-    <p class="m" id="gm2">Mehmon sifatida kirish. Natijalar faqat shu telefonda saqlanadi, reytingda ko‘rinmaysiz.</p>
-    <input id="un" type="text" placeholder="Username" autocomplete="username" maxlength="24">
-    <p class="err" id="err" role="alert"></p>
-    <button class="btn alt" id="goUser" style="margin-top:0">Mehmon sifatida kirish</button>
+    <p class="m" id="gm2">Mehmon sifatida kiring. Natijalar faqat shu qurilmada saqlanadi, reytingda ko‘rinmaysiz.</p>
+    <form id="guestForm" novalidate>
+      <label for="un" class="auth-label">Username</label>
+      <input id="un" type="text" placeholder="Username" autocomplete="username" maxlength="24" autocapitalize="none" spellcheck="false">
+      <p class="err" id="err" role="alert"></p>
+      <button class="btn alt" id="goUser" type="submit" style="margin-top:0">Mehmon sifatida kirish</button>
+    </form>
   </div>
 </section>
 
@@ -379,6 +395,7 @@ details.adm-help pre{white-space:pre-wrap;background:var(--bg);border:1px solid 
 window.ARABICBEK_CONFIG = {
   supabaseUrl: "",
   supabaseKey: "",
+  cloudFeaturesEnabled: false,
   repositoryUrl: "https://github.com/bek155/arabicbek"
 };
 </script>
@@ -998,7 +1015,7 @@ function lessonProgressKey(prefix,id,i,suffix){
 }
 function isProgressKey(k){return /^(?:done:|exdone:|att:)/.test(k)}
 function isAccountKey(k){return k==='act'||k==='srv'||isProgressKey(k)}
-function accountPrefix(){return user&&user.type==='cloud'&&user.uid?'account:'+user.uid+':':''}
+function accountPrefix(){return user&&(user.type==='account'||user.type==='cloud')&&user.uid?'account:'+user.uid+':':''}
 function scopedKey(k){return isAccountKey(k)?accountPrefix()+k:k}
 function readLocal(k){try{return JSON.parse(arabicbekStorage.getItem(k))}catch(e){return null}}
 var store = {
@@ -1021,6 +1038,7 @@ var store = {
 };
 var user = store.get("user");
 function migrateAccountData(){
+  if(!user||user.type!=='cloud'||!CONFIG.cloudFeaturesEnabled)return;
   var prefix=accountPrefix();
   if(!prefix)return;
   try{
@@ -1054,7 +1072,8 @@ function safeAvatarUrl(u){
   return '';
 }
 
-function isCloud(){return !!(sbOn()&&user&&user.type==='cloud')}
+function isCloud(){return !!(CONFIG.cloudFeaturesEnabled===true&&sbOn()&&user&&user.type==='cloud')}
+function isSignedIn(){return !!(sbOn()&&user&&user.uid&&(user.type==='account'||user.type==='cloud'))}
 function isAdmin(){
   if(!isCloud()) return false;
   return user.admin === true;
@@ -1127,12 +1146,13 @@ function show(){
     }
   }
 }
-$("#goUser").onclick=function(){
+$("#guestForm").onsubmit=function(event){
+  event.preventDefault();if($("#goUser").disabled)return;
   var v=$("#un").value.trim();
   if(!/^[A-Za-z0-9_.]{3,24}$/.test(v)){ $("#err").textContent="Username 3–24 ta belgi: harf, raqam, _ yoki nuqta."; return; }
   $("#err").textContent=""; enter({name:v,type:"username"});
 };
-$("#out").onclick=function(){ store.del("user"); store.del("sb"); user=null; show(); };
+$("#out").onclick=logoutAccount;
 
 function setTab(n){[1,2,3,4].forEach(function(k){$("#t"+k).setAttribute("aria-current",String(k==n))})}
 $("#t1").onclick=function(){setTab(1);home()};
@@ -1554,7 +1574,44 @@ function streakInfo(a){
 }
 
 // ===== SUPABASE (BULUT) =====
-function sbOn(){return !!(SB_URL&&SB_KEY)}
+function sbOn(){
+  return /^https:\/\/[a-z0-9-]+\.supabase\.co$/i.test(SB_URL)&&
+    (/^sb_publishable_[A-Za-z0-9_-]+$/.test(SB_KEY)||/^eyJ[A-Za-z0-9_-]+\.[A-Za-z0-9_-]+\.[A-Za-z0-9_-]+$/.test(SB_KEY)&&isAnonKey(SB_KEY));
+}
+function isAnonKey(key){
+  try{var p=key.split('.')[1].replace(/-/g,'+').replace(/_/g,'/'); return JSON.parse(atob(p)).role==='anon';}catch(e){return false;}
+}
+function logoutAccount(){
+  var session=store.get('sb');
+  store.del('user');store.del('sb');user=null;
+  $('#cp').value='';show();
+  if(sbOn()&&session&&session.at&&navigator.onLine){
+    fetch(SB_URL+'/auth/v1/logout',{method:'POST',headers:{apikey:SB_KEY,Authorization:'Bearer '+session.at}}).catch(function(){});
+  }
+}
+function accountFromAuth(identity,displayName){
+  if(!identity||typeof identity.id!=='string'||typeof identity.email!=='string'||!identity.id||!identity.email)throw new Error('Hisob ma’lumotlari olinmadi. Qayta kiring.');
+  var raw=(identity.user_metadata&&identity.user_metadata.username)||displayName||identity.email.split('@')[0];
+  var name=typeof raw==='string'&&/^[A-Za-z0-9_.]{3,24}$/.test(raw)?raw:'user_'+identity.id.replace(/-/g,'').slice(0,12);
+  return {name:name,email:identity.email,type:'account',uid:identity.id,admin:false,plan:'free',plan_until:null};
+}
+function authUser(){ return api('/auth/v1/user','GET'); }
+function restoreAuthAccount(){
+  if(!user||(user.type!=='account'&&user.type!=='cloud'))return Promise.resolve();
+  var stored=store.get('sb');
+  if(!sbOn()||!stored||stored.uid!==user.uid||!stored.at||!stored.rt){logoutAccount();return Promise.resolve();}
+  // Do not trust cached role or plan; account-only state has no network data permissions.
+  if(CONFIG.cloudFeaturesEnabled!==true){user.type='account';user.admin=false;user.plan='free';user.plan_until=null;store.set('user',user);}
+  if(!navigator.onLine)return Promise.resolve();
+  var uid=user.uid;
+  return authUser().then(function(identity){
+    if(!user||user.uid!==uid)return;
+    if(identity.id!==uid)throw new Error('Hisob mos kelmadi.');
+    if(CONFIG.cloudFeaturesEnabled!==true){user=accountFromAuth(identity,user.name);store.set('user',user);$('#who').textContent=user.name;}
+  }).catch(function(error){
+    if(user&&user.uid===uid&&(/jwt|token|session|kirish kerak|hisob mos/i.test(error.message)||[401,403].includes(error.status)))logoutAccount();
+  });
+}
 function chk(r){
   return r.json().catch(function(){return {}}).then(function(j){
     if(r.ok)return j;
@@ -1565,13 +1622,13 @@ function chk(r){
     else if(/already registered/i.test(m))m='Bu email allaqachon ro‘yxatdan o‘tgan. “Kirish” ni tanlang.';
     else if(/password/i.test(m)&&/6/.test(m))m='Parol kamida 6 belgidan iborat bo‘lsin.';
     var error=new Error(m);
-    error.code=j.code;
+    error.code=j.code;error.status=r.status;
     throw error;
   });
 }
-function saveSess(d){store.set('sb',{at:d.access_token,rt:d.refresh_token,exp:Date.now()+(d.expires_in||3600)*1000,uid:d.user&&d.user.id,email:d.user&&d.user.email})}
+function saveSess(d){if(!d.access_token||!d.refresh_token||!d.user||!d.user.id)throw new Error('Hisob sessiyasi olinmadi. Qayta kiring.');store.set('sb',{at:d.access_token,rt:d.refresh_token,exp:Date.now()+(d.expires_in||3600)*1000,uid:d.user.id,email:d.user.email})}
 function sbAuth(path,body){return fetch(SB_URL+path,{method:'POST',headers:{apikey:SB_KEY,'Content-Type':'application/json'},body:JSON.stringify(body)}).then(chk)}
-function sbSignup(u,e,pw){return sbAuth('/auth/v1/signup',{email:e,password:pw,data:{username:u}}).then(function(d){ if(!d.access_token)throw new Error('Emailingizga tasdiqlash xati yuborildi. Tasdiqlab, keyin “Kirish” ni bosing.'); saveSess(d); return d})}
+function sbSignup(u,e,pw){return sbAuth('/auth/v1/signup',{email:e,password:pw,data:{username:u}}).then(function(d){ if(!d.access_token){var notice=new Error('Emailingizni tekshiring. Tasdiqlash havolasi kelgan bo‘lsa, uni bosing va keyin “Kirish” ni tanlang.');notice.code='confirm_signup';throw notice;} saveSess(d); return d})}
 function sbLogin(e,pw){return sbAuth('/auth/v1/token?grant_type=password',{email:e,password:pw}).then(function(d){saveSess(d);return d})}
 var sbRefresh;
 function sbToken(){var x=store.get('sb'); if(!x)return Promise.reject(new Error('Kirish kerak'));
@@ -1736,7 +1793,7 @@ function lbBadge(plan){
 }
 var LS_AT=0;
 function syncLessons(force){
-  if(!navigator.onLine||!sbOn()) return Promise.resolve(false);
+  if(CONFIG.cloudFeaturesEnabled!==true||!navigator.onLine||!sbOn()) return Promise.resolve(false);
   if(!force&&Date.now()-LS_AT<30000) return Promise.resolve(false);
   LS_AT=Date.now();
   return fetch(SB_URL+'/rest/v1/lessons?select=level,slot,data&order=slot.asc',{headers:{apikey:SB_KEY}}).then(function(r){return r.ok?r.json():null}).then(function(rows){
@@ -1804,36 +1861,63 @@ function startTimer(){
   });
 }
 
-// ---------- Kirish (Bulut) ----------
+// ---------- Kirish va ro‘yxatdan o‘tish (Deutschbek tartibida) ----------
 (function(){
-  if(!sbOn()) $("#cloudbox").classList.add("hide");
-  $("#gm2").textContent=(sbOn()?"Yoki mehmon sifatida kiring.":"Sinov rejimi: bulutli hisoblar hali yoqilmagan. Mehmon sifatida kiring.")+" Natijalar faqat shu qurilmada saqlanadi, reytingda ko‘rinmaysiz.";
-  var mode='in';
-  function setMode(m){mode=m; $("#cp").setAttribute('autocomplete',m=='in'?'current-password':'new-password'); $("#cu").classList.toggle('hide',m=='in'); $("#cgo").textContent=m=='in'?'Kirish':'Ro‘yxatdan o‘tish'; $("#sgIn").setAttribute('aria-pressed',String(m=='in')); $("#sgUp").setAttribute('aria-pressed',String(m=='up')); $("#cerr").textContent=''}
-  $("#sgIn").onclick=function(){setMode('in')}; $("#sgUp").onclick=function(){setMode('up')};
-  $("#cgo").onclick=function(){
-    var e=$("#ce").value.trim().toLowerCase(), pw=$("#cp").value, u=$("#cu").value.trim(), er=$("#cerr"); er.textContent='';
-    if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(e)){er.textContent='Email manzilni to‘g‘ri kiriting.';return}
-    if(pw.length<6){er.textContent='Parol kamida 6 belgidan iborat bo‘lsin.';return}
-    if(mode=='up'&&!/^[A-Za-z0-9_.]{3,24}$/.test(u)){er.textContent='Username 3–24 ta belgi: harf, raqam, _ yoki nuqta.';return}
-    if(!sbOn()){er.textContent='Supabase hali ulanmagan (ARABICBEK_CONFIG). Hozircha “Mehmon sifatida kirish” tugmasidan foydalaning.';return}
-    if(!navigator.onLine){er.textContent='Kirish uchun internet kerak.';return}
-    $("#cgo").disabled=true; er.textContent='Kuting…';
-    (mode=='up'?sbSignup(u,e,pw):sbLogin(e,pw)).then(function(){return Promise.all([sbProfile(),sbAdmin()])}).then(function(result){
-      var pr=result[0];
-      mergeFrom(pr); er.textContent='';
-      enter({name:(pr&&pr.username)||u||e.split('@')[0],email:e,type:'cloud',uid:store.get('sb').uid,admin:result[1]===true,plan:(pr&&pr.plan)||'free',plan_until:(pr&&pr.plan_until)||null});
-      syncAvatarFromProfile(pr); applyOrders();
-    }).catch(function(x){var m=(x&&x.message)||'Xato'; if(/failed to fetch|networkerror|load failed/i.test(m))m='Serverga ulanib bo‘lmadi. GitHub Pages havolasi va internetni tekshiring.'; er.textContent=m}).then(function(){$("#cgo").disabled=false});
+  var mode='in', busy=false;
+  var status=$("#authStatus"), success=$("#authSuccess"), password=$("#cp"), email=$("#ce"), submit=$("#cgo");
+  if(!sbOn()){status.hidden=false;status.textContent="Email hisoblari hali ulanmagan. Hozircha mehmon rejimidan foydalaning.";}
+  function setMode(m){
+    if(busy)return;
+    mode=m;
+    password.setAttribute('autocomplete',m==='in'?'current-password':'new-password');
+    $("#cu").classList.toggle('hide',m==='in');
+    $("#cuLabel").classList.toggle('hide',m==='in');
+    submit.textContent=m==='in'?'Kirish':'Ro‘yxatdan o‘tish';
+    $("#sgIn").setAttribute('aria-pressed',String(m==='in'));
+    $("#sgUp").setAttribute('aria-pressed',String(m==='up'));
+    $("#cerr").textContent='';success.hidden=true;success.textContent='';
+  }
+  function setBusy(on){
+    busy=on;submit.disabled=on;$("#sgIn").disabled=on;$("#sgUp").disabled=on;
+    $("#goUser").disabled=on;email.readOnly=on;password.readOnly=on;$("#cu").readOnly=on;
+    submit.textContent=on?'Kuting…':mode==='in'?'Kirish':'Ro‘yxatdan o‘tish';
+  }
+  $("#sgIn").onclick=function(){setMode('in')};
+  $("#sgUp").onclick=function(){setMode('up')};
+  $("#cloudForm").onsubmit=function(event){
+    event.preventDefault(); if(busy)return;
+    var e=email.value.trim().toLowerCase(),pw=password.value,u=$("#cu").value.trim(),er=$("#cerr");
+    er.textContent='';success.hidden=true;success.textContent='';
+    if(!sbOn()){er.textContent='Email hisoblari hali ulanmagan. Mehmon sifatida kirishingiz mumkin.';password.value='';return;}
+    if(!navigator.onLine){er.textContent='Kirish uchun internet kerak.';return;}
+    if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(e)){er.textContent='Email manzilni to‘g‘ri kiriting.';email.focus();return;}
+    if(pw.length<6){er.textContent='Parol kamida 6 belgidan iborat bo‘lsin.';password.focus();return;}
+    if(mode==='up'&&!/^[A-Za-z0-9_.]{3,24}$/.test(u)){er.textContent='Username 3–24 ta belgi: harf, raqam, _ yoki nuqta.';$("#cu").focus();return;}
+    setBusy(true);
+    (mode==='up'?sbSignup(u,e,pw):sbLogin(e,pw)).then(function(d){
+      if(CONFIG.cloudFeaturesEnabled!==true){enter(accountFromAuth(d.user,u));return;}
+      return Promise.all([sbProfile(),sbAdmin()]).then(function(result){
+        var pr=result[0], identity=d.user;
+        enter({name:(pr&&pr.username)||accountFromAuth(identity,u).name,email:identity.email,type:'cloud',uid:identity.id,admin:result[1]===true,plan:(pr&&pr.plan)||'free',plan_until:(pr&&pr.plan_until)||null});
+        syncAvatarFromProfile(pr);applyOrders();
+      });
+    }).catch(function(x){
+      if(!user)store.del('sb');
+      var m=(x&&x.message)||'Xato';
+      if(x&&x.code==='confirm_signup'){
+        setBusy(false);setMode('in');success.textContent=m;success.hidden=false;return;
+      }
+      if(/failed to fetch|networkerror|load failed/i.test(m))m='Serverga ulanib bo‘lmadi. Internetni tekshirib, qayta urinib ko‘ring.';
+      er.textContent=m;
+    }).finally(function(){password.value='';setBusy(false);});
   };
 })();
-
 function dt(s){var d=new Date(s); if(isNaN(d))return '—'; return ('0'+d.getDate()).slice(-2)+'.'+('0'+(d.getMonth()+1)).slice(-2)+' '+('0'+d.getHours()).slice(-2)+':'+('0'+d.getMinutes()).slice(-2)}
 
 function loadLb(sortBy){
   sortBy = sortBy || 'streak';
   var el=$("#lb"); if(!el)return;
-  if(!(sbOn()&&user&&user.type=='cloud')){el.innerHTML='<p class="m">Reytingda qatnashish uchun email bilan ro‘yxatdan o‘ting (Profil → Chiqish → Ro‘yxatdan o‘tish). Mehmon rejimida natijalar faqat shu telefonda qoladi.</p>'; if($("#podium"))$("#podium").innerHTML=''; return}
+  if(!isCloud()){el.innerHTML='<p class="m">Umumiy reyting hali yoqilmagan. Natijalar shu qurilmada saqlanadi.</p>'; if($("#podium"))$("#podium").innerHTML=''; return}
   if(!navigator.onLine){el.innerHTML='<p class="m">Reyting uchun internet kerak.</p>'; if($("#podium"))$("#podium").innerHTML=''; return}
   function draw(rows){
     if(!$("#lb"))return;
@@ -2099,7 +2183,8 @@ function piSave(){
   if(f.k==='name'){
     if(!/^[A-Za-z0-9_.]{3,24}$/.test(v)){ er.textContent='Username 3–24 ta belgi: harf, raqam, _ yoki nuqta.'; return; }
     var go=function(){ user.name=v; store.set("user",user); $("#who").textContent=v; piEdit=null; profil(); };
-    if(user.type==='cloud') api('/rest/v1/profiles?id=eq.'+user.uid,'PATCH',{username:v}).then(go).catch(function(e){ var m=(e&&e.message)||''; er.textContent=!navigator.onLine?'Internet yo‘q. Ulanib, qayta urinib ko‘ring.':/duplicate|unique|already|23505/i.test(m)?'Bu nom band. Boshqa nom tanlang (masalan, '+v+'1).':'Saqlab bo‘lmadi: '+(m||'noma’lum xato'); });
+    if(isCloud()) api('/rest/v1/profiles?id=eq.'+user.uid,'PATCH',{username:v}).then(go).catch(function(e){ var m=(e&&e.message)||''; er.textContent=!navigator.onLine?'Internet yo‘q. Ulanib, qayta urinib ko‘ring.':/duplicate|unique|already|23505/i.test(m)?'Bu nom band. Boshqa nom tanlang (masalan, '+v+'1).':'Saqlab bo‘lmadi: '+(m||'noma’lum xato'); });
+    else if(isSignedIn())api('/auth/v1/user','PUT',{data:{username:v}}).then(go).catch(function(){er.textContent='Ismni saqlab bo‘lmadi. Internetga ulanib qayta urinib ko‘ring.';});
     else go();
     return;
   }
@@ -2127,7 +2212,7 @@ function profil(){
       '<h2 style="margin:0 0 4px;font-size:22px" translate="no">'+esc(user.name)+'</h2>'+
       (bd?'<span class="pb'+planClass(plan)+'" style="margin-bottom:6px">'+bd+'</span>':'')+
       '<div><button type="button" class="btn alt phb" id="phb2">'+(photo?'📷 Rasmni almashtirish':'📷 Galereyadan rasm tanlash')+'</button>'+(photo?'<button type="button" class="btn alt phb" id="phx">Rasmni olib tashlash</button>':'')+'</div>'+
-      (!isCloud()?'<p class="m" style="font-size:12px;margin:6px 0 0">Mehmon rejimida rasm faqat shu qurilmada saqlanadi. Marra bo‘limida hammaga ko‘rinishi uchun email bilan kiring.</p>':'')+
+      (!isCloud()?'<p class="m" style="font-size:12px;margin:6px 0 0">Profil rasmi hozircha faqat shu qurilmada saqlanadi.</p>':'')+
       '<input type="file" id="pf" accept="image/*" style="position:fixed;left:-9999px;top:-9999px;width:1px;height:1px;opacity:0">'+
       '<p class="err" id="ne" role="alert" style="min-height:0;margin:4px 0 0"></p>'+
     '</div>'+
@@ -2235,7 +2320,7 @@ function settings(){
     document.documentElement.setAttribute('data-theme',n);
     settings();
   };
-  $("#lo").onclick=function(){store.del("user"); store.del("sb"); user=null; show()};
+  $("#lo").onclick=logoutAccount;
   var sure=false;
   $("#rs").onclick=function(){
     if(isCloud()){
@@ -2247,7 +2332,7 @@ function settings(){
       return;
     }
     if(!sure){sure=true; $("#rm").textContent="Ishonchingiz komilmi? Natijalar, marra va tokenlar o‘chadi. Tasdiqlash uchun yana bosing."; return}
-    try{arabicbekStorage.keys().forEach(function(k){if(isAccountKey(k))arabicbekStorage.removeItem(k)})}catch(e){}
+    try{arabicbekStorage.keys().forEach(function(k){var prefix=accountPrefix();if(k.indexOf(prefix)===0&&isAccountKey(k.slice(prefix.length)))arabicbekStorage.removeItem(k)})}catch(e){}
     tokUpd(); settings(); toast('Natijalar tozalandi.');
   };
   window.scrollTo(0,0);
@@ -3468,7 +3553,7 @@ var openAdminChat=(function(){
     title.append(heading);
     back.hidden=!row; refresh.hidden=!cloud; scroll.hidden=!cloud; form.hidden=!cloud||v.inbox;
     rows.replaceChildren(); more.hidden=true; input.value=''; input.readOnly=false; send.disabled=false;
-    showStatus(v,cloud?'Yuklanmoqda…':!sbOn()?'Arabicbek serveri (Supabase) ulangach, chat shu yerda ishlaydi.':'Adminga yozish uchun e-mail hisobingiz bilan kiring.');
+    showStatus(v,cloud?'Yuklanmoqda…':!sbOn()?'Arabicbek serveri ulangach, chat shu yerda ishlaydi.':'Chat hali yoqilmagan.');
     if(cloud){checkDelivery();load(v,false)}
   }
   function open(draft){
@@ -3520,7 +3605,7 @@ migrateAccountData();
 migratePending();
 
 show();
-cloudInit(); startTimer();
+restoreAuthAccount().then(cloudInit); startTimer();
 </script>
 <script>
 window.addEventListener("beforeinstallprompt",function(e){
