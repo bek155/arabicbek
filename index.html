@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <script>
-var APP_VERSION = 1;
+var APP_VERSION = 2;
 var arabicbekStorage = {
   prefix: 'arabicbek:',
   getItem: function(key){try{return localStorage.getItem(this.prefix+key)}catch(e){return null}},
@@ -21,7 +21,7 @@ try{document.documentElement.setAttribute('data-theme',arabicbekStorage.getItem(
 </script>
 <!-- Har yangi versiyani chiqarishda APP_VERSION, sw.js CACHE_NAME va ushbu ro‘yxatni yangilang. -->
 <script id="releaseNotes" type="application/json">
-[{"version":1,"notes":["Arabicbek ilovasining 1-versiyasi ishga tushirildi.","A1 bosqichining dastlabki 5 ta to‘liq darsi (28 harfli arab alifbosi, harakatlar, salomlashish, oila va sonlar) ochildi.","Arabcha talaffuz (TTS), so‘z kartochkalari, moslashtirish, marra, reyting va admin panel qo‘shildi."]}]
+[{"version":2,"notes":["GitHub Pages uchun fayl nomlari, ikonkalar va oflayn saqlash tuzatildi.","Dastlabki 5 ta dars mehmon rejimida sinov uchun tayyorlandi.","Bulutli hisob va to‘lovlar to‘liq xavfsizlik sinovidan keyin yoqiladi."]},{"version":1,"notes":["Arabicbek ilovasining 1-versiyasi ishga tushirildi.","A1 bosqichining dastlabki 5 ta to‘liq darsi (28 harfli arab alifbosi, harakatlar, salomlashish, oila va sonlar) ochildi.","Arabcha talaffuz (TTS), so‘z kartochkalari, moslashtirish, marra, reyting va admin panel qo‘shildi."]}]
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Arabicbek — Arab tili darslari</title>
@@ -379,8 +379,7 @@ details.adm-help pre{white-space:pre-wrap;background:var(--bg);border:1px solid 
 window.ARABICBEK_CONFIG = {
   supabaseUrl: "",
   supabaseKey: "",
-  adminEmail: "dxabibilloyev@gmail.com",
-  repositoryUrl: "https://github.com/bek155/Arabicbek"
+  repositoryUrl: "https://github.com/bek155/arabicbek"
 };
 </script>
 <script>
@@ -389,7 +388,6 @@ window.ARABICBEK_CONFIG = {
 var CONFIG = window.ARABICBEK_CONFIG || {};
 var SB_URL = String(CONFIG.supabaseUrl || '').replace(/\/$/, '');
 var SB_KEY = String(CONFIG.supabaseKey || '');
-var ADMIN_EMAIL = String(CONFIG.adminEmail || 'dxabibilloyev@gmail.com');
 
 // ===== BOZOR VA TARIFLAR =====
 var PRICE_PRO = 25000;      // Pro Plus: 1 oy (so‘m)
@@ -399,9 +397,6 @@ var TOKENS_PACK = 100;      // bitta paketdagi token soni
 var GEM_PACKS = [{n:1,p:1000},{n:6,p:5000},{n:14,p:10000},{n:30,p:20000}];
 var GEM_TOKENS = 200;       // nechta tokenga 1 olmos
 var FREE_A1 = 6;            // A1 da bepul mavzular soni
-var PAY_CARD = "9860 3501 4845 4340";
-var PAY_NAME = "Dilyorbek Xabibilloyev";
-var PAY_TG = "ziyo2011";
 
 var UPDATE_URL = (location.protocol === 'http:' || location.protocol === 'https:')
   ? (function(){ var u = new URL('index.html', location.href); u.searchParams.set('release-check','1'); u.hash=''; return u.href; })()
@@ -1062,8 +1057,7 @@ function safeAvatarUrl(u){
 function isCloud(){return !!(sbOn()&&user&&user.type==='cloud')}
 function isAdmin(){
   if(!isCloud()) return false;
-  if(user.admin === true) return true;
-  return !!(user.email && user.email.toLowerCase() === ADMIN_EMAIL.toLowerCase());
+  return user.admin === true;
 }
 var PLAN_NAMES={free:'Oddiy',pro:'Pro',plus:'Plus',pro_plus:'Pro Plus'};
 function assignedPlan(p){
@@ -1812,7 +1806,8 @@ function startTimer(){
 
 // ---------- Kirish (Bulut) ----------
 (function(){
-  $("#gm2").textContent=(sbOn()?"Yoki mehmon sifatida kiring.":"Mehmon sifatida kiring.")+" Natijalar faqat shu telefonda saqlanadi, reytingda ko‘rinmaysiz.";
+  if(!sbOn()) $("#cloudbox").classList.add("hide");
+  $("#gm2").textContent=(sbOn()?"Yoki mehmon sifatida kiring.":"Sinov rejimi: bulutli hisoblar hali yoqilmagan. Mehmon sifatida kiring.")+" Natijalar faqat shu qurilmada saqlanadi, reytingda ko‘rinmaysiz.";
   var mode='in';
   function setMode(m){mode=m; $("#cp").setAttribute('autocomplete',m=='in'?'current-password':'new-password'); $("#cu").classList.toggle('hide',m=='in'); $("#cgo").textContent=m=='in'?'Kirish':'Ro‘yxatdan o‘tish'; $("#sgIn").setAttribute('aria-pressed',String(m=='in')); $("#sgUp").setAttribute('aria-pressed',String(m=='up')); $("#cerr").textContent=''}
   $("#sgIn").onclick=function(){setMode('in')}; $("#sgUp").onclick=function(){setMode('up')};
@@ -1827,7 +1822,7 @@ function startTimer(){
     (mode=='up'?sbSignup(u,e,pw):sbLogin(e,pw)).then(function(){return Promise.all([sbProfile(),sbAdmin()])}).then(function(result){
       var pr=result[0];
       mergeFrom(pr); er.textContent='';
-      enter({name:(pr&&pr.username)||u||e.split('@')[0],email:e,type:'cloud',uid:store.get('sb').uid,admin:result[1]===true||(e===ADMIN_EMAIL.toLowerCase()),plan:(pr&&pr.plan)||'free',plan_until:(pr&&pr.plan_until)||null});
+      enter({name:(pr&&pr.username)||u||e.split('@')[0],email:e,type:'cloud',uid:store.get('sb').uid,admin:result[1]===true,plan:(pr&&pr.plan)||'free',plan_until:(pr&&pr.plan_until)||null});
       syncAvatarFromProfile(pr); applyOrders();
     }).catch(function(x){var m=(x&&x.message)||'Xato'; if(/failed to fetch|networkerror|load failed/i.test(m))m='Serverga ulanib bo‘lmadi. GitHub Pages havolasi va internetni tekshiring.'; er.textContent=m}).then(function(){$("#cgo").disabled=false});
   };
@@ -2263,10 +2258,10 @@ var ST_TXT={pending:'⏳ Kutilmoqda',approved:'✅ Tasdiqlandi',done:'✅ Tasdiq
 function market(){
   VK='ui';
   var adm=isAdmin();
-  var h='<button class="back" id="bk">‹ Profil</button><h2>Bozor 🛒</h2><p class="m">Olmos, Pro Plus va tokenlarni shu yerdan sotib oling.</p>'+
+  var h='<button class="back" id="bk">‹ Profil</button><h2>Bozor 🛒</h2><p class="m">Tokenni olmosga almashtirishingiz mumkin. Pulli xaridlar hozircha yoqilmagan.</p>'+
     '<div class="mk gem"><span class="pro" style="background:linear-gradient(90deg,#8fe3ff,#a58bff)">💎 Olmos</span><h3 style="margin-top:8px">Sizda: <span id="gbal">'+gmBal()+'</span> 💎</h3>'+
       '<p class="m" style="margin:0 0 6px">Oddiy: A1 da dastlabki '+Math.max(BUILTIN.A1.length,FREE_A1)+' dars bepul, keyingilari 2 💎 · Pro / Plus: 1 💎 · Pro Plus: barchasi bepul.</p>'+
-      GEM_PACKS.map(function(p){ return '<button class="btn alt gp"'+(adm?' disabled':'')+' data-n="'+p.n+'"><span>💎 '+p.n+' olmos</span><b>'+fm(p.p)+' so‘m</b></button>'; }).join('')+
+      GEM_PACKS.map(function(p){ return '<button class="btn alt gp"'+' disabled'+' data-n="'+p.n+'"><span>💎 '+p.n+' olmos</span><b>'+fm(p.p)+' so‘m</b></button>'; }).join('')+
       '<button class="btn" id="gx" style="margin-top:12px">🪙 '+GEM_TOKENS+' token → 1 💎</button>'+
       '<small style="display:block;color:var(--mute);margin-top:6px">Tokeningiz: <span id="marketTokens">'+actLoad().xp+'</span> 🪙</small></div>'+
     '<div class="mk pro"><span class="pro">💎 Pro Plus</span><h3 style="margin-top:8px">Pro Plus · 1 oy</h3>'+
@@ -2274,10 +2269,10 @@ function market(){
       '<p class="m" style="margin:0 0 8px">'+PRO_DAYS+' kun davomida barcha darslar ochiq, testlarda ×2 token va profilda yaltiroq moviy xalqa!'+
         (adm?' <b>Sizda Pro Plus cheksiz.</b>':(currentPlan()==='pro_plus'&&user.plan_until?' Muddat: '+Math.max(0,Math.ceil((Date.parse(user.plan_until)-Date.now())/864e5))+' kun qoldi.':''))+'</p>'+
       '<p class="m" style="margin:0 0 12px;font-size:13px"><span class="pb plan-pro">Pro</span> ×2 token, darslar 1 💎 · <span class="pb plan-plus">Plus</span> A1 to‘liq ochiq, keyingilari 1 💎</p>'+
-      '<button class="btn" id="b1"'+(adm?' disabled':'')+'>Sotib olish</button></div>'+
+      '<button class="btn" id="b1" disabled>Sotib olish</button></div>'+
     '<div class="mk"><h3>🪙 '+TOKENS_PACK+' token</h3>'+
       '<div class="pr">'+fm(PRICE_TOKENS)+' <small>so‘m</small></div>'+
-      '<button class="btn" id="b2"'+(adm?' disabled':'')+'>Sotib olish</button></div>'+
+      '<button class="btn" id="b2" disabled>Sotib olish</button></div>'+
     '<div class="mc" id="myo" hidden><div class="mh"><b>Buyurtmalarim</b></div><div id="myol"></div></div>';
   $("#view").innerHTML=h;
   $("#bk").onclick=profil;
@@ -2296,27 +2291,7 @@ function market(){
 }
 function buy(kind,pack){
   VK='ui';
-  var pro=kind==='pro', gem=kind==='gems', title=pro?'Pro Plus · 1 oy':gem?pack.n+' olmos 💎':TOKENS_PACK+' token', price=pro?PRICE_PRO:gem?pack.p:PRICE_TOKENS;
-  var cloud=!!(user&&user.type==='cloud'&&sbOn());
-  var MSG='Arabicbek xarid · Username: '+((user&&user.name)||'?')+' · '+title.replace(' 💎','')+' · '+fm(price)+' so‘m';
-  var h='<button class="back" id="bk">‹ Bozor</button><h2>Buyurtma</h2>'+
-    '<div class="card"><dl><dt>Mahsulot</dt><dd>'+title+'</dd><dt>Narxi</dt><dd>'+fm(price)+' so‘m</dd></dl></div>'+
-    '<div class="mc"><b style="display:block;margin-bottom:6px">1. Kartaga to‘lov qiling</b>'+
-      '<div style="font-size:22px;font-weight:800;letter-spacing:.03em" translate="no" id="cn">'+PAY_CARD+'</div>'+
-      '<div style="color:var(--mute);margin-bottom:8px" translate="no">'+PAY_NAME+'</div>'+
-      '<button type="button" class="mini" id="cpy">Karta raqamini nusxalash</button></div>'+
-    '<div class="mc"><b style="display:block;margin-bottom:6px">2. Chekni yuboring</b>'+
-      '<p class="m" style="margin:0 0 8px;font-size:14px">To‘lov chekini <b translate="no">@'+PAY_TG+'</b> Telegramiga yoki ilova ichidagi admin chatiga yuboring:</p>'+
-      '<div class="card" style="margin:0 0 10px;font-size:14px" translate="no">'+esc(MSG)+'</div>'+
-      '<a class="btn" id="tgo" href="https://t.me/'+PAY_TG+'" target="_blank" rel="noopener" style="display:block;text-align:center;text-decoration:none">📲 Telegram’ni ochish (@'+PAY_TG+')</a>'+
-      '<button type="button" class="btn alt" id="chgo">💬 Ilova ichida adminga yozish</button></div>'+
-    (cloud?'':'<p class="err">Xarid hisobga tushishi uchun email bilan ro‘yxatdan o‘ting (Sozlamalar → Chiqish → Ro‘yxatdan o‘tish).</p>');
-  $("#view").innerHTML=h;
-  $("#bk").onclick=market;
-  $("#cpy").onclick=function(){ if(navigator.clipboard&&navigator.clipboard.writeText) navigator.clipboard.writeText(PAY_CARD.replace(/\s/g,'')).then(function(){toast('Karta raqami nusxalandi.')}).catch(function(){toast('Nusxalab bo‘lmadi.')}); else toast('Nusxalab bo‘lmadi.'); };
-  $("#tgo").onclick=function(){ try{ if(navigator.clipboard&&navigator.clipboard.writeText) navigator.clipboard.writeText(MSG).then(function(){toast('Xabar nusxalandi.')}).catch(function(){}); }catch(e){} };
-  $("#chgo").onclick=function(){ openAdminChat(MSG); };
-  window.scrollTo(0,0);
+  toast('Pulli xaridlar hozircha yoqilmagan.');
 }
 function showReceipt(src){
   var d=document.createElement('div'); d.setAttribute('translate','no');

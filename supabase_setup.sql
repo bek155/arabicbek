@@ -1,5 +1,6 @@
 -- Arabicbek uchun Supabase SQL sozlamasi
--- Ushbu kodni Supabase -> SQL Editor bo'limiga joylab Run tugmasini bosing.
+-- ISHLAB CHIQISH VARIANTI: hali real Supabase loyihasida sinovdan o'tkazilmagan.
+-- Token va reytingni serverda tasdiqlash yakunlanmaguncha ommaviy bazaga qo'llamang.
 
 create extension if not exists pgcrypto;
 
@@ -41,9 +42,8 @@ as $$
   select exists (
     select 1 from public.profiles p
     where p.id = auth.uid()
-      and (p.is_admin = true or lower(coalesce(p.email, '')) = 'dxabibilloyev@gmail.com')
-  )
-  or lower(coalesce(auth.jwt() ->> 'email', '')) = 'dxabibilloyev@gmail.com';
+      and p.is_admin = true
+  );
 $$;
 revoke all on function public.chat_is_admin() from public;
 grant execute on function public.chat_is_admin() to authenticated;
@@ -67,7 +67,7 @@ begin
     new.id,
     v_name,
     new.email,
-    lower(coalesce(new.email, '')) = 'dxabibilloyev@gmail.com'
+    false
   )
   on conflict (id) do update
     set email = excluded.email;
@@ -88,15 +88,6 @@ security definer
 set search_path = public
 as $$
 begin
-  if current_setting('role', true) = 'authenticated' and not public.chat_is_admin() then
-    new.plan := old.plan;
-    new.plan_until := old.plan_until;
-    new.is_admin := old.is_admin;
-    new.tokens := old.tokens;
-    new.gems := old.gems;
-    new.ice := old.ice;
-    new.unlocked := old.unlocked;
-  end if;
   new.updated_at := now();
   return new;
 end;
@@ -109,11 +100,16 @@ create trigger trg_guard_profile_fields
 
 drop policy if exists "profiles_select_auth" on public.profiles;
 create policy "profiles_select_auth" on public.profiles
-  for select to authenticated using (true);
+  for select to authenticated using (id = auth.uid() or public.chat_is_admin());
 
 drop policy if exists "profiles_update_own" on public.profiles;
 create policy "profiles_update_own" on public.profiles
   for update to authenticated using (id = auth.uid()) with check (id = auth.uid());
+
+-- Foydalanuvchi REST orqali faqat o'zining nomi va avatarini yangilashi mumkin.
+-- Balans, tarif va rolni faqat tekshirilgan SECURITY DEFINER RPC o'zgartiradi.
+revoke insert, update, delete on public.profiles from public, anon, authenticated;
+grant update (username, avatar) on public.profiles to authenticated;
 
 -- 2. LESSONS JADVALI (Admin Word .docx darslari va imtihonlar)
 create table if not exists public.lessons (
@@ -161,7 +157,7 @@ create policy "orders_select_own_or_admin" on public.orders
 drop policy if exists "orders_insert_own" on public.orders;
 create policy "orders_insert_own" on public.orders
   for insert to authenticated
-  with check (user_id = auth.uid() or public.chat_is_admin());
+  with check (public.chat_is_admin());
 
 drop policy if exists "orders_admin_update" on public.orders;
 create policy "orders_admin_update" on public.orders
@@ -305,7 +301,7 @@ begin
   select * into v_prof from public.profiles where id = v_uid for update;
   if not found then
     insert into public.profiles (id, email, is_admin)
-    values (v_uid, auth.jwt() ->> 'email', lower(coalesce(auth.jwt() ->> 'email', '')) = 'dxabibilloyev@gmail.com')
+    values (v_uid, auth.jwt() ->> 'email', false)
     returning * into v_prof;
   end if;
 
@@ -337,7 +333,7 @@ begin
       v_t := coalesce((v_cur ->> 't')::integer, 0) + greatest(0, coalesce((p_batch_days ->> v_k)::integer, 0));
       v_days := jsonb_set(v_days, array[v_k], jsonb_set(v_cur, '{t}', to_jsonb(v_t)), true);
     end loop;
-    v_prof.processed_batches := (array_append(coalesce(v_prof.processed_batches, '{}'), p_batch))[1:200];
+    v_prof.processed_batches := array_append(coalesce(v_prof.processed_batches, '{}'), p_batch);
   end if;
 
   -- Qurilmadagi kunlar bilan sinxronlash
