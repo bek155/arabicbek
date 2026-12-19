@@ -1,6 +1,6 @@
 # Arabicbek — Arab tilini o‘rganish ilovasi
 
-GitHub Pages uchun tayyorlangan PWA. **3-versiya — autentifikatsiya oynasi va mehmon rejimi.**
+GitHub Pages uchun tayyorlangan PWA. **4-versiya — alohida Supabase Auth loyihasiga ulangan.**
 Antigravity yaratgan dizayn va darslar saqlangan.
 
 ## Ishlaydigan qism
@@ -22,14 +22,17 @@ Antigravity yaratgan dizayn va darslar saqlangan.
 - `supabase_setup.sql`: ishlanayotgan server sxemasi (hali real bazada sinovdan o‘tkazilmagan)
 
 ## Keyingi bosqich
-Supabase ulanmagan. Hisoblar uchun alohida loyiha ulanishi kerak; umumiy reyting, chat va admin panel hali faol emas.
+Arabicbek uchun alohida Supabase Auth loyihasi yaratildi. Umumiy reyting, chat va admin panel hali faol emas.
 SQL sxemasida profil ruxsatlari va administrator roliga dastlabki tuzatishlar kiritilgan, lekin token va reyting ma’lumotlarini serverda ishonchli tasdiqlash, autentifikatsiya, RLS, takroriy so‘rovlar va parallel ro‘yxatdan o‘tish sinovlari yakunlanmagan. SQL faylini ishlab turgan ommaviy bazaga hali qo‘llamang.
 Pulli xaridlar va shaxsiy to‘lov rekvizitlari o‘chirilgan; ular alohida tasdiq va xavfsiz to‘lov sozlamalaridan keyin yoqiladi.
 
 ## 3-versiya: Deutschbek tartibidagi autentifikatsiya
 
 Kirish va ro‘yxatdan o‘tish shakllari ko‘rinadi. Ular alohida Arabicbek Supabase loyihasiga mo‘ljallangan. 
-`ARABICBEK_CONFIG` ichidagi `supabaseUrl` va `supabaseKey` bo‘sh: haqiqiy hisob uchun loyihaning URL va **publishable/anon** kaliti kiritilishi kerak. **Secret/service_role kalitini GitHub'da saqlamang.**
+`ARABICBEK_CONFIG` ichidagi `supabaseUrl` va `supabaseKey` yangi Arabicbek loyihasi URL va **publishable** kaliti bilan sozlangan. **Secret/service_role kalitini GitHub'da saqlamang.**
 Supabase Auth Email provider va email tasdiqlash sozlamalarini yoqing; Site URL: https://bek155.github.io/arabicbek/
 Dastlab faqat Auth ishlaydi: email hisobining username'i Auth metadata'da, o‘quv natijalari esa qurilmada UID bo‘yicha alohida saqlanadi. Username bu yerda ko‘rinadigan nom, noyob identifikator email hisobidir.
 `cloudFeaturesEnabled: false` holatini saqlang: umumiy reyting, chat, admin, to‘lov va bulutli progress bazasi alohida xavfsizlik sinovi talab qiladi. Auth uchun SQL faylini ishga tushirish shart emas.
+
+## 4-versiya: Supabase loyihasi
+Arabicbek alohida loyiha (Mumbai, Free tashkilot) bilan bog‘langan. Hozir faqat Auth ishlatishga mo‘ljallangan. Email tasdiqlash URL va SMTP sozlamalarini Dashboard orqali tekshirish talab etiladi; standart SMTP tashkilot a’zolari bilan cheklangan. Ommaviy ro‘yxatdan o‘tishni server tomonda sinovdan o‘tkazmasdan tasdiqlangan deb hisoblamang.

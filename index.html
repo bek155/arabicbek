@@ -3,7 +3,19 @@
 <head>
 <meta charset="utf-8">
 <script>
-var APP_VERSION = 3;
+var APP_VERSION = 4;
+// Clear sensitive Auth redirect fragments before rendering or loading third-party resources.
+var arabicbekAuthReturn = null;
+try{
+  var callback = new URL(window.location.href);
+  var fragment = new URLSearchParams(callback.hash.slice(1));
+  if(fragment.has('access_token')||fragment.has('refresh_token')||fragment.has('error_description')||callback.searchParams.has('error_code')){
+    arabicbekAuthReturn=(fragment.has('error_description')||callback.searchParams.has('error_code'))?'error':'returned';
+    callback.hash='';
+    ['code','error','error_code','error_description'].forEach(function(k){callback.searchParams.delete(k)});
+    history.replaceState(null,'',callback.pathname+callback.search);
+  }
+}catch(e){}
 var arabicbekStorage = {
   prefix: 'arabicbek:',
   getItem: function(key){try{return localStorage.getItem(this.prefix+key)}catch(e){return null}},
@@ -21,7 +33,7 @@ try{document.documentElement.setAttribute('data-theme',arabicbekStorage.getItem(
 </script>
 <!-- Har yangi versiyani chiqarishda APP_VERSION, sw.js CACHE_NAME va ushbu ro‘yxatni yangilang. -->
 <script id="releaseNotes" type="application/json">
-[{"version":3,"notes":["Deutschbek singari email bilan kirish, ro‘yxatdan o‘tish va mehmon rejimi qayta ko‘rsatildi.","Hisoblarni alohida saqlash va autentifikatsiya tayyorlandi; Supabase ulanishi talab etiladi."]},{"version":2,"notes":["GitHub Pages uchun fayl nomlari, ikonkalar va oflayn saqlash tuzatildi.","Dastlabki 5 ta dars mehmon rejimida sinov uchun tayyorlandi.","Bulutli hisob va to‘lovlar to‘liq xavfsizlik sinovidan keyin yoqiladi."]},{"version":1,"notes":["Arabicbek ilovasining 1-versiyasi ishga tushirildi.","A1 bosqichining dastlabki 5 ta to‘liq darsi (28 harfli arab alifbosi, harakatlar, salomlashish, oila va sonlar) ochildi.","Arabcha talaffuz (TTS), so‘z kartochkalari, moslashtirish, marra, reyting va admin panel qo‘shildi."]}]
+[{"version":4,"notes":["Arabicbek alohida Supabase Auth loyihasiga ulandi.","Email hisoblari va qurilmadagi UID bo‘yicha alohida natijalar tayyor. Email tasdiqlash imkoniyati server sozlamalariga bog‘liq."]},{"version":3,"notes":["Deutschbek singari email bilan kirish, ro‘yxatdan o‘tish va mehmon rejimi qayta ko‘rsatildi.","Hisoblarni alohida saqlash va autentifikatsiya tayyorlandi; Supabase ulanishi talab etiladi."]},{"version":2,"notes":["GitHub Pages uchun fayl nomlari, ikonkalar va oflayn saqlash tuzatildi.","Dastlabki 5 ta dars mehmon rejimida sinov uchun tayyorlandi.","Bulutli hisob va to‘lovlar to‘liq xavfsizlik sinovidan keyin yoqiladi."]},{"version":1,"notes":["Arabicbek ilovasining 1-versiyasi ishga tushirildi.","A1 bosqichining dastlabki 5 ta to‘liq darsi (28 harfli arab alifbosi, harakatlar, salomlashish, oila va sonlar) ochildi.","Arabcha talaffuz (TTS), so‘z kartochkalari, moslashtirish, marra, reyting va admin panel qo‘shildi."]}]
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Arabicbek — Arab tili darslari</title>
@@ -393,8 +405,9 @@ details.adm-help pre{white-space:pre-wrap;background:var(--bg);border:1px solid 
 // Arabicbek uchun alohida Supabase loyihasining URL va ochiq (anon/publishable) kalitini kiriting.
 // Bo‘sh qoldirilsa, ilova mehmon rejimida to‘liq oflayn ishlaydi.
 window.ARABICBEK_CONFIG = {
-  supabaseUrl: "",
-  supabaseKey: "",
+  supabaseUrl: "https://ohdjkfbngpwoqfankuda.supabase.co",
+  supabaseKey: "sb_publishable_rUOomPRTIPQTNrbTPUsuxQ_vmX3gPdU",
+  authRedirect: "https://bek155.github.io/arabicbek/",
   cloudFeaturesEnabled: false,
   repositoryUrl: "https://github.com/bek155/arabicbek"
 };
@@ -1617,6 +1630,7 @@ function chk(r){
     if(r.ok)return j;
     var m=j.msg||j.error_description||j.message||j.error||'Xato';
     if(j.code==='email_not_confirmed'||/email not confirmed/i.test(m))m='Avval e-mailingizga kelgan tasdiqlash havolasini bosing, keyin qayta kiring.';
+    else if(j.code==='email_address_not_authorized')m='Email tasdiqlash xizmati hali barcha manzillar uchun ochilmagan. Administratorga murojaat qiling.';
     else if(j.code==='over_email_send_rate_limit'||/email rate limit/i.test(m))m='Tasdiqlash xatlarini yuborish limiti to‘lgan. Birozdan keyin qayta urinib ko‘ring.';
     else if(/invalid login/i.test(m))m='Email yoki parol noto‘g‘ri.';
     else if(/already registered/i.test(m))m='Bu email allaqachon ro‘yxatdan o‘tgan. “Kirish” ni tanlang.';
@@ -1628,7 +1642,7 @@ function chk(r){
 }
 function saveSess(d){if(!d.access_token||!d.refresh_token||!d.user||!d.user.id)throw new Error('Hisob sessiyasi olinmadi. Qayta kiring.');store.set('sb',{at:d.access_token,rt:d.refresh_token,exp:Date.now()+(d.expires_in||3600)*1000,uid:d.user.id,email:d.user.email})}
 function sbAuth(path,body){return fetch(SB_URL+path,{method:'POST',headers:{apikey:SB_KEY,'Content-Type':'application/json'},body:JSON.stringify(body)}).then(chk)}
-function sbSignup(u,e,pw){return sbAuth('/auth/v1/signup',{email:e,password:pw,data:{username:u}}).then(function(d){ if(!d.access_token){var notice=new Error('Emailingizni tekshiring. Tasdiqlash havolasi kelgan bo‘lsa, uni bosing va keyin “Kirish” ni tanlang.');notice.code='confirm_signup';throw notice;} saveSess(d); return d})}
+function sbSignup(u,e,pw){var redirect=String(CONFIG.authRedirect||'https://bek155.github.io/arabicbek/');return sbAuth('/auth/v1/signup?redirect_to='+encodeURIComponent(redirect),{email:e,password:pw,data:{username:u}}).then(function(d){ if(!d.access_token){var notice=new Error('Emailingizni tekshiring. Tasdiqlash havolasi kelgan bo‘lsa, uni bosing va keyin “Kirish” ni tanlang.');notice.code='confirm_signup';throw notice;} saveSess(d); return d})}
 function sbLogin(e,pw){return sbAuth('/auth/v1/token?grant_type=password',{email:e,password:pw}).then(function(d){saveSess(d);return d})}
 var sbRefresh;
 function sbToken(){var x=store.get('sb'); if(!x)return Promise.reject(new Error('Kirish kerak'));
@@ -1866,6 +1880,7 @@ function startTimer(){
   var mode='in', busy=false;
   var status=$("#authStatus"), success=$("#authSuccess"), password=$("#cp"), email=$("#ce"), submit=$("#cgo");
   if(!sbOn()){status.hidden=false;status.textContent="Email hisoblari hali ulanmagan. Hozircha mehmon rejimidan foydalaning.";}
+  else if(arabicbekAuthReturn){status.hidden=false;status.textContent=arabicbekAuthReturn==='error'?'Tasdiqlash havolasi ishlamadi yoki muddati o‘tgan. Qayta urinib ko‘ring.':'Tasdiqlash havolasidan qaytdingiz. E-mail va parolingiz bilan kiring.';}
   function setMode(m){
     if(busy)return;
     mode=m;
