@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <script>
-var APP_VERSION = 5;
+var APP_VERSION = 6;
 // Clear sensitive Auth redirect fragments before rendering or loading third-party resources.
 var arabicbekAuthReturn = null;
 try{
@@ -33,7 +33,7 @@ try{document.documentElement.setAttribute('data-theme',arabicbekStorage.getItem(
 </script>
 <!-- Har yangi versiyani chiqarishda APP_VERSION, sw.js CACHE_NAME va ushbu ro‘yxatni yangilang. -->
 <script id="releaseNotes" type="application/json">
-[{"version":5,"notes":["Arabcha talaffuz uchun ilova ichidagi MP3 audio kutubxonasi va ketma-ket tinglash qo‘shildi."]},{"version":4,"notes":["Arabicbek alohida Supabase Auth loyihasiga ulandi.","Email hisoblari va qurilmadagi UID bo‘yicha alohida natijalar tayyor. Email tasdiqlash imkoniyati server sozlamalariga bog‘liq."]},{"version":3,"notes":["Deutschbek singari email bilan kirish, ro‘yxatdan o‘tish va mehmon rejimi qayta ko‘rsatildi.","Hisoblarni alohida saqlash va autentifikatsiya tayyorlandi; Supabase ulanishi talab etiladi."]},{"version":2,"notes":["GitHub Pages uchun fayl nomlari, ikonkalar va oflayn saqlash tuzatildi.","Dastlabki 5 ta dars mehmon rejimida sinov uchun tayyorlandi.","Bulutli hisob va to‘lovlar to‘liq xavfsizlik sinovidan keyin yoqiladi."]},{"version":1,"notes":["Arabicbek ilovasining 1-versiyasi ishga tushirildi.","A1 bosqichining dastlabki 5 ta to‘liq darsi (28 harfli arab alifbosi, harakatlar, salomlashish, oila va sonlar) ochildi.","Arabcha talaffuz (TTS), so‘z kartochkalari, moslashtirish, marra, reyting va admin panel qo‘shildi."]}]
+[{"version":6,"notes":["Majburiy so‘zlar me’yori: A1 — 20, A2 — 25, B1 — 30, B2 — 35, C1 — 40.","A1 ning 5 ta darsi kengaytirildi, A2–C1 uchun dastlabki mavzuli lug‘at darslari qo‘shildi. Majburiy test barcha so‘zlarni qamrab oladi."]},{"version":5,"notes":["Arabcha talaffuz uchun ilova ichidagi MP3 audio kutubxonasi va ketma-ket tinglash qo‘shildi."]},{"version":4,"notes":["Arabicbek alohida Supabase Auth loyihasiga ulandi.","Email hisoblari va qurilmadagi UID bo‘yicha alohida natijalar tayyor. Email tasdiqlash imkoniyati server sozlamalariga bog‘liq."]},{"version":3,"notes":["Deutschbek singari email bilan kirish, ro‘yxatdan o‘tish va mehmon rejimi qayta ko‘rsatildi.","Hisoblarni alohida saqlash va autentifikatsiya tayyorlandi; Supabase ulanishi talab etiladi."]},{"version":2,"notes":["GitHub Pages uchun fayl nomlari, ikonkalar va oflayn saqlash tuzatildi.","Dastlabki 5 ta dars mehmon rejimida sinov uchun tayyorlandi.","Bulutli hisob va to‘lovlar to‘liq xavfsizlik sinovidan keyin yoqiladi."]},{"version":1,"notes":["Arabicbek ilovasining 1-versiyasi ishga tushirildi.","A1 bosqichining dastlabki 5 ta to‘liq darsi (28 harfli arab alifbosi, harakatlar, salomlashish, oila va sonlar) ochildi.","Arabcha talaffuz (TTS), so‘z kartochkalari, moslashtirish, marra, reyting va admin panel qo‘shildi."]}]
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Arabicbek — Arab tili darslari</title>
@@ -544,7 +544,17 @@ var A1_LESSONS = [
       ["مُعَلِّمٌ", "o‘qituvchi", "mu‘allimun"],
       ["اِسْمٌ", "ism", "ismun"],
       ["كَلِمَةٌ", "so‘z", "kalimatun"],
-      ["حَرْفٌ", "harf", "harfun"]
+      ["حَرْفٌ", "harf", "harfun"],
+      ["وَرَقَةٌ", "qog‘oz varag‘i", "waraqatun"],
+      ["مِمْحَاةٌ", "o‘chirg‘ich", "mimha:tun"],
+      ["مِسْطَرَةٌ", "chizg‘ich", "mistaratun"],
+      ["سَبُّورَةٌ", "doska", "sabbu:ratun"],
+      ["طَبْشُورَةٌ", "bo‘r", "tabshu:ratun"],
+      ["مَكْتَبٌ", "yozuv stoli", "maktabun"],
+      ["مَكْتَبَةٌ", "kutubxona", "maktabatun"],
+      ["دَرْسٌ", "dars", "darsun"],
+      ["لُغَةٌ", "til", "lug‘atun"],
+      ["صَفْحَةٌ", "sahifa", "safhatun"]
     ]
   },
   {
@@ -609,7 +619,17 @@ var A1_LESSONS = [
       ["قَصِيرٌ", "qisqa", "qasi:run"],
       ["سَهْلٌ", "oson", "sahlun"],
       ["صَعْبٌ", "qiyin", "sa‘bun"],
-      ["مُهِمٌّ", "muhim", "muhimmun"]
+      ["مُهِمٌّ", "muhim", "muhimmun"],
+      ["تَنْوِينٌ", "tanvin", "tanwi:nun"],
+      ["مَدٌّ", "cho‘zish (mad)", "maddun"],
+      ["صَوْتٌ", "tovush", "sawtun"],
+      ["قِرَاءَةٌ", "o‘qish", "qira:atun"],
+      ["كِتَابَةٌ", "yozish", "kita:batun"],
+      ["نُطْقٌ", "talaffuz", "nutqun"],
+      ["مِثَالٌ", "misol", "misa:lun"],
+      ["صَحِيحٌ", "to‘g‘ri", "sahi:hun"],
+      ["خَطَأٌ", "xato", "xata’un"],
+      ["وَاضِحٌ", "aniq, ravshan", "wa:dihun"]
     ]
   },
   {
@@ -678,7 +698,17 @@ var A1_LESSONS = [
       ["الْحَمْدُ لِلَّهِ", "Alhamdulillah (Allohga hamd)", "al-hamdu lilla:h"],
       ["إِلَى اللِّقَاءِ", "Ko‘rishguncha", "ilal-liqo:"],
       ["آسِفٌ", "Kechirasiz / Afsusdaman", "a:sifun"],
-      ["لَا بَأْسَ", "Hechqisi yo‘q", "la: ba’sa"]
+      ["لَا بَأْسَ", "Hechqisi yo‘q", "la: ba’sa"],
+      ["مَرْحَبًا", "salom", "marhaban"],
+      ["صَبَاحُ النُّورِ", "xayrli tongga javob", "saba:hun-nu:r"],
+      ["مَسَاءُ النُّورِ", "xayrli kechga javob", "masa:un-nu:r"],
+      ["كَيْفَ حَالُكِ؟", "ahvolingiz qalay? (ayolga)", "kayfa ha:luki"],
+      ["أَسْكُنُ فِي", "men …da yashayman", "askunu fi:"],
+      ["مَدِينَةٌ", "shahar", "madi:natun"],
+      ["بَلَدٌ", "mamlakat", "baladun"],
+      ["سَعِيدٌ", "xursand (erkak)", "sa‘i:dun"],
+      ["سَعِيدَةٌ", "xursand (ayol)", "sa‘i:datun"],
+      ["تَفَضَّلْ", "marhamat (erkakka)", "tafaddal"]
     ]
   },
   {
@@ -745,7 +775,17 @@ var A1_LESSONS = [
       ["هٰذِهِ", "bu (ayol jins)", "ha:zihi"],
       ["مَنْ؟", "kim?", "man"],
       ["مَا؟", "nima?", "ma:"],
-      ["طَالِبَةٌ", "talaba qiz", "to:libatun"]
+      ["طَالِبَةٌ", "talaba qiz", "to:libatun"],
+      ["أَنْتُمْ", "sizlar", "antum"],
+      ["هُمْ", "ular (erkaklar yoki aralash)", "hum"],
+      ["عَمٌّ", "amaki", "‘ammun"],
+      ["عَمَّةٌ", "amma", "‘ammatun"],
+      ["خَالٌ", "tog‘a", "xa:lun"],
+      ["خَالَةٌ", "xola", "xa:latun"],
+      ["زَوْجٌ", "er", "zawjun"],
+      ["زَوْجَةٌ", "xotin", "zawjatun"],
+      ["طِفْلٌ", "kichik bola", "tiflun"],
+      ["وَالِدَانِ", "ota-ona", "wa:lida:ni"]
     ]
   },
   {
@@ -806,7 +846,17 @@ var A1_LESSONS = [
       ["عِنْدِي", "menda bor", "‘indi:"],
       ["فِي", "ichida / -da", "fi:"],
       ["كُتُبٌ", "kitoblar", "kutubun"],
-      ["صَفْرٌ", "nol (0)", "sifrun"]
+      ["صَفْرٌ", "nol (0)", "sifrun"],
+      ["أَحَدَ عَشَرَ", "o‘n bir (11)", "ahada ‘ashara"],
+      ["اِثْنَا عَشَرَ", "o‘n ikki (12)", "isna: ‘ashara"],
+      ["عِشْرُونَ", "yigirma (20)", "‘ishru:na"],
+      ["ثَلَاثُونَ", "o‘ttiz (30)", "sala:su:na"],
+      ["أَرْبَعُونَ", "qirq (40)", "arba‘u:na"],
+      ["خَمْسُونَ", "ellik (50)", "xamsu:na"],
+      ["مِائَةٌ", "yuz (100)", "mi’atun"],
+      ["أَلْفٌ", "ming (1000)", "alfun"],
+      ["عَدَدٌ", "son, miqdor", "‘adadun"],
+      ["رَقْمٌ", "raqam", "raqm(un)"]
     ]
   }
 ];
@@ -940,9 +990,683 @@ function courseLesson(lesson){
     words:lesson.words, must:lesson.must, ex:questions
   };
 }
+var MANDATORY_COUNTS = {A1:20,A2:25,B1:30,B2:35,C1:40};
+var STARTER_VOCAB = {
+  "A2": {
+    "title": "Kundalik muloqot va xizmatlar",
+    "must": [
+      [
+        "مَوْعِدٌ",
+        "uchrashuv vaqti",
+        "maw‘idun"
+      ],
+      [
+        "مَحَطَّةٌ",
+        "bekat",
+        "mahattatun"
+      ],
+      [
+        "تَذْكِرَةٌ",
+        "chipta",
+        "tazkiratun"
+      ],
+      [
+        "رِحْلَةٌ",
+        "sayohat",
+        "rihlatun"
+      ],
+      [
+        "مَطَارٌ",
+        "aeroport",
+        "mata:run"
+      ],
+      [
+        "فُنْدُقٌ",
+        "mehmonxona",
+        "funduqun"
+      ],
+      [
+        "مَطْعَمٌ",
+        "restoran",
+        "mat‘amun"
+      ],
+      [
+        "سُوقٌ",
+        "bozor",
+        "su:qun"
+      ],
+      [
+        "سِعْرٌ",
+        "narx",
+        "si‘run"
+      ],
+      [
+        "خُبْزٌ",
+        "non",
+        "xubzun"
+      ],
+      [
+        "حَلِيبٌ",
+        "sut",
+        "hali:bun"
+      ],
+      [
+        "خَضْرَاوَاتٌ",
+        "sabzavotlar",
+        "xadra:wa:tun"
+      ],
+      [
+        "فَاكِهَةٌ",
+        "meva",
+        "fa:kihatun"
+      ],
+      [
+        "مَلَابِسُ",
+        "kiyim-kechak",
+        "mala:bisu"
+      ],
+      [
+        "صَيْدَلِيَّةٌ",
+        "dorixona",
+        "saydaliyyatun"
+      ],
+      [
+        "طَبِيبٌ",
+        "shifokor",
+        "tabi:bun"
+      ],
+      [
+        "مَرِيضٌ",
+        "bemor",
+        "mari:dun"
+      ],
+      [
+        "مُسْتَشْفًى",
+        "shifoxona",
+        "mustashfan"
+      ],
+      [
+        "شَارِعٌ",
+        "ko‘cha",
+        "sha:ri‘un"
+      ],
+      [
+        "جِسْرٌ",
+        "ko‘prik",
+        "jisrun"
+      ],
+      [
+        "عُنْوَانٌ",
+        "manzil",
+        "‘unwa:nun"
+      ],
+      [
+        "قَرِيبٌ",
+        "yaqin",
+        "qari:bun"
+      ],
+      [
+        "بَعِيدٌ",
+        "uzoq",
+        "ba‘i:dun"
+      ],
+      [
+        "اِشْتَرَى",
+        "sotib oldi",
+        "ishtara:"
+      ],
+      [
+        "اِنْتَظَرَ",
+        "kutdi",
+        "intazara"
+      ]
+    ]
+  },
+  "B1": {
+    "title": "Ta’lim, ish va jamiyat",
+    "must": [
+      [
+        "تَجْرِبَةٌ",
+        "tajriba",
+        "tajribatun"
+      ],
+      [
+        "مَهَارَةٌ",
+        "ko‘nikma",
+        "maha:ratun"
+      ],
+      [
+        "مَسْؤُولِيَّةٌ",
+        "mas’uliyat",
+        "mas’u:liyyatun"
+      ],
+      [
+        "مُقَابَلَةٌ",
+        "suhbat, uchrashuv",
+        "muqa:balatun"
+      ],
+      [
+        "وَظِيفَةٌ",
+        "ish lavozimi",
+        "wazi:fatun"
+      ],
+      [
+        "مُؤَسَّسَةٌ",
+        "muassasa",
+        "mu’assasatun"
+      ],
+      [
+        "مُشْرُوعٌ",
+        "loyiha",
+        "mashru:‘un"
+      ],
+      [
+        "نَتِيجَةٌ",
+        "natija",
+        "nati:jatun"
+      ],
+      [
+        "قَرَارٌ",
+        "qaror",
+        "qara:run"
+      ],
+      [
+        "فُرْصَةٌ",
+        "imkoniyat",
+        "fursatun"
+      ],
+      [
+        "هَدَفٌ",
+        "maqsad",
+        "hadafun"
+      ],
+      [
+        "خُطَّةٌ",
+        "reja",
+        "xuttatun"
+      ],
+      [
+        "تَقْرِيرٌ",
+        "hisobot",
+        "taqri:run"
+      ],
+      [
+        "مَعْلُومَاتٌ",
+        "ma’lumotlar",
+        "ma‘lu:ma:tun"
+      ],
+      [
+        "مَصْدَرٌ",
+        "manba",
+        "masdarun"
+      ],
+      [
+        "مُشْكِلَةٌ",
+        "muammo",
+        "mushkilatun"
+      ],
+      [
+        "حَلٌّ",
+        "yechim",
+        "hallun"
+      ],
+      [
+        "سَبَبٌ",
+        "sabab",
+        "sababun"
+      ],
+      [
+        "تَأْثِيرٌ",
+        "ta’sir",
+        "ta’si:run"
+      ],
+      [
+        "مُجْتَمَعٌ",
+        "jamiyat",
+        "mujtama‘un"
+      ],
+      [
+        "ثَقَافَةٌ",
+        "madaniyat",
+        "saqa:fatun"
+      ],
+      [
+        "عَادَةٌ",
+        "odat",
+        "‘a:datun"
+      ],
+      [
+        "تَعَاوُنٌ",
+        "hamkorlik",
+        "ta‘a:wunun"
+      ],
+      [
+        "اِحْتِرَامٌ",
+        "hurmat",
+        "ihtira:mun"
+      ],
+      [
+        "تَطَوُّرٌ",
+        "rivojlanish",
+        "tatawwurun"
+      ],
+      [
+        "نَجَاحٌ",
+        "muvaffaqiyat",
+        "naja:hun"
+      ],
+      [
+        "فَشَلٌ",
+        "muvaffaqiyatsizlik",
+        "fashalun"
+      ],
+      [
+        "اِقْتَرَحَ",
+        "taklif qildi",
+        "iqtaraha"
+      ],
+      [
+        "نَاقَشَ",
+        "muhokama qildi",
+        "na:qasha"
+      ],
+      [
+        "حَقَّقَ",
+        "amalga oshirdi",
+        "haqqaqa"
+      ]
+    ]
+  },
+  "B2": {
+    "title": "Iqtisodiyot, axborot va atrof-muhit",
+    "must": [
+      [
+        "اِقْتِصَادٌ",
+        "iqtisodiyot",
+        "iqtisa:dun"
+      ],
+      [
+        "اِسْتِثْمَارٌ",
+        "investitsiya",
+        "istisma:run"
+      ],
+      [
+        "إِنْتَاجٌ",
+        "ishlab chiqarish",
+        "inta:jun"
+      ],
+      [
+        "اِسْتِهْلَاكٌ",
+        "iste’mol",
+        "istihla:kun"
+      ],
+      [
+        "مُنَافَسَةٌ",
+        "raqobat",
+        "muna:fasatun"
+      ],
+      [
+        "مِيزَانِيَّةٌ",
+        "byudjet",
+        "mi:za:niyyatun"
+      ],
+      [
+        "تَضَخُّمٌ",
+        "inflyatsiya",
+        "tadax-xumun"
+      ],
+      [
+        "بَطَالَةٌ",
+        "ishsizlik",
+        "bata:latun"
+      ],
+      [
+        "دَخْلٌ",
+        "daromad",
+        "daxlun"
+      ],
+      [
+        "نَفَقَاتٌ",
+        "xarajatlar",
+        "nafaqa:tun"
+      ],
+      [
+        "مَوَارِدُ",
+        "resurslar",
+        "mawa:ridu"
+      ],
+      [
+        "اِسْتِدَامَةٌ",
+        "barqarorlik",
+        "istida:matun"
+      ],
+      [
+        "تَلَوُّثٌ",
+        "ifloslanish",
+        "talawwusun"
+      ],
+      [
+        "مُنَاخٌ",
+        "iqlim",
+        "muna:xun"
+      ],
+      [
+        "طَاقَةٌ مُتَجَدِّدَةٌ",
+        "qayta tiklanuvchi energiya",
+        "ta:qatun mutajaddidatun"
+      ],
+      [
+        "إِعَادَةُ التَّدْوِيرِ",
+        "qayta ishlash",
+        "i‘a:datu t-tadwi:r"
+      ],
+      [
+        "تَنَوُّعٌ",
+        "xilma-xillik",
+        "tanawwu‘un"
+      ],
+      [
+        "نِظَامٌ بِيئِيٌّ",
+        "ekotizim",
+        "niza:mun bi:’iyyun"
+      ],
+      [
+        "وَعْيٌ",
+        "xabardorlik, anglash",
+        "wa‘yun"
+      ],
+      [
+        "حَمْلَةٌ",
+        "kampaniya",
+        "hamlatun"
+      ],
+      [
+        "وَسَائِلُ الإِعْلَامِ",
+        "ommaviy axborot vositalari",
+        "wasa:’ilu l-i‘la:m"
+      ],
+      [
+        "مِصْدَاقِيَّةٌ",
+        "ishonchlilik",
+        "misda:qiyyatun"
+      ],
+      [
+        "مَحْتَوًى",
+        "mazmun, kontent",
+        "muhtawan"
+      ],
+      [
+        "خُصُوصِيَّةٌ",
+        "maxfiylik, shaxsiylik",
+        "xusu:siyyatun"
+      ],
+      [
+        "بَيَانَاتٌ",
+        "ma’lumotlar (data)",
+        "baya:na:tun"
+      ],
+      [
+        "خَوَارِزْمِيَّةٌ",
+        "algoritm",
+        "xawa:rizmiyyatun"
+      ],
+      [
+        "اِبْتِكَارٌ",
+        "innovatsiya",
+        "ibtika:run"
+      ],
+      [
+        "تَحْلِيلٌ",
+        "tahlil",
+        "tahli:lun"
+      ],
+      [
+        "مُقَارَنَةٌ",
+        "taqqoslash",
+        "muqa:ranatun"
+      ],
+      [
+        "مُؤَشِّرٌ",
+        "ko‘rsatkich",
+        "mu’ashshirun"
+      ],
+      [
+        "تَوَازُنٌ",
+        "muvozanat",
+        "tawa:zunun"
+      ],
+      [
+        "تَحَدٍّ",
+        "qiyinchilik, sinov",
+        "tahaddin"
+      ],
+      [
+        "تَدَابِيرُ",
+        "chora-tadbirlar",
+        "tada:bi:ru"
+      ],
+      [
+        "اِسْتِرَاتِيجِيَّةٌ",
+        "strategiya",
+        "istira:ti:jiyyatun"
+      ],
+      [
+        "تَبَنَّى",
+        "qabul qildi, o‘zlashtirdi",
+        "tabanna:"
+      ]
+    ]
+  },
+  "C1": {
+    "title": "Akademik, falsafiy va tahliliy lug‘at",
+    "must": [
+      [
+        "مَنْهَجِيَّةٌ",
+        "metodologiya",
+        "manhajiyyatun"
+      ],
+      [
+        "فَرَضِيَّةٌ",
+        "gipoteza",
+        "faradiyyatun"
+      ],
+      [
+        "إِشْكَالِيَّةٌ",
+        "muammoli masala",
+        "ishka:liyyatun"
+      ],
+      [
+        "اِسْتِدْلَالٌ",
+        "dalillardan xulosa chiqarish",
+        "istidla:lun"
+      ],
+      [
+        "اِسْتِنْبَاطٌ",
+        "mantiqiy keltirib chiqarish",
+        "istinba:tun"
+      ],
+      [
+        "اِسْتِقْرَاءٌ",
+        "induktiv tahlil",
+        "istiqra:’un"
+      ],
+      [
+        "مُسَلَّمَةٌ",
+        "aksioma",
+        "musallamatun"
+      ],
+      [
+        "مَفْهُومٌ",
+        "tushuncha",
+        "mafhu:mun"
+      ],
+      [
+        "مُصْطَلَحٌ",
+        "atama",
+        "mustalahun"
+      ],
+      [
+        "مُقَارَبَةٌ",
+        "yondashuv",
+        "muqa:rabatun"
+      ],
+      [
+        "مَنْظُورٌ",
+        "nuqtayi nazar",
+        "manzu:run"
+      ],
+      [
+        "سِيَاقٌ",
+        "kontekst",
+        "siya:qun"
+      ],
+      [
+        "بِنْيَةٌ",
+        "tuzilma",
+        "binyatun"
+      ],
+      [
+        "ظَاهِرَةٌ",
+        "hodisa",
+        "za:hiratun"
+      ],
+      [
+        "مُتَغَيِّرٌ",
+        "o‘zgaruvchi",
+        "mutag‘ayyirun"
+      ],
+      [
+        "مِعْيَارٌ",
+        "mezon",
+        "mi‘ya:run"
+      ],
+      [
+        "مُعْطَيَاتٌ",
+        "boshlang‘ich ma’lumotlar",
+        "mu‘taya:tun"
+      ],
+      [
+        "عَيِّنَةٌ",
+        "tanlanma, namuna",
+        "‘ayyinatun"
+      ],
+      [
+        "اِرْتِبَاطٌ",
+        "bog‘liqlik",
+        "irtiba:tun"
+      ],
+      [
+        "سَبَبِيَّةٌ",
+        "sababiylik",
+        "sababiyyatun"
+      ],
+      [
+        "تَنَاقُضٌ",
+        "ziddiyat",
+        "tana:qudun"
+      ],
+      [
+        "مُفَارَقَةٌ",
+        "paradoks",
+        "mufa:raqatun"
+      ],
+      [
+        "اِتِّسَاقٌ",
+        "izchillik",
+        "ittisa:qun"
+      ],
+      [
+        "مَوْضُوعِيَّةٌ",
+        "xolislik",
+        "mawdu:‘iyyatun"
+      ],
+      [
+        "تَحَيُّزٌ",
+        "tarafkashlik",
+        "tahayyuzun"
+      ],
+      [
+        "مَشْرُوعِيَّةٌ",
+        "qonuniylik, legitimlik",
+        "mashru:‘iyyatun"
+      ],
+      [
+        "حَوْكَمَةٌ",
+        "samarali boshqaruv",
+        "hawkamatun"
+      ],
+      [
+        "شَفَافِيَّةٌ",
+        "shaffoflik",
+        "shafa:fiyyatun"
+      ],
+      [
+        "مُسَاءَلَةٌ",
+        "hisobdorlik",
+        "musa:’alatun"
+      ],
+      [
+        "تَفَاوُتٌ",
+        "tafovut",
+        "tafa:wutun"
+      ],
+      [
+        "تَهْمِيشٌ",
+        "chetga surish",
+        "tahmi:shun"
+      ],
+      [
+        "تَحَوُّلٌ",
+        "tub o‘zgarish",
+        "tahawwulun"
+      ],
+      [
+        "اِسْتِشْرَافٌ",
+        "istiqbolni oldindan o‘rganish",
+        "istishra:fun"
+      ],
+      [
+        "مُوَاءَمَةٌ",
+        "muvofiqlashtirish",
+        "muwa:’amatun"
+      ],
+      [
+        "اِسْتِيعَابٌ",
+        "anglab o‘zlashtirish",
+        "isti:‘a:bun"
+      ],
+      [
+        "تَجْرِيدٌ",
+        "abstraksiyalash",
+        "tajri:dun"
+      ],
+      [
+        "تَأْوِيلٌ",
+        "talqin",
+        "ta’wi:lun"
+      ],
+      [
+        "تَقْوِيمٌ",
+        "baholash va tuzatish",
+        "taqwi:mun"
+      ],
+      [
+        "اِسْتِخْلَاصٌ",
+        "xulosa chiqarib olish",
+        "istixla:sun"
+      ],
+      [
+        "تَكْيِيفٌ",
+        "moslashtirish, sharoitga muvofiqlash",
+        "takyi:fun"
+      ]
+    ]
+  }
+};
 var BUILTIN = { A1: A1_LESSONS.map(courseLesson) };
+Object.keys(STARTER_VOCAB).forEach(function(id){var p=STARTER_VOCAB[id]; BUILTIN[id]=[{title:p.title,kind:"Majburiy lug‘at",lesson:"Bosqichning birinchi mavzuli lug‘at darsi",v7:true,vocabOnly:true,must:p.must}];});
 
-function VQ(w){
+function VQ(w,limit){
   var uz=w.map(function(x){return x[1]}), ar=w.map(function(x){return x[0]});
   function pick(pool,ok){var r=[];pool.slice().sort(function(){return Math.random()-.5}).forEach(function(v){if(r.length<3&&v!==ok&&r.indexOf(v)<0)r.push(v)});return r}
   var qs=w.map(function(x){
@@ -950,7 +1674,7 @@ function VQ(w){
     return d ? {q:'„'+x[0]+'“ — o‘zbekcha ma’nosi?',o:[x[1]].concat(pick(uz,x[1])),sq:x[0]}
              : {q:'„'+x[1]+'“ — arabchasi?',o:[x[0]].concat(pick(ar,x[0])),sa:x[0]};
   });
-  return qs.sort(function(){return Math.random()-.5}).slice(0,30);
+  return qs.sort(function(){return Math.random()-.5}).slice(0,limit==null?30:limit);
 }
 
 // ===== OVOZ (Arabcha TTS + audio) =====
@@ -1318,11 +2042,11 @@ function home(){
 function level(id){
   var items=getMergedLessons(id), ready=items.filter(Boolean).length, total=Math.max(tpl(id),items.length);
   var h='<button class="back" id="bk">‹ Bosqichlar</button><h2 class="section-title">'+esc(levelName(id))+
-    '</h2><p class="m">'+ready+' / '+total+' dars tayyor · 💎 '+gmBal()+'</p><div class="lesson-list" data-level="'+esc(id)+'" data-plan="'+currentPlan()+'">';
+    '</h2><p class="m">'+ready+' / '+total+' dars tayyor · har darsda '+MANDATORY_COUNTS[id]+' ta majburiy so‘z · 💎 '+gmBal()+'</p><div class="lesson-list" data-level="'+esc(id)+'" data-plan="'+currentPlan()+'">';
   for(var i=0;i<items.length;i++){
     var item=items[i];
     if(!item) continue;
-    var done=store.get(lessonProgressKey('done',id,i,'f'))!=null;
+    var done=store.get(lessonProgressKey('done',id,i,item.vocabOnly?'mt':'f'))!=null;
     var locked=isLocked(id,i);
     h+='<button type="button" class="lv lesson-card" data-i="'+i+'"><i>'+(i+1)+'</i><div><span>'+esc(item.title)+'</span>'+
        '<small>'+esc(item.kind||'Dars')+(done?' · Bajarildi ✓':locked?' · 🔒 '+gmCost(id,i)+' 💎':'')+'</small></div><b aria-hidden="true">›</b></button>';
@@ -2551,6 +3275,7 @@ function adminPanel(){
     var er=$("#ce2"), btn=this; er.textContent='';
     if(!PARSED||PARSED.errors.length) return;
     var lv=$("#clv").value, sl=+$("#csl").value, o=PARSED.lesson;
+    if(nz(o.must)!==MANDATORY_COUNTS[lv]){er.textContent=lv+' uchun aynan '+MANDATORY_COUNTS[lv]+' ta majburiy so‘z kerak (faylda '+nz(o.must)+' ta).';return;}
     if(getMergedLessons(lv,true)[sl]){ er.textContent='Bu mavzu raqami band. Boshqa raqamni tanlang.'; return; }
     btn.disabled=true;
     api('/rest/v1/lessons?on_conflict=level,slot','POST',{level:lv,slot:sl,title:o.title,data:o,updated_at:new Date().toISOString()},'resolution=merge-duplicates,return=minimal').then(function(){
@@ -3145,6 +3870,14 @@ function finalPool(t,id){
 function menu7(id,i,t){
   function dn(k){ return store.get(lessonProgressKey('done',id,i,k))!=null?' ✓':'' }
   var W=nz(t.words), M=nz(t.must), E=nz(t.ex);
+  if(t.vocabOnly){
+    $("#view").innerHTML='<button class="back" id="bk">‹ '+esc(levelName(id))+' darslari</button><h2>'+esc(t.title)+'</h2><p class="m">'+M+' ta majburiy so‘z · audio, kartochkalar va test</p>'+
+      '<button class="btn" id="a4">⭐ Majburiy so‘zlar ('+M+' ta)'+dn('m')+'</button><button class="btn alt" id="a5">✍️ Majburiy so‘zlar testi ('+M+' savol)'+dn('mt')+'</button>';
+    $("#bk").onclick=function(){level(id)};
+    $("#a4").onclick=function(){wview(id,i,t,'must','Majburiy so‘zlar','m')};
+    $("#a5").onclick=function(){wtest(id,i,t,'must','mt')};
+    window.scrollTo(0,0);return;
+  }
   var T=nz(t.final)?Math.min(30,nz(t.final)):Math.min(30,E+Math.min(W,30)+Math.min(M,30));
   var S=[
     ['📖 1. Mavzuni o‘qish'+dn('r'), nz(t.doc)>0, function(){doc(id,i,t)}],
@@ -3185,7 +3918,7 @@ function wview(id,i,t,f,label,key){
 function wtest(id,i,t,f,key){
   var w=t[f]||[];
   if(w.length<2){ toast('Test uchun kamida 2 ta so‘z kerak.'); return; }
-  quiz(id,i,{quiz:VQ(w),parent:t,key:key,title:t.title,again:function(){wtest(id,i,t,f,key)}},0,0);
+  quiz(id,i,{quiz:VQ(w,f==='must'?w.length:30),parent:t,key:key,title:t.title,again:function(){wtest(id,i,t,f,key)}},0,0);
 }
 function finalIntro(id,i,t){
   var qs=finalPool(t,id);
