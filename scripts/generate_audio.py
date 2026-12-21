@@ -56,6 +56,9 @@ if __name__ == "__main__":
         generated = {}
         for i, s in enumerate(targets):
             name = hashlib.sha256(s.encode()).hexdigest()[:24]+".mp3"
+            if (OUT/name).is_file() and (OUT/name).stat().st_size >= 400:
+                generated[s] = "audio/"+name
+                continue
             with wave.open(str(tmp/"clip.wav"), "wb") as wav:
                 voice.synthesize_wav(s, wav)
             subprocess.run(["ffmpeg","-nostdin","-v","error","-y","-i",str(tmp/"clip.wav"),"-codec:a","libmp3lame","-b:a","48k",str(OUT/name)],check=True)
