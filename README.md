@@ -40,3 +40,7 @@ Arabicbek alohida loyiha (Mumbai, Free tashkilot) bilan bog‘langan. Hozir faqa
 ## Arabcha MP3 talaffuz
 
 `audio/index.js` va MP3 fayllari GitHub Actions orqali Piper ClArTTS modeli yordamida yaratiladi. Brauzer ovoz paketidan mustaqil ishlaydi; birinchi tinglashda internet kerak, avval tinglangan fayllar PWA keshida saqlanishi mumkin. Yangi darslarga audio qo‘shishda Generate Arabic pronunciation workflow'ini qayta ishga tushiring. Sun’iy talaffuzni o‘qituvchi tekshirishi tavsiya etiladi.
+
+## v6 — Majburiy lug‘at
+
+A1: har bir mavjud darsda 20 ta (5 dars); A2: 25 ta, B1: 30 ta, B2: 35 ta, C1: 40 ta (birinchi mavzuli lug‘at darslari). Jami 230 ta majburiy lug‘at yozuvi, barchasi MP3 bilan ta’minlangan. Keyingi Word darslari uchun majburiy so‘zlar soni bosqich bo‘yicha tekshiriladi; yangi audio fayllar alohida generatsiya qilinadi. Ovozlar sun’iy talaffuz; o‘qituvchi tekshiruvi tavsiya etiladi.
