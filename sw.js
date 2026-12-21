@@ -1,6 +1,6 @@
 const CACHE_PREFIX = 'arabicbek:' + self.registration.scope + ':';
-const CACHE_NAME = CACHE_PREFIX + 'v6';
-const STATIC_ASSETS = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon.svg', './audio/index.js'];
+const CACHE_NAME = CACHE_PREFIX + 'v7';
+const STATIC_ASSETS = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon.svg', './audio/index.js', './arena.js', './arena.css'];
 const ASSET_URLS = new Set(STATIC_ASSETS.map(p => new URL(p, self.registration.scope).href));
 
 self.addEventListener('install', event => {

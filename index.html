@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <script>
-var APP_VERSION = 6;
+var APP_VERSION = 7;
 // Clear sensitive Auth redirect fragments before rendering or loading third-party resources.
 var arabicbekAuthReturn = null;
 try{
@@ -33,10 +33,11 @@ try{document.documentElement.setAttribute('data-theme',arabicbekStorage.getItem(
 </script>
 <!-- Har yangi versiyani chiqarishda APP_VERSION, sw.js CACHE_NAME va ushbu ro‘yxatni yangilang. -->
 <script id="releaseNotes" type="application/json">
-[{"version":6,"notes":["Majburiy so‘zlar me’yori: A1 — 20, A2 — 25, B1 — 30, B2 — 35, C1 — 40.","A1 ning 5 ta darsi kengaytirildi, A2–C1 uchun dastlabki mavzuli lug‘at darslari qo‘shildi. Majburiy test barcha so‘zlarni qamrab oladi."]},{"version":5,"notes":["Arabcha talaffuz uchun ilova ichidagi MP3 audio kutubxonasi va ketma-ket tinglash qo‘shildi."]},{"version":4,"notes":["Arabicbek alohida Supabase Auth loyihasiga ulandi.","Email hisoblari va qurilmadagi UID bo‘yicha alohida natijalar tayyor. Email tasdiqlash imkoniyati server sozlamalariga bog‘liq."]},{"version":3,"notes":["Deutschbek singari email bilan kirish, ro‘yxatdan o‘tish va mehmon rejimi qayta ko‘rsatildi.","Hisoblarni alohida saqlash va autentifikatsiya tayyorlandi; Supabase ulanishi talab etiladi."]},{"version":2,"notes":["GitHub Pages uchun fayl nomlari, ikonkalar va oflayn saqlash tuzatildi.","Dastlabki 5 ta dars mehmon rejimida sinov uchun tayyorlandi.","Bulutli hisob va to‘lovlar to‘liq xavfsizlik sinovidan keyin yoqiladi."]},{"version":1,"notes":["Arabicbek ilovasining 1-versiyasi ishga tushirildi.","A1 bosqichining dastlabki 5 ta to‘liq darsi (28 harfli arab alifbosi, harakatlar, salomlashish, oila va sonlar) ochildi.","Arabcha talaffuz (TTS), so‘z kartochkalari, moslashtirish, marra, reyting va admin panel qo‘shildi."]}]
+[{"version":7,"notes":["Arabicbek Arena: yakka o‘yin, jumla to‘ldirish, ovozli test, jamoaviy poyga, xatolar daftari va onlayn turnir."]},{"version":6,"notes":["Majburiy so‘zlar me’yori: A1 — 20, A2 — 25, B1 — 30, B2 — 35, C1 — 40.","A1 ning 5 ta darsi kengaytirildi, A2–C1 uchun dastlabki mavzuli lug‘at darslari qo‘shildi. Majburiy test barcha so‘zlarni qamrab oladi."]},{"version":5,"notes":["Arabcha talaffuz uchun ilova ichidagi MP3 audio kutubxonasi va ketma-ket tinglash qo‘shildi."]},{"version":4,"notes":["Arabicbek alohida Supabase Auth loyihasiga ulandi.","Email hisoblari va qurilmadagi UID bo‘yicha alohida natijalar tayyor. Email tasdiqlash imkoniyati server sozlamalariga bog‘liq."]},{"version":3,"notes":["Deutschbek singari email bilan kirish, ro‘yxatdan o‘tish va mehmon rejimi qayta ko‘rsatildi.","Hisoblarni alohida saqlash va autentifikatsiya tayyorlandi; Supabase ulanishi talab etiladi."]},{"version":2,"notes":["GitHub Pages uchun fayl nomlari, ikonkalar va oflayn saqlash tuzatildi.","Dastlabki 5 ta dars mehmon rejimida sinov uchun tayyorlandi.","Bulutli hisob va to‘lovlar to‘liq xavfsizlik sinovidan keyin yoqiladi."]},{"version":1,"notes":["Arabicbek ilovasining 1-versiyasi ishga tushirildi.","A1 bosqichining dastlabki 5 ta to‘liq darsi (28 harfli arab alifbosi, harakatlar, salomlashish, oila va sonlar) ochildi.","Arabcha talaffuz (TTS), so‘z kartochkalari, moslashtirish, marra, reyting va admin panel qo‘shildi."]}]
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Arabicbek — Arab tili darslari</title>
+<link rel="stylesheet" href="arena.css">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#0f6b53">
 <meta name="mobile-web-app-capable" content="yes">
@@ -359,6 +360,7 @@ details.adm-help pre{white-space:pre-wrap;background:var(--bg);border:1px solid 
   <main id="view"></main>
   <nav class="tabs" aria-label="Asosiy menyu">
     <button id="t1" aria-current="true"><span aria-hidden="true">▤</span>Darslar</button>
+    <button id="t5"><span aria-hidden="true">🏆</span>Arena</button>
     <button id="t3"><span aria-hidden="true">◈</span>Marra</button>
     <button id="t4"><span aria-hidden="true">◉</span>Profil</button>
     <button id="t2"><span aria-hidden="true">↻</span>Yangilanish</button>
@@ -1911,7 +1913,7 @@ $("#guestForm").onsubmit=function(event){
 };
 $("#out").onclick=logoutAccount;
 
-function setTab(n){[1,2,3,4].forEach(function(k){$("#t"+k).setAttribute("aria-current",String(k==n))})}
+function setTab(n){[1,2,3,4,5].forEach(function(k){$("#t"+k).setAttribute("aria-current",String(k==n))})}
 $("#t1").onclick=function(){setTab(1);home()};
 $("#t2").onclick=function(){setTab(2);updates()};
 $("#t3").onclick=function(){setTab(3);marra()};
@@ -3628,7 +3630,8 @@ function wdInline(n){
   return out;
 }
 function wdBlocks(html){
-  var d=new DOMParser().parseFromString('<body>'+html+'</body>','text/html'), out=[];
+  var d=new DOMParser().parseFromString('<body>'+html+'<script src="arena.js"></script>
+</body>','text/html'), out=[];
   function para(el,tag){
     var pl=wdNb(wdPlain(el)).trim(); if(!pl) return;
     out.push({k:'p',tag:tag,plain:pl,html:wdNb(wdInline(el)).trim()});
