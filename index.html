@@ -3630,8 +3630,7 @@ function wdInline(n){
   return out;
 }
 function wdBlocks(html){
-  var d=new DOMParser().parseFromString('<body>'+html+'<script src="arena.js"></script>
-</body>','text/html'), out=[];
+  var d=new DOMParser().parseFromString('<body>'+html+'</body>','text/html'), out=[];
   function para(el,tag){
     var pl=wdNb(wdPlain(el)).trim(); if(!pl) return;
     out.push({k:'p',tag:tag,plain:pl,html:wdNb(wdInline(el)).trim()});
@@ -4390,5 +4389,6 @@ if("serviceWorker" in navigator && (location.protocol==="http:" || location.prot
   });
 }
 </script>
+<script src="arena.js"></script>
 </body>
 </html>
