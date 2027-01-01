@@ -156,7 +156,65 @@ window.BAYNA_UNITS = [
         "Men universitet talabasiman va arab tilini o‘rganaman."
       ]
     ],
-    "practice": "O‘zingizni arab tilida tanishtiring: ism, shahar va kasbingizni ayting."
+    "practice": "O‘zingizni arab tilida tanishtiring: ism, shahar va kasbingizni ayting.",
+    "must": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      8,
+      9,
+      10,
+      11,
+      12,
+      14,
+      15
+    ],
+    "questions": [
+      [
+        "Ahmadning ismini so‘rash uchun qaysi ibora ishlatiladi?",
+        "مَا اسْمُكَ؟",
+        "مِنْ أَيْنَ أَنْتَ؟",
+        "إِلَى اللِّقَاءِ",
+        "أَنَا بِخَيْرٍ"
+      ],
+      [
+        "Malika qayerdan?",
+        "Buxoro",
+        "Samarqand",
+        "Toshkent",
+        "Misr"
+      ],
+      [
+        "Malika nima bilan shug‘ullanadi?",
+        "Universitetda arab tilini o‘rganadi",
+        "Restoranda ishlaydi",
+        "Maktabda tarix o‘qitadi",
+        "Shifoxonada ishlaydi"
+      ],
+      [
+        "كَيْفَ حَالُكَ؟ savoliga mos javob qaysi?",
+        "أَنَا بِخَيْرٍ",
+        "مَا اسْمُكَ؟",
+        "إِلَى اللِّقَاءِ",
+        "بَلَدٌ"
+      ],
+      [
+        "Ayolning ismini qanday so‘raysiz?",
+        "مَا اسْمُكِ؟",
+        "مَا اسْمُكَ؟",
+        "مِنْ أَيْنَ أَنْتَ؟",
+        "صَبَاحُ الْخَيْرِ"
+      ],
+      [
+        "مِنْ أَيْنَ iborasi nimani so‘raydi?",
+        "Qayerdan?",
+        "Qachon?",
+        "Nega?",
+        "Nechta?"
+      ]
+    ]
   },
   {
     "title": "Oila",
@@ -310,7 +368,65 @@ window.BAYNA_UNITS = [
         "Biz baxtli oilamiz."
       ]
     ],
-    "practice": "Oilangizning uch a’zosi haqida هٰذَا va هٰذِهِ bilan gap tuzing."
+    "practice": "Oilangizning uch a’zosi haqida هٰذَا va هٰذِهِ bilan gap tuzing.",
+    "must": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12
+    ],
+    "questions": [
+      [
+        "Matnda gapiruvchi kim bilan yashaydi?",
+        "Otasi, onasi va kichik singlisi bilan",
+        "Bobosi bilan",
+        "Do‘sti bilan",
+        "Amakisi bilan"
+      ],
+      [
+        "Matnda akaning ismi nima?",
+        "Yusuf",
+        "Ahmad",
+        "Ali",
+        "Umar"
+      ],
+      [
+        "هٰذِهِ so‘zi qaysi otga mos?",
+        "أُمٌّ",
+        "أَبٌ",
+        "أَخٌ",
+        "جَدٌّ"
+      ],
+      [
+        "أَبِي so‘zining ma’nosi nima?",
+        "Otam",
+        "Onam",
+        "Akam",
+        "Bobom"
+      ],
+      [
+        "اِسْمُهَا dagi ـهَا nimani bildiradi?",
+        "Uning (ayol)",
+        "Mening",
+        "Uning (erkak)",
+        "Sening (erkak)"
+      ],
+      [
+        "Biz baxtli oilamiz iborasini toping.",
+        "نَحْنُ أُسْرَةٌ سَعِيدَةٌ",
+        "هٰذَا أَبِي",
+        "هٰذِهِ أُمِّي",
+        "أُخْتِي طَالِبَةٌ"
+      ]
+    ]
   },
   {
     "title": "Uy-joy",
@@ -454,7 +570,65 @@ window.BAYNA_UNITS = [
         "Xonam kichik, lekin chiroyli."
       ]
     ],
-    "practice": "O‘z uyingizdagi xonalar va jihozlarni besh gapda tasvirlang."
+    "practice": "O‘z uyingizdagi xonalar va jihozlarni besh gapda tasvirlang.",
+    "must": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12,
+      17
+    ],
+    "questions": [
+      [
+        "Dialogda gapiruvchi qayerda yashaydi?",
+        "Yaqin joydagi kvartirada",
+        "Uzoq qishloqda",
+        "Mehmonxonada",
+        "Maktabda"
+      ],
+      [
+        "Dialogdagi kvartirada nechta xona bor?",
+        "Uchta",
+        "Ikkita",
+        "Bitta",
+        "To‘rtta"
+      ],
+      [
+        "O‘qish matnidagi uy qaysi ko‘chada?",
+        "Tinch ko‘chada",
+        "Shovqinli ko‘chada",
+        "Bozorda",
+        "Maktab ichida"
+      ],
+      [
+        "Qaysi birikma «katta uy» degani?",
+        "بَيْتٌ كَبِيرٌ",
+        "بَيْتٌ صَغِيرٌ",
+        "غُرْفَةٌ",
+        "شَارِعٌ"
+      ],
+      [
+        "أَيْنَ so‘zining ma’nosi nima?",
+        "Qayerda?",
+        "Qachon?",
+        "Nima uchun?",
+        "Qancha?"
+      ],
+      [
+        "فِي qanday munosabatni ifodalaydi?",
+        "Ichida, -da",
+        "Ustida",
+        "Oldin",
+        "Keyin"
+      ]
+    ]
   },
   {
     "title": "Kundalik hayot",
@@ -598,7 +772,65 @@ window.BAYNA_UNITS = [
         "Tushdan keyin uyga qaytaman."
       ]
     ],
-    "practice": "Bugungi kun tartibingizni besh fe’l yordamida ayting."
+    "practice": "Bugungi kun tartibingizni besh fe’l yordamida ayting.",
+    "must": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      10,
+      11,
+      12,
+      17
+    ],
+    "questions": [
+      [
+        "Matnda gapiruvchi ertalab nechada uyg‘onadi?",
+        "Soat oltida",
+        "Soat yettida",
+        "Soat sakkizda",
+        "Soat to‘qqizda"
+      ],
+      [
+        "U maktabga nechada boradi?",
+        "Soat sakkizda",
+        "Soat oltida",
+        "Soat o‘nda",
+        "Soat yettida"
+      ],
+      [
+        "Dialogda uyga qachon qaytadi?",
+        "Kechqurun",
+        "Erta tongda",
+        "Yarim tunda",
+        "Nonushtadan avval"
+      ],
+      [
+        "أَدْرُسُ fe’li kimga tegishli?",
+        "Men",
+        "Sen",
+        "U",
+        "Ular"
+      ],
+      [
+        "مَتَى nimani so‘raydi?",
+        "Qachon?",
+        "Qayerda?",
+        "Nima?",
+        "Kim?"
+      ],
+      [
+        "ثُمَّ so‘zi qanday ma’no beradi?",
+        "So‘ng, keyin",
+        "Oldin",
+        "Lekin",
+        "Ham emas"
+      ]
+    ]
   },
   {
     "title": "Taom va ichimliklar",
@@ -742,7 +974,65 @@ window.BAYNA_UNITS = [
         "Biz uyda tushlik qilamiz."
       ]
     ],
-    "practice": "Restoranda uchta taom va ichimlikni arabcha buyurtma qiling."
+    "practice": "Restoranda uchta taom va ichimlikni arabcha buyurtma qiling.",
+    "must": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      12,
+      17,
+      18
+    ],
+    "questions": [
+      [
+        "Dialogda qanday ichimlik buyurtma qilindi?",
+        "Suv",
+        "Choy",
+        "Qahva",
+        "Sut"
+      ],
+      [
+        "Dialogda non bilan nima so‘raldi?",
+        "Pishloq",
+        "Baliq",
+        "Tuxum",
+        "Guruch"
+      ],
+      [
+        "Matnda gapiruvchi ertalab nima ichadi?",
+        "Choy",
+        "Qahva",
+        "Sut",
+        "Sharbat"
+      ],
+      [
+        "أُرِيدُ fe’lining ma’nosi nima?",
+        "Xohlayman",
+        "Yoqtiraman",
+        "Boraman",
+        "O‘qiyman"
+      ],
+      [
+        "Iltimos qilish uchun qaysi ibora mos?",
+        "مِنْ فَضْلِكَ",
+        "إِلَى اللِّقَاءِ",
+        "مَا اسْمُكَ؟",
+        "صَبَاحُ الْخَيْرِ"
+      ],
+      [
+        "مَاذَا so‘zi nimani so‘raydi?",
+        "Nima?",
+        "Qayerda?",
+        "Qachon?",
+        "Kim?"
+      ]
+    ]
   },
   {
     "title": "Namoz",
@@ -886,7 +1176,65 @@ window.BAYNA_UNITS = [
         "Namozdan keyin Qur’on o‘qiyman."
       ]
     ],
-    "practice": "Masjid va namoz bilan bog‘liq beshta yangi so‘zni ishlatib gap tuzing."
+    "practice": "Masjid va namoz bilan bog‘liq beshta yangi so‘zni ishlatib gap tuzing.",
+    "must": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11,
+      15,
+      16
+    ],
+    "questions": [
+      [
+        "Dialogdagi odam juma namozini qayerda o‘qiydi?",
+        "Yaqin masjidda",
+        "Uyda",
+        "Maktabda",
+        "Uzoq shaharda"
+      ],
+      [
+        "Dialogdagilar kim bilan boradi?",
+        "Akasi bilan",
+        "Do‘sti bilan",
+        "Ustoz bilan",
+        "Otasi bilan"
+      ],
+      [
+        "Matnga ko‘ra, namozdan oldin nima qiladi?",
+        "Tahorat oladi",
+        "Kitob sotib oladi",
+        "Nonushta qiladi",
+        "Uyga qaytadi"
+      ],
+      [
+        "Matnga ko‘ra, namozdan keyin nima o‘qiydi?",
+        "Qur’on",
+        "Gazeta",
+        "Lug‘at",
+        "Tarix kitobi"
+      ],
+      [
+        "قَبْلَ so‘zi nimani bildiradi?",
+        "Oldin",
+        "Keyin",
+        "Bilan",
+        "Ichida"
+      ],
+      [
+        "أُصَلِّي so‘zining ma’nosi?",
+        "Namoz o‘qiyman",
+        "Tahorat olaman",
+        "Uyga qaytaman",
+        "Uxlayman"
+      ]
+    ]
   },
   {
     "title": "O‘qish va ta’lim",
@@ -1030,7 +1378,65 @@ window.BAYNA_UNITS = [
         "Arab tili va tarix darslarini juda yoqtiraman."
       ]
     ],
-    "practice": "Darsingiz, kitoblaringiz va o‘qituvchingiz haqida gapiring."
+    "practice": "Darsingiz, kitoblaringiz va o‘qituvchingiz haqida gapiring.",
+    "must": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      14,
+      15
+    ],
+    "questions": [
+      [
+        "Matnga ko‘ra, sinfda nechta talaba bor?",
+        "O‘nta",
+        "Uchta",
+        "Sakkizta",
+        "Beshta"
+      ],
+      [
+        "Gapiruvchida nechta kitob bor?",
+        "Uchta",
+        "To‘rtta",
+        "Bitta",
+        "O‘nta"
+      ],
+      [
+        "U qaysi darslarni yaxshi ko‘radi?",
+        "Arab tili va tarix",
+        "Matematika va geografiya",
+        "Kimyo va fizika",
+        "Ingliz tili va sport"
+      ],
+      [
+        "عِنْدِي nimani anglatadi?",
+        "Menda bor",
+        "Mening ismim",
+        "Men boraman",
+        "Men istayman"
+      ],
+      [
+        "Talaba (ayol) qaysi so‘z?",
+        "طَالِبَةٌ",
+        "طَالِبٌ",
+        "مُعَلِّمٌ",
+        "فَصْلٌ"
+      ],
+      [
+        "أَيُّ savol so‘zi nimani so‘raydi?",
+        "Qaysi?",
+        "Nega?",
+        "Qachon?",
+        "Qayerdan?"
+      ]
+    ]
   },
   {
     "title": "Ish va kasblar",
@@ -1174,6 +1580,64 @@ window.BAYNA_UNITS = [
         "Men muhandis bo‘lishni xohlayman."
       ]
     ],
-    "practice": "Kasbingiz yoki kelajakda tanlaydigan kasbingiz haqida uchta gap ayting."
+    "practice": "Kasbingiz yoki kelajakda tanlaydigan kasbingiz haqida uchta gap ayting.",
+    "must": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11,
+      12,
+      17
+    ],
+    "questions": [
+      [
+        "Dialogda odamning kasbi nima?",
+        "O‘qituvchi",
+        "Shifokor",
+        "Muhandis",
+        "Haydovchi"
+      ],
+      [
+        "U qayerda ishlaydi?",
+        "Yaqin maktabda",
+        "Bozorda",
+        "Zavodda",
+        "Dorixonada"
+      ],
+      [
+        "Matnda otaning kasbi nima?",
+        "Shifokor",
+        "O‘qituvchi",
+        "Savdogar",
+        "Dehqon"
+      ],
+      [
+        "Matndagi odam kelajakda kim bo‘lishni istaydi?",
+        "Muhandis",
+        "Haydovchi",
+        "Hamshira",
+        "Savdogar"
+      ],
+      [
+        "أَعْمَلُ qanday tarjima qilinadi?",
+        "Ishlayman",
+        "Yashayman",
+        "O‘qiyman",
+        "Xohlayman"
+      ],
+      [
+        "مَا عَمَلُكَ؟ savoli nimani so‘raydi?",
+        "Kasbingiz nima?",
+        "Ismingiz nima?",
+        "Qayerdansiz?",
+        "Necha yoshdasiz?"
+      ]
+    ]
   }
 ];

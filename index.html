@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <script>
-var APP_VERSION = 9;
+var APP_VERSION = 10;
 // Clear sensitive Auth redirect fragments before rendering or loading third-party resources.
 var arabicbekAuthReturn = null;
 try{
@@ -33,7 +33,7 @@ try{document.documentElement.setAttribute('data-theme',arabicbekStorage.getItem(
 </script>
 <!-- Har yangi versiyani chiqarishda APP_VERSION, sw.js CACHE_NAME va ushbu ro‘yxatni yangilang. -->
 <script id="releaseNotes" type="application/json">
-[{"version":9,"notes":["Bayna Yadak 1-kitob, 1-qism: 8 mavzu, 160 so‘z, o‘zbekcha o‘qilishi, dialoglar, matnlar, testlar va MP3 yuklab olish."]},{"version":8,"notes":["Asosiy menyuga Bayna Yadak kursi qo‘shildi: 4 ta kitob, har birida 2 ta qism."]},{"version":7,"notes":["Arabicbek Arena: yakka o‘yin, jumla to‘ldirish, ovozli test, jamoaviy poyga, xatolar daftari va onlayn turnir."]},{"version":6,"notes":["Majburiy so‘zlar me’yori: A1 — 20, A2 — 25, B1 — 30, B2 — 35, C1 — 40.","A1 ning 5 ta darsi kengaytirildi, A2–C1 uchun dastlabki mavzuli lug‘at darslari qo‘shildi. Majburiy test barcha so‘zlarni qamrab oladi."]},{"version":5,"notes":["Arabcha talaffuz uchun ilova ichidagi MP3 audio kutubxonasi va ketma-ket tinglash qo‘shildi."]},{"version":4,"notes":["Arabicbek alohida Supabase Auth loyihasiga ulandi.","Email hisoblari va qurilmadagi UID bo‘yicha alohida natijalar tayyor. Email tasdiqlash imkoniyati server sozlamalariga bog‘liq."]},{"version":3,"notes":["Deutschbek singari email bilan kirish, ro‘yxatdan o‘tish va mehmon rejimi qayta ko‘rsatildi.","Hisoblarni alohida saqlash va autentifikatsiya tayyorlandi; Supabase ulanishi talab etiladi."]},{"version":2,"notes":["GitHub Pages uchun fayl nomlari, ikonkalar va oflayn saqlash tuzatildi.","Dastlabki 5 ta dars mehmon rejimida sinov uchun tayyorlandi.","Bulutli hisob va to‘lovlar to‘liq xavfsizlik sinovidan keyin yoqiladi."]},{"version":1,"notes":["Arabicbek ilovasining 1-versiyasi ishga tushirildi.","A1 bosqichining dastlabki 5 ta to‘liq darsi (28 harfli arab alifbosi, harakatlar, salomlashish, oila va sonlar) ochildi.","Arabcha talaffuz (TTS), so‘z kartochkalari, moslashtirish, marra, reyting va admin panel qo‘shildi."]}]
+[{"version":10,"notes":["Bayna Yadak: har mavzuda 7 bo‘lim, mavzuni o‘qish, mavzu testi, lug‘at, majburiy so‘zlar va umumiy test. O‘zbekcha o‘qilishi yashil rangda."]},{"version":9,"notes":["Bayna Yadak 1-kitob, 1-qism: 8 mavzu, 160 so‘z, o‘zbekcha o‘qilishi, dialoglar, matnlar, testlar va MP3 yuklab olish."]},{"version":8,"notes":["Asosiy menyuga Bayna Yadak kursi qo‘shildi: 4 ta kitob, har birida 2 ta qism."]},{"version":7,"notes":["Arabicbek Arena: yakka o‘yin, jumla to‘ldirish, ovozli test, jamoaviy poyga, xatolar daftari va onlayn turnir."]},{"version":6,"notes":["Majburiy so‘zlar me’yori: A1 — 20, A2 — 25, B1 — 30, B2 — 35, C1 — 40.","A1 ning 5 ta darsi kengaytirildi, A2–C1 uchun dastlabki mavzuli lug‘at darslari qo‘shildi. Majburiy test barcha so‘zlarni qamrab oladi."]},{"version":5,"notes":["Arabcha talaffuz uchun ilova ichidagi MP3 audio kutubxonasi va ketma-ket tinglash qo‘shildi."]},{"version":4,"notes":["Arabicbek alohida Supabase Auth loyihasiga ulandi.","Email hisoblari va qurilmadagi UID bo‘yicha alohida natijalar tayyor. Email tasdiqlash imkoniyati server sozlamalariga bog‘liq."]},{"version":3,"notes":["Deutschbek singari email bilan kirish, ro‘yxatdan o‘tish va mehmon rejimi qayta ko‘rsatildi.","Hisoblarni alohida saqlash va autentifikatsiya tayyorlandi; Supabase ulanishi talab etiladi."]},{"version":2,"notes":["GitHub Pages uchun fayl nomlari, ikonkalar va oflayn saqlash tuzatildi.","Dastlabki 5 ta dars mehmon rejimida sinov uchun tayyorlandi.","Bulutli hisob va to‘lovlar to‘liq xavfsizlik sinovidan keyin yoqiladi."]},{"version":1,"notes":["Arabicbek ilovasining 1-versiyasi ishga tushirildi.","A1 bosqichining dastlabki 5 ta to‘liq darsi (28 harfli arab alifbosi, harakatlar, salomlashish, oila va sonlar) ochildi.","Arabcha talaffuz (TTS), so‘z kartochkalari, moslashtirish, marra, reyting va admin panel qo‘shildi."]}]
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Arabicbek — Arab tili darslari</title>
@@ -312,7 +312,7 @@ details.adm-help pre{white-space:pre-wrap;background:var(--bg);border:1px solid 
 #updatesList ul{padding-inline-start:20px;margin:8px 0 14px;line-height:1.45;overflow-wrap:anywhere}
 #updatesList .releaseSource{color:var(--ink)}
 #updatesReload{margin-bottom:12px}
-.by-ar{font-size:1.65rem;line-height:1.8;font-weight:650;margin:0 0 8px;color:var(--ink);overflow-wrap:anywhere}.by-entry p{margin:4px 0}.by-audio{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:10px 0 2px}.by-action{display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--ac);border-radius:9px;padding:7px 12px;min-height:38px;color:var(--ac);background:transparent;font-family:inherit;font-size:13px;font-weight:700;text-decoration:none}.by-missing{font-size:12px;color:var(--mute)}.by-line{border-top:1px solid var(--line);padding:12px 0}.by-line p{margin:4px 0}
+.by-ar{font-size:1.65rem;line-height:1.8;font-weight:650;margin:0 0 8px;color:var(--ink);overflow-wrap:anywhere}.by-entry p{margin:4px 0}.by-reading{color:#087c39;font-weight:700;line-height:1.6}:root[data-theme="dark"] .by-reading{color:#73e49f}@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .by-reading{color:#73e49f}}.by-audio{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:10px 0 2px}.by-action{display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--ac);border-radius:9px;padding:7px 12px;min-height:38px;color:var(--ac);background:transparent;font-family:inherit;font-size:13px;font-weight:700;text-decoration:none}.by-missing{font-size:12px;color:var(--mute)}.by-line{border-top:1px solid var(--line);padding:12px 0}.by-line p{margin:4px 0}
 </style>
 </head>
 <body>
@@ -2076,7 +2076,7 @@ function baynaPart(book,part){
   var h='<button type="button" class="back" id="bayna-back">‹ '+book+'-kitob</button><h2 class="section-title">'+book+'-kitob · '+part+'-qism</h2>';
   if(units.length){
     h+='<p class="m">8 mavzu · 160 so‘z · dialog, matn va test</p><div class="lesson-list">';
-    units.forEach(function(u,i){h+=baynaCard(i+1,u.title,u.ar,'data-bayna-unit')});
+    units.forEach(function(u,i){h+=baynaCard(i+1,u.title,u.ar+' · 7 bo‘lim','data-bayna-unit')});
     h+='</div>';
   } else h+='<div class="card"><p class="m">Bu qismning darslari hali qo‘shilmagan.</p></div>';
   $("#view").innerHTML=h;
@@ -2095,23 +2095,71 @@ function baynaAudioButtons(ar){
   return '<div class="by-audio"><button type="button" data-by-play="'+esc(ar)+'" class="by-action" aria-label="Arabcha tinglash">🔊 Tinglash</button>'+
     (clip?'<a class="by-action" href="'+esc(clip)+'" download aria-label="MP3 yuklab olish">↓ MP3</a>':'<span class="by-missing">MP3 kutilmoqda</span>')+'</div>';
 }
+function baynaProgressKey(index,section){return gmK('bayna-progress:1:1:'+index+':'+section)}
+function baynaMark(index,section,score){store.set(baynaProgressKey(index,section),Math.max(Number(store.get(baynaProgressKey(index,section)))||0,score))}
+function baynaMandatory(u){return (u.must||[]).map(function(i){return u.words[i]}).filter(Boolean)}
 function baynaUnit(i){
   stopSpeech();
   var u=(window.BAYNA_UNITS||[])[i];if(!u){baynaPart(1,1);return}
+  var M=baynaMandatory(u).length;
+  var sections=[
+    ['r','📖 1. Mavzuni o‘qish',function(){baynaRead(i)}],
+    ['x','📝 2. Mavzu testi (10 savol)',function(){baynaQuiz(i,'x')}],
+    ['w','🔤 3. Mavzudagi so‘zlar ('+u.words.length+' ta)',function(){baynaWords(i,'w')}],
+    ['wt','✍️ 4. Mavzudagi so‘zlar testi',function(){baynaQuiz(i,'wt')}],
+    ['m','⭐ 5. Majburiy so‘zlar ('+M+' ta)',function(){baynaWords(i,'m')}],
+    ['mt','✍️ 6. Majburiy so‘zlar testi',function(){baynaQuiz(i,'mt')}],
+    ['f','🏆 7. Umumiy test (30 savol)',function(){baynaQuiz(i,'f')}]
+  ];
+  var h='<button type="button" class="back" id="bayna-back">‹ 1-kitob · 1-qism</button><h2 class="section-title">'+(i+1)+'-mavzu: '+esc(u.title)+'</h2><p class="by-ar" lang="ar" dir="rtl">'+esc(u.ar)+'</p><p class="m">7 ta bo‘lim, ketma-ket bajaring. ✓ — bajarilgan (ushbu qurilmada).</p>';
+  sections.forEach(function(s,k){var done=store.get(baynaProgressKey(i,s[0]));h+='<button type="button" class="btn'+(k?' alt':'')+'" data-by-section="'+k+'">'+s[1]+(done!=null?' ✓':'')+'</button>'});
+  $("#view").innerHTML=h;
+  $("#bayna-back").onclick=function(){baynaPart(1,1)};
+  document.querySelectorAll('#view [data-by-section]').forEach(function(b){b.onclick=function(){sections[Number(b.dataset.bySection)][2]()}});
+  window.scrollTo(0,0);
+}
+function baynaWords(i,section){
+  stopSpeech();
+  var u=(window.BAYNA_UNITS||[])[i];if(!u){baynaPart(1,1);return}
+  var list=section==='m'?baynaMandatory(u):u.words,label=section==='m'?'Majburiy so‘zlar':'Mavzudagi so‘zlar';
+  var h='<button type="button" class="back" id="bayna-back">‹ Mavzu bo‘limlari</button><h2 class="section-title">'+label+'</h2><p class="m">'+list.length+' ta so‘z · '+esc(u.title)+'</p>';
+  if(section==='m')h+='<p class="m">Mavzudagi 20 ta so‘zdan eng muhim 12 tasi.</p>';
+  h+='<button class="btn" type="button" id="by-flash">🃏 Kartochkalar</button>';
+  list.forEach(function(w){h+='<div class="card by-entry"><p class="by-ar" lang="ar" dir="rtl">'+esc(w[0])+'</p><b>'+esc(w[1])+'</b><p class="by-reading" translate="no">O‘qilishi: '+esc(w[2])+'</p>'+baynaAudioButtons(w[0])+'</div>'});
+  h+='<button type="button" class="btn" id="by-words-done">Takrorlab bo‘ldim ✓</button><button type="button" class="btn alt" id="by-quiz">So‘zlar testini boshlash</button>';
+  $("#view").innerHTML=h;$("#bayna-back").onclick=function(){baynaUnit(i)};
+  document.querySelectorAll('#view [data-by-play]').forEach(function(b){b.onclick=function(){speak(b.dataset.byPlay,false,true)}});
+  $("#by-flash").onclick=function(){baynaFlash(i,section,0,false)};
+  $("#by-words-done").onclick=function(){baynaMark(i,section,100);baynaUnit(i)};
+  $("#by-quiz").onclick=function(){baynaQuiz(i,section==='m'?'mt':'wt')};
+  window.scrollTo(0,0);
+}
+function baynaFlash(i,section,pos,flip){
+  var u=(window.BAYNA_UNITS||[])[i],list=section==='m'?baynaMandatory(u):u.words;
+  pos=(pos+list.length)%list.length;var w=list[pos];
+  $("#view").innerHTML='<button type="button" class="back" id="bayna-back">‹ So‘zlar</button><h2 class="section-title">Kartochkalar</h2><p class="m">'+(pos+1)+' / '+list.length+'</p><button class="card" type="button" id="by-flip" style="width:100%;min-height:170px;text-align:center"><p class="by-ar" lang="ar" dir="rtl">'+esc(w[0])+'</p>'+(flip?'<b>'+esc(w[1])+'</b><p class="by-reading" translate="no">O‘qilishi: '+esc(w[2])+'</p>':'<p class="m">Tarjimasini ko‘rish uchun bosing</p>')+'</button>'+baynaAudioButtons(w[0])+'<div class="level-list"><button class="btn alt" type="button" id="by-prev">‹ Oldingi</button><button class="btn" type="button" id="by-nextword">Keyingi ›</button></div>';
+  $("#bayna-back").onclick=function(){baynaWords(i,section)};$("#by-flip").onclick=function(){baynaFlash(i,section,pos,!flip)};
+  $("#by-prev").onclick=function(){baynaFlash(i,section,pos-1,false)};$("#by-nextword").onclick=function(){baynaFlash(i,section,pos+1,false)};
+  document.querySelectorAll('#view [data-by-play]').forEach(function(b){b.onclick=function(){speak(b.dataset.byPlay,false,true)}});
+  window.scrollTo(0,0);
+}
+function baynaRead(i){
+  stopSpeech();
+  var u=(window.BAYNA_UNITS||[])[i];if(!u){baynaPart(1,1);return}
   var tracks=baynaAudios(u),ready=tracks.filter(function(t){return !!ARABIC_AUDIO[t]}).length;
-  var h='<button type="button" class="back" id="bayna-back">‹ 1-kitob · 1-qism</button><h2 class="section-title">'+(i+1)+'-mavzu: '+esc(u.title)+'</h2><p class="by-ar" lang="ar" dir="rtl">'+esc(u.ar)+'</p>'+
+  var h='<button type="button" class="back" id="bayna-back">‹ Mavzu bo‘limlari</button><h2 class="section-title">'+(i+1)+'-mavzu: '+esc(u.title)+'</h2><h3>Mavzuni o‘qish</h3><p class="by-ar" lang="ar" dir="rtl">'+esc(u.ar)+'</p>'+
     '<div class="card"><p class="m">MP3: '+ready+' / '+tracks.length+' tayyor. MP3 bo‘lmasa, qurilmaning arabcha ovozi mavjud bo‘lganda tinglash ishlaydi.</p><button type="button" class="btn alt" id="by-cache">⬇ Tayyor audiolarni offline saqlash</button><p id="by-cache-status" class="m" role="status"></p></div>'+
     '<h3 class="section-title">Grammatika</h3><div class="card"><p style="line-height:1.8">'+esc(u.grammar)+'</p></div>'+
     '<h3 class="section-title">Lug‘at · '+u.words.length+' ta so‘z</h3><p class="m">O‘qilishi taxminiy: aa, ii va uu cho‘ziq tovushlar; arab tilidagi ayrim tovushlar o‘zbekchada aynan yo‘q. Talaffuzni audio bilan mashq qiling.</p>';
-  u.words.forEach(function(w,k){h+='<div class="card by-entry"><p class="by-ar" lang="ar" dir="rtl">'+esc(w[0])+'</p><b>'+esc(w[1])+'</b><p class="m">O‘qilishi: '+esc(w[2])+'</p>'+baynaAudioButtons(w[0])+'</div>'});
+  u.words.forEach(function(w,k){h+='<div class="card by-entry"><p class="by-ar" lang="ar" dir="rtl">'+esc(w[0])+'</p><b>'+esc(w[1])+'</b><p class="by-reading" translate="no">O‘qilishi: '+esc(w[2])+'</p>'+baynaAudioButtons(w[0])+'</div>'});
   var dialog=baynaFull(u.dialog,1),reading=baynaFull(u.reading,0);
   h+='<h3 class="section-title">Dialog</h3><div class="card">'+baynaAudioButtons(dialog);
   u.dialog.forEach(function(d){h+='<div class="by-line"><b>'+esc(d[0])+'</b><p class="by-ar" lang="ar" dir="rtl">'+esc(d[1])+'</p><p>'+esc(d[2])+'</p>'+baynaAudioButtons(d[1])+'</div>'});
   h+='</div><h3 class="section-title">O‘qish matni</h3><div class="card">'+baynaAudioButtons(reading);
   u.reading.forEach(function(r){h+='<div class="by-line"><p class="by-ar" lang="ar" dir="rtl">'+esc(r[0])+'</p><p>'+esc(r[1])+'</p>'+baynaAudioButtons(r[0])+'</div>'});
-  h+='</div><h3 class="section-title">Mustaqil mashq</h3><div class="card"><p>'+esc(u.practice)+'</p><label for="by-practice">Javobingizni arab tilida yozing</label><textarea id="by-practice" dir="auto" rows="4" placeholder="اُكْتُبْ هُنَا" style="width:100%;margin-top:8px"></textarea></div><button type="button" class="btn" id="by-quiz">Lug‘at testini boshlash · 20 savol</button>';
+  h+='</div><h3 class="section-title">Mustaqil mashq</h3><div class="card"><p>'+esc(u.practice)+'</p><label for="by-practice">Javobingizni arab tilida yozing</label><textarea id="by-practice" dir="auto" rows="4" placeholder="اُكْتُبْ هُنَا" style="width:100%;margin-top:8px"></textarea></div><button type="button" class="btn" id="by-read-done">O‘qib bo‘ldim ✓</button><button type="button" class="btn alt" id="by-quiz">Mavzu testini boshlash · 10 savol</button>';
   $("#view").innerHTML=h;
-  $("#bayna-back").onclick=function(){baynaPart(1,1)};
+  $("#bayna-back").onclick=function(){baynaUnit(i)};
   document.querySelectorAll('#view [data-by-play]').forEach(function(b){b.onclick=function(){
     var ar=b.dataset.byPlay;
     if(!ARABIC_AUDIO[audioKey(ar)]&&(ar===dialog||ar===reading)){
@@ -2120,7 +2168,8 @@ function baynaUnit(i){
     }else speak(ar,false,true);
   }});
   $("#by-cache").onclick=function(){baynaCache(u,this,$("#by-cache-status"))};
-  $("#by-quiz").onclick=function(){baynaQuiz(i)};
+  $("#by-read-done").onclick=function(){baynaMark(i,"r",100);baynaUnit(i)};
+  $("#by-quiz").onclick=function(){baynaQuiz(i,"x")};
   window.scrollTo(0,0);
 }
 async function baynaCache(u,button,status){
@@ -2147,23 +2196,40 @@ async function baynaCache(u,button,status){
 function baynaShuffle(list){
   var a=list.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),temp=a[i];a[i]=a[j];a[j]=temp}return a;
 }
-function baynaQuiz(index){
+function baynaWordQuestions(list){
+  return baynaShuffle(list).map(function(w,k){
+    var reverse=k%2===1,c=reverse?0:1;
+    var wrong=baynaShuffle(list.filter(function(other){return other[c]!==w[c]})).map(function(other){return other[c]}).filter(function(x,j,a){return a.indexOf(x)===j}).slice(0,3);
+    return {prompt:reverse?w[1]:w[0],instruction:reverse?'Arabchasini toping':'O‘zbekcha ma’nosini toping',answer:w[c],options:baynaShuffle([w[c]].concat(wrong)),arabic:w[0]};
+  });
+}
+function baynaTopicQuestions(u){
+  var questions=(u.questions||[]).map(function(q){return {prompt:q[0],instruction:'Mavzu bo‘yicha javobni tanlang',answer:q[1],options:baynaShuffle(q.slice(1))}});
+  var lines=u.dialog.map(function(r){return [r[1],r[2]]}).concat(u.reading);
+  baynaShuffle(lines).slice(0,4).forEach(function(r){
+    var wrong=baynaShuffle(lines.map(function(x){return x[1]}).filter(function(x,j,a){return x!==r[1]&&a.indexOf(x)===j})).slice(0,3);
+    questions.push({prompt:r[0],instruction:'Gapning o‘zbekcha ma’nosini toping',answer:r[1],options:baynaShuffle([r[1]].concat(wrong)),arabic:r[0]});
+  });
+  return baynaShuffle(questions);
+}
+function baynaQuiz(index,section){
   stopSpeech();
   var u=(window.BAYNA_UNITS||[])[index];if(!u){baynaPart(1,1);return}
-  var questions=baynaShuffle(u.words).map(function(w,k){
-    var reverse=k%2===1, c=reverse?0:1;
-    var wrong=baynaShuffle(u.words.filter(function(other){return other[c]!==w[c]})).map(function(other){return other[c]}).filter(function(x,j,a){return a.indexOf(x)===j}).slice(0,3);
-    return {prompt:reverse?w[1]:w[0],reverse:reverse,answer:w[c],options:baynaShuffle([w[c]].concat(wrong)),arabic:w[0]};
-  }),pos=0,score=0,wrong=[];
+  section=section||'wt';
+  var titles={x:'Mavzu testi',wt:'Mavzudagi so‘zlar testi',mt:'Majburiy so‘zlar testi',f:'Umumiy test'};
+  if(!titles[section])section='wt';
+  var questions=section==='x'?baynaTopicQuestions(u):section==='mt'?baynaWordQuestions(baynaMandatory(u)):section==='f'?baynaShuffle(baynaWordQuestions(u.words).concat(baynaTopicQuestions(u))):baynaWordQuestions(u.words);
+  var pos=0,score=0,wrong=[];
   function render(){
-    var h='<button type="button" class="back" id="bayna-back">‹ Mavzuga qaytish</button><h2 class="section-title">'+esc(u.title)+' · Test</h2>';
+    var h='<button type="button" class="back" id="bayna-back">‹ Mavzu bo‘limlari</button><h2 class="section-title">'+esc(u.title)+' · '+titles[section]+'</h2>';
     if(pos>=questions.length){
+      baynaMark(index,section,Math.round(100*score/questions.length));
       h+='<div class="card"><h3>Natija: '+score+' / '+questions.length+'</h3><p>'+Math.round(100*score/questions.length)+'%</p></div>';
-      if(wrong.length){h+='<h3>Xatolar</h3>';wrong.forEach(function(q){h+='<div class="card"><p>'+esc(q.prompt)+'</p><b>To‘g‘ri: '+esc(q.answer)+'</b></div>'})}
+      if(wrong.length){h+='<h3>Xatolar</h3>';wrong.forEach(function(q){h+='<div class="card"><p dir="auto">'+esc(q.prompt)+'</p><b>To‘g‘ri: '+esc(q.answer)+'</b></div>'})}
       $("#view").innerHTML=h+'<button type="button" class="btn" id="by-retry">Qayta ishlash</button>';
-      $("#by-retry").onclick=function(){baynaQuiz(index)};
+      $("#by-retry").onclick=function(){baynaQuiz(index,section)};
     }else{
-      var q=questions[pos];h+='<p class="m">'+(pos+1)+' / '+questions.length+' · To‘g‘ri: '+score+'</p><div class="card"><p>'+ (q.reverse?'Arabchasini toping':'O‘zbekcha ma’nosini toping')+'</p><p '+(q.reverse?'':'class="by-ar" lang="ar" dir="rtl"')+'>'+esc(q.prompt)+'</p></div><div class="level-list">';
+      var q=questions[pos];h+='<p class="m">'+(pos+1)+' / '+questions.length+' · To‘g‘ri: '+score+'</p><div class="card"><p>'+esc(q.instruction)+'</p><p dir="auto" '+(hasArabicChars(q.prompt)&&!/[A-Za-z]/.test(q.prompt)?'class="by-ar" lang="ar"':'')+'>'+esc(q.prompt)+'</p></div><div class="level-list">';
       q.options.forEach(function(o,j){h+='<button type="button" class="btn alt" data-by-answer="'+j+'" dir="auto">'+esc(o)+'</button>'});
       $("#view").innerHTML=h+'</div><p id="by-feedback" class="m" role="status"></p><button class="btn" type="button" id="by-next" hidden>Keyingi savol</button>';
       document.querySelectorAll('#view [data-by-answer]').forEach(function(b){b.onclick=function(){
@@ -2171,7 +2237,7 @@ function baynaQuiz(index){
         if(correct)score++;else wrong.push(q);
         document.querySelectorAll('#view [data-by-answer]').forEach(function(x){x.disabled=true;if(q.options[Number(x.dataset.byAnswer)]===q.answer)x.style.outline='2px solid #22a06b'});
         $("#by-feedback").textContent=correct?'✓ To‘g‘ri!':'To‘g‘ri javob: '+q.answer;
-        speak(q.arabic,false,true);$("#by-next").hidden=false;
+        if(q.arabic)speak(q.arabic,false,true);$("#by-next").hidden=false;
       }});
       $("#by-next").onclick=function(){pos++;render()};
     }

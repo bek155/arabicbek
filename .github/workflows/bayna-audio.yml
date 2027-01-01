@@ -1,0 +1,93 @@
+name: Generate Bayna Yadak pronunciation
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/bayna-audio.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: bayna-mp3
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.repository_owner == 'bek155' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with:
+          python-version: '3.12'
+      - name: Install fixed Arabic speech synthesizer
+        run: python -m pip install edge-tts==7.4.3
+      - name: Generate missing pronunciation files
+        run: python scripts/build_bayna_audio.py
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: bayna-pronunciation
+          path: |
+            audio/bayna-index.js
+            audio/bayna/*.mp3
+          if-no-files-found: error
+          retention-days: 7
+
+  publish-audio:
+    needs: build
+    if: github.repository_owner == 'bek155' && github.ref == 'refs/heads/main'
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          ref: ${{ github.sha }}
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          name: bayna-pronunciation
+          path: generated-audio
+      - name: Validate and copy only course audio assets
+        run: |
+          python3 - <<'PY'
+          import json, hashlib, pathlib, shutil, unicodedata
+          root = pathlib.Path('.')
+          artifact = pathlib.Path('generated-audio')
+          def read_js(path):
+              return json.loads(path.read_text(encoding='utf-8').split('=',1)[1].strip().removesuffix(';'))
+          def key(t):
+              return ' '.join(unicodedata.normalize('NFC',t).strip().split())
+          def whole(rows,col):
+              return ' '.join(row[col].strip()+('' if row[col].strip()[-1] in '.!?؟' else '.') for row in rows)
+          requested=set()
+          for u in read_js(root/'bayna-data.js'):
+              requested.update(map(key,[w[0] for w in u['words']]+[d[1] for d in u['dialog']]+[r[0] for r in u['reading']]+[whole(u['dialog'],1),whole(u['reading'],0)]))
+          old=read_js(root/'audio/index.js')
+          new=read_js(artifact/'bayna-index.js')
+          missing={t for t in requested if t not in old or not (root/old[t]).is_file()}
+          assert set(new)==missing, f'Incomplete or unexpected manifest: {len(new)}/{len(missing)}'
+          (root/'audio/bayna').mkdir(exist_ok=True)
+          for text,path in new.items():
+              name=hashlib.sha256(text.encode()).hexdigest()[:24]+'.mp3'
+              assert path=='audio/bayna/'+name
+              original=artifact/'bayna'/name
+              assert original.is_file() and not original.is_symlink()
+              raw=original.read_bytes()
+              assert len(raw)>512 and (raw[:3]==b'ID3' or (raw[0]==255 and raw[1]&224==224)), f'Invalid MP3: {name}'
+              shutil.copyfile(original,root/path)
+          (root/'audio/bayna-index.js').write_text('window.BAYNA_AUDIO = '+json.dumps(new,ensure_ascii=False,sort_keys=True)+';\n',encoding='utf-8')
+          print(f'Validated {len(new)} generated MP3 files')
+          PY
+      - name: Publish only verified audio files without force
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- audio/bayna-index.js audio/bayna/
+          if git diff --cached --quiet; then exit 0; fi
+          git diff --cached --name-only
+          git commit -m "Add generated Bayna Yadak Arabic pronunciation MP3s"
+          git push origin HEAD:main
