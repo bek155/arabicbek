@@ -4,6 +4,8 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/bayna-audio.yml'
+      - 'bayna-data.js'
+      - 'scripts/build_bayna_audio.py'
   workflow_dispatch:
 permissions:
   contents: read

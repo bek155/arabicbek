@@ -2743,5 +2743,2837 @@ window.BAYNA_UNITS = [
         "ijaazatun"
       ]
     ]
+  },
+  {
+    "title": "Xarid qilish",
+    "ar": "التَّسَوُّقُ",
+    "grammar": "Narxni so‘rash uchun بِكَمْ؟ (necha pul?) ishlatiladi. أُرِيدُ + ot — xohlayman; أُجَرِّبُ — kiyib ko‘raman. Sifat otdan keyin keladi va jinsda moslashadi: قَمِيصٌ جَدِيدٌ — yangi ko‘ylak; حَقِيبَةٌ جَدِيدَةٌ — yangi sumka. غَالٍ — qimmat, رَخِيصٌ — arzon.",
+    "words": [
+      [
+        "تَسَوُّقٌ",
+        "xarid qilish",
+        "tasavvuqun"
+      ],
+      [
+        "مَتْجَرٌ",
+        "do‘kon",
+        "matjarun"
+      ],
+      [
+        "بِضَاعَةٌ",
+        "tovar",
+        "bidaa'atun"
+      ],
+      [
+        "ثَمَنٌ",
+        "narx, qiymat",
+        "samanun"
+      ],
+      [
+        "نُقُودٌ",
+        "pul",
+        "nuquudun"
+      ],
+      [
+        "رِيَالٌ",
+        "riyal",
+        "riyaalun"
+      ],
+      [
+        "دِينَارٌ",
+        "dinor",
+        "diinaarun"
+      ],
+      [
+        "رَخِيصٌ",
+        "arzon",
+        "raxiisun"
+      ],
+      [
+        "غَالٍ",
+        "qimmat",
+        "g'aalin"
+      ],
+      [
+        "فَاتُورَةٌ",
+        "hisob-faktura",
+        "faatuuratun"
+      ],
+      [
+        "مَقَاسٌ",
+        "o‘lcham",
+        "maqaasun"
+      ],
+      [
+        "قَمِيصٌ",
+        "ko‘ylak, erkaklar ko‘ylagi",
+        "qamiisun"
+      ],
+      [
+        "سِرْوَالٌ",
+        "shim",
+        "sirvaalun"
+      ],
+      [
+        "ثَوْبٌ",
+        "libos",
+        "savbun"
+      ],
+      [
+        "حِذَاءٌ",
+        "poyabzal",
+        "hizaa'un"
+      ],
+      [
+        "لَوْنٌ",
+        "rang",
+        "lavnun"
+      ],
+      [
+        "أَبْحَثُ",
+        "qidiraman",
+        "abhasu"
+      ],
+      [
+        "أَدْفَعُ",
+        "to‘layman",
+        "adfa'u"
+      ],
+      [
+        "أُجَرِّبُ",
+        "sinab ko‘raman",
+        "ujarribu"
+      ],
+      [
+        "بِكَمْ؟",
+        "necha pul?",
+        "bikam"
+      ]
+    ],
+    "dialog": [
+      [
+        "A",
+        "السَّلَامُ عَلَيْكُمْ! أُرِيدُ قَمِيصًا أَزْرَقَ.",
+        "Assalomu alaykum! Ko‘k ko‘ylak istayman."
+      ],
+      [
+        "B",
+        "وَعَلَيْكُمُ السَّلَامُ. أَيُّ مَقَاسٍ تُرِيدُ؟",
+        "Va alaykum assalom. Qaysi o‘lchamni istaysiz?"
+      ],
+      [
+        "A",
+        "أُرِيدُ الْمَقَاسَ الْمُتَوَسِّطَ. بِكَمْ هٰذَا؟",
+        "O‘rtacha o‘lchamni istayman. Bu necha pul?"
+      ],
+      [
+        "B",
+        "ثَمَنُهُ خَمْسُونَ رِيَالًا.",
+        "Narxi ellik riyal."
+      ],
+      [
+        "A",
+        "هَلْ أُجَرِّبُهُ؟",
+        "Uni kiyib ko‘rsam maylimi?"
+      ],
+      [
+        "B",
+        "نَعَمْ، تَفَضَّلْ.",
+        "Ha, marhamat."
+      ]
+    ],
+    "reading": [
+      [
+        "ذَهَبَ عَلِيٌّ إِلَى الْمَتْجَرِ صَبَاحًا.",
+        "Ali ertalab do‘konga bordi."
+      ],
+      [
+        "اِشْتَرَى قَمِيصًا وَحِذَاءً.",
+        "U ko‘ylak va poyabzal sotib oldi."
+      ],
+      [
+        "دَفَعَ ثَمَنَ الْبِضَاعَةِ بِالْبَطَاقَةِ.",
+        "Tovar haqini karta bilan to‘ladi."
+      ],
+      [
+        "عَادَ إِلَى الْبَيْتِ سَعِيدًا.",
+        "Uyga xursand holda qaytdi."
+      ]
+    ],
+    "practice": "Do‘kondagi suhbatni yozing: salom, kerakli kiyim, o‘lcham, narx va to‘lov usuli. 5 ta gap tuzing.",
+    "questions": [
+      [
+        "Dialogda xaridor nima izlayapti?",
+        "Ko‘k ko‘ylak",
+        "Qora shim",
+        "Oq poyabzal",
+        "Qizil sumka"
+      ],
+      [
+        "Narx qancha?",
+        "50 riyal",
+        "20 riyal",
+        "30 riyal",
+        "100 riyal"
+      ],
+      [
+        "Ali tovar haqini qanday to‘ladi?",
+        "Karta bilan",
+        "Naqd pulda",
+        "Qarzga",
+        "Bank orqali"
+      ],
+      [
+        "Narxni so‘rash iborasi?",
+        "بِكَمْ؟",
+        "مَتَى؟",
+        "مَنْ؟",
+        "أَيْنَ؟"
+      ],
+      [
+        "Arzon so‘zining arabchasi?",
+        "رَخِيصٌ",
+        "غَالٍ",
+        "بَعِيدٌ",
+        "طَوِيلٌ"
+      ],
+      [
+        "Qaysi birikma jinsda to‘g‘ri moslashgan?",
+        "قَمِيصٌ جَدِيدٌ",
+        "قَمِيصٌ جَدِيدَةٌ",
+        "حَقِيبَةٌ جَدِيدٌ",
+        "قَمِيصٌ جَدِيدَاتٌ"
+      ]
+    ],
+    "mustWords": [
+      [
+        "مَلَابِسُ",
+        "kiyim-kechak",
+        "malaabisu"
+      ],
+      [
+        "مِعْطَفٌ",
+        "palto",
+        "mi'tafun"
+      ],
+      [
+        "سُتْرَةٌ",
+        "kurtka",
+        "sutratun"
+      ],
+      [
+        "جَوْرَبٌ",
+        "paypoq",
+        "javrabun"
+      ],
+      [
+        "قُبَّعَةٌ",
+        "shapka",
+        "qubba'atun"
+      ],
+      [
+        "حِزَامٌ",
+        "kamar",
+        "hizaamun"
+      ],
+      [
+        "فُسْتَانٌ",
+        "ayollar ko‘ylagi",
+        "fustaanun"
+      ],
+      [
+        "تَنُّورَةٌ",
+        "yubka",
+        "tannuuratun"
+      ],
+      [
+        "بَدْلَةٌ",
+        "kostyum",
+        "badlatun"
+      ],
+      [
+        "وِشَاحٌ",
+        "sharf",
+        "vishaahun"
+      ],
+      [
+        "خَاتَمٌ",
+        "uzuk",
+        "xaatamun"
+      ],
+      [
+        "سِوَارٌ",
+        "bilaguzuk",
+        "sivaarun"
+      ],
+      [
+        "نَظَّارَةٌ",
+        "ko‘zoynak",
+        "nazzaaratun"
+      ],
+      [
+        "مِحْفَظَةٌ",
+        "hamyon",
+        "mihfazatun"
+      ],
+      [
+        "كِيسٌ",
+        "paket",
+        "kiisun"
+      ],
+      [
+        "سَلَّةٌ",
+        "savat",
+        "sallatun"
+      ],
+      [
+        "عُلْبَةٌ",
+        "quti",
+        "ulbatun"
+      ],
+      [
+        "قِطْعَةٌ",
+        "bo‘lak, dona",
+        "qit'atun"
+      ],
+      [
+        "كِيلُوغْرَامٌ",
+        "kilogramm",
+        "kiiluug'raamun"
+      ],
+      [
+        "غِرَامٌ",
+        "gramm",
+        "g'iraamun"
+      ],
+      [
+        "لِتْرٌ",
+        "litr",
+        "litrun"
+      ],
+      [
+        "تَخْفِيضٌ",
+        "chegirma",
+        "taxfiidun"
+      ],
+      [
+        "عَرْضٌ",
+        "taklif, aksiya",
+        "ardun"
+      ],
+      [
+        "شِرَاءٌ",
+        "xarid",
+        "shiraa'un"
+      ],
+      [
+        "بَيْعٌ",
+        "sotish",
+        "bay'un"
+      ],
+      [
+        "دَفْعٌ",
+        "to‘lov",
+        "daf'un"
+      ],
+      [
+        "بَطَاقَةٌ",
+        "karta",
+        "bataaqatun"
+      ],
+      [
+        "نَقْدٌ",
+        "naqd pul",
+        "naqdun"
+      ],
+      [
+        "بَاقٍ",
+        "qaytim, qolgan",
+        "baaqin"
+      ],
+      [
+        "إِيصَالٌ",
+        "chek, kvitansiya",
+        "iisalun"
+      ]
+    ]
+  },
+  {
+    "title": "Ob-havo",
+    "ar": "الْجَوُّ",
+    "grammar": "الْجَوُّ + sifat: الْجَوُّ بَارِدٌ — havo sovuq. O‘tgan zamonda كَانَ الْجَوُّ بَارِدًا — havo sovuq edi. Fasllar bilan فِي ishlatiladi: فِي الشِّتَاءِ — qishda. Rang sifatlari jinsga mos keladi: أَحْمَرُ / حَمْرَاءُ.",
+    "words": [
+      [
+        "طَقْسٌ",
+        "ob-havo",
+        "taqsun"
+      ],
+      [
+        "جَوٌّ",
+        "havo",
+        "javvun"
+      ],
+      [
+        "حَارٌّ",
+        "issiq",
+        "haarrun"
+      ],
+      [
+        "بَارِدٌ",
+        "sovuq",
+        "baaridun"
+      ],
+      [
+        "دَافِئٌ",
+        "iliq",
+        "daafi'un"
+      ],
+      [
+        "مُعْتَدِلٌ",
+        "mo‘tadil",
+        "mu'tadilun"
+      ],
+      [
+        "شَمْسٌ",
+        "quyosh",
+        "shamsun"
+      ],
+      [
+        "مَطَرٌ",
+        "yomg‘ir",
+        "matarun"
+      ],
+      [
+        "ثَلْجٌ",
+        "qor",
+        "saljun"
+      ],
+      [
+        "رِيحٌ",
+        "shamol",
+        "riihun"
+      ],
+      [
+        "غَيْمٌ",
+        "bulut",
+        "g'aymun"
+      ],
+      [
+        "سَحَابٌ",
+        "bulutlar",
+        "sahaabun"
+      ],
+      [
+        "سَمَاءٌ",
+        "osmon",
+        "samaa'un"
+      ],
+      [
+        "صَيْفٌ",
+        "yoz",
+        "sayfun"
+      ],
+      [
+        "شِتَاءٌ",
+        "qish",
+        "shitaa'un"
+      ],
+      [
+        "رَبِيعٌ",
+        "bahor",
+        "rabii'un"
+      ],
+      [
+        "خَرِيفٌ",
+        "kuz",
+        "xariifun"
+      ],
+      [
+        "دَرَجَةُ الْحَرَارَةِ",
+        "harorat darajasi",
+        "darajatul-haraara"
+      ],
+      [
+        "مُشْمِسٌ",
+        "quyoshli",
+        "mushmisun"
+      ],
+      [
+        "مُمْطِرٌ",
+        "yomg‘irli",
+        "mumtirun"
+      ]
+    ],
+    "dialog": [
+      [
+        "A",
+        "كَيْفَ الْجَوُّ الْيَوْمَ؟",
+        "Bugun havo qanday?"
+      ],
+      [
+        "B",
+        "الْجَوُّ بَارِدٌ وَغَائِمٌ.",
+        "Havo sovuq va bulutli."
+      ],
+      [
+        "A",
+        "هَلْ يَهْطُلُ الْمَطَرُ؟",
+        "Yomg‘ir yog‘yaptimi?"
+      ],
+      [
+        "B",
+        "نَعَمْ، خُذْ مِظَلَّةً.",
+        "Ha, soyabon ol."
+      ],
+      [
+        "A",
+        "وَكَيْفَ الْجَوُّ فِي الصَّيْفِ؟",
+        "Yozda havo qanday?"
+      ],
+      [
+        "B",
+        "فِي الصَّيْفِ الْجَوُّ حَارٌّ.",
+        "Yozda havo issiq."
+      ]
+    ],
+    "reading": [
+      [
+        "فِي الرَّبِيعِ تَكُونُ السَّمَاءُ صَافِيَةً.",
+        "Bahorda osmon beg‘ubor bo‘ladi."
+      ],
+      [
+        "تُشْرِقُ الشَّمْسُ وَتَنْبُتُ الْأَزْهَارُ.",
+        "Quyosh charaqlaydi va gullar o‘sadi."
+      ],
+      [
+        "أَحْيَانًا يَهْطُلُ الْمَطَرُ فِي الْمَسَاءِ.",
+        "Ba’zan kechqurun yomg‘ir yog‘adi."
+      ],
+      [
+        "أُحِبُّ فَصْلَ الرَّبِيعِ كَثِيرًا.",
+        "Men bahor faslini juda yaxshi ko‘raman."
+      ]
+    ],
+    "practice": "Bugungi ob-havoni uchta sifat bilan tasvirlang. Sevimli faslingizni va uning sababini arabcha ayting.",
+    "questions": [
+      [
+        "Dialogda bugun havo qanday?",
+        "Sovuq va bulutli",
+        "Issiq va quyoshli",
+        "Qorli",
+        "Mo‘tadil va quruq"
+      ],
+      [
+        "Suhbatdosh nima olishni tavsiya qildi?",
+        "Soyabon",
+        "Kitob",
+        "Kamar",
+        "Karta"
+      ],
+      [
+        "Matnda qaysi fasl haqida gapirilgan?",
+        "Bahor",
+        "Kuz",
+        "Qish",
+        "Yoz"
+      ],
+      [
+        "Yoz arabchada qanday?",
+        "صَيْفٌ",
+        "شِتَاءٌ",
+        "رَبِيعٌ",
+        "خَرِيفٌ"
+      ],
+      [
+        "«Havo sovuq edi» iborasi?",
+        "كَانَ الْجَوُّ بَارِدًا",
+        "الْجَوُّ حَارٌّ",
+        "هَلِ الْجَوُّ بَارِدٌ؟",
+        "الْجَوُّ مُشْمِسٌ"
+      ],
+      [
+        "Qizil rangning erkak jinsi?",
+        "أَحْمَرُ",
+        "حَمْرَاءُ",
+        "أَخْضَرُ",
+        "أَزْرَقُ"
+      ]
+    ],
+    "mustWords": [
+      [
+        "عَاصِفٌ",
+        "bo‘ronli",
+        "aasifun"
+      ],
+      [
+        "ضَبَابٌ",
+        "tuman",
+        "dabaabun"
+      ],
+      [
+        "رُطُوبَةٌ",
+        "namlik",
+        "rutuubatun"
+      ],
+      [
+        "بَرْقٌ",
+        "chaqmoq",
+        "barqun"
+      ],
+      [
+        "رَعْدٌ",
+        "momaqaldiroq",
+        "ra'dun"
+      ],
+      [
+        "صَقِيعٌ",
+        "ayoz",
+        "saqii'un"
+      ],
+      [
+        "جَلِيدٌ",
+        "muz",
+        "jaliidun"
+      ],
+      [
+        "مِظَلَّةٌ",
+        "soyabon",
+        "mizallatun"
+      ],
+      [
+        "غَائِمٌ",
+        "bulutli",
+        "g'aa'imun"
+      ],
+      [
+        "مَوْجَةٌ",
+        "to‘lqin",
+        "mavjatun"
+      ],
+      [
+        "حَرَارَةٌ",
+        "harorat",
+        "haraaratun"
+      ],
+      [
+        "بُرُودَةٌ",
+        "sovuqlik",
+        "buruudatun"
+      ],
+      [
+        "نَسِيمٌ",
+        "mayin shabada",
+        "nasiimun"
+      ],
+      [
+        "هَوَاءٌ",
+        "havo",
+        "havaa'un"
+      ],
+      [
+        "أَحْمَرُ",
+        "qizil",
+        "ahmaru"
+      ],
+      [
+        "أَزْرَقُ",
+        "ko‘k",
+        "azraqu"
+      ],
+      [
+        "أَخْضَرُ",
+        "yashil",
+        "axdaru"
+      ],
+      [
+        "أَصْفَرُ",
+        "sariq",
+        "asfaru"
+      ],
+      [
+        "أَسْوَدُ",
+        "qora",
+        "asvadu"
+      ],
+      [
+        "أَبْيَضُ",
+        "oq",
+        "abyadu"
+      ],
+      [
+        "بُنِّيٌّ",
+        "jigarrang",
+        "bunniyyun"
+      ],
+      [
+        "رَمَادِيٌّ",
+        "kulrang",
+        "ramaadiyyun"
+      ],
+      [
+        "وَرْدِيٌّ",
+        "pushti",
+        "vardiyyun"
+      ],
+      [
+        "بَنَفْسَجِيٌّ",
+        "binafsharang",
+        "banafsajiyyun"
+      ],
+      [
+        "بُرْتُقَالِيٌّ",
+        "to‘q sariq",
+        "burtuqaaliyyun"
+      ],
+      [
+        "فَاتِحٌ",
+        "och rangli",
+        "faatihun"
+      ],
+      [
+        "دَاكِنٌ",
+        "to‘q rangli",
+        "daakinun"
+      ],
+      [
+        "أَشْرَقَ",
+        "porladi, yorishdi",
+        "ashraqa"
+      ],
+      [
+        "هَبَّ",
+        "esdi (shamol)",
+        "habba"
+      ],
+      [
+        "هَطَلَ",
+        "yog‘di",
+        "hatala"
+      ]
+    ]
+  },
+  {
+    "title": "Odamlar va joylar",
+    "ar": "النَّاسُ وَالْأَمَاكِنُ",
+    "grammar": "Joyni ko‘rsatishda هُنَا (bu yerda), هُنَاكَ (u yerda), أَمَامَ (oldida), خَلْفَ (orqasida), بِجَانِبِ (yonida), مُقَابِلَ (ro‘parasida) ishlatiladi. لَيْسَ — emas: لَيْسَ الْمَتْحَفُ بَعِيدًا — muzey uzoq emas. Muddati va masofani so‘rash: كَمْ؟.",
+    "words": [
+      [
+        "نَاسٌ",
+        "odamlar",
+        "naasun"
+      ],
+      [
+        "مَكَانٌ",
+        "joy",
+        "makaanun"
+      ],
+      [
+        "قَرْيَةٌ",
+        "qishloq",
+        "qaryatun"
+      ],
+      [
+        "بَلْدَةٌ",
+        "shaharcha",
+        "baldatun"
+      ],
+      [
+        "عَاصِمَةٌ",
+        "poytaxt",
+        "aasimatun"
+      ],
+      [
+        "مَرْكَزٌ",
+        "markaz",
+        "markazun"
+      ],
+      [
+        "طَرِيقٌ",
+        "yo‘l",
+        "tariiqun"
+      ],
+      [
+        "مَيْدَانٌ",
+        "maydon",
+        "maydaanun"
+      ],
+      [
+        "جِسْرٌ",
+        "ko‘prik",
+        "jisrun"
+      ],
+      [
+        "مَتْحَفٌ",
+        "muzey",
+        "mathafun"
+      ],
+      [
+        "مَلْعَبٌ",
+        "sport maydoni",
+        "mal'abun"
+      ],
+      [
+        "حَدِيقَةُ الْحَيَوَانَاتِ",
+        "hayvonot bog‘i",
+        "hadiiqatul-hayavaanaat"
+      ],
+      [
+        "مَسْرَحٌ",
+        "teatr",
+        "masrahun"
+      ],
+      [
+        "زَائِرٌ",
+        "tashrif buyuruvchi",
+        "zaa'irun"
+      ],
+      [
+        "سَاكِنٌ",
+        "yashovchi",
+        "saakinun"
+      ],
+      [
+        "سُكَّانٌ",
+        "aholi",
+        "sukkaanun"
+      ],
+      [
+        "زِحَامٌ",
+        "tirbandlik",
+        "zihaamun"
+      ],
+      [
+        "تَلَوُّثٌ",
+        "ifloslanish",
+        "talavvusun"
+      ],
+      [
+        "هُنَا",
+        "bu yerda",
+        "hunaa"
+      ],
+      [
+        "هُنَاكَ",
+        "u yerda",
+        "hunaaka"
+      ]
+    ],
+    "dialog": [
+      [
+        "A",
+        "مِنْ فَضْلِكَ، أَيْنَ الْمَتْحَفُ؟",
+        "Iltimos, muzey qayerda?"
+      ],
+      [
+        "B",
+        "هُوَ بِجَانِبِ الْمَسْرَحِ.",
+        "U teatr yonida."
+      ],
+      [
+        "A",
+        "هَلْ هُوَ بَعِيدٌ؟",
+        "U uzoqmi?"
+      ],
+      [
+        "B",
+        "لَا، اِذْهَبْ إِلَى الْأَمَامِ ثُمَّ إِلَى الْيَمِينِ.",
+        "Yo‘q, oldinga, keyin o‘ngga boring."
+      ],
+      [
+        "A",
+        "شُكْرًا جَزِيلًا.",
+        "Katta rahmat."
+      ],
+      [
+        "B",
+        "عَفْوًا.",
+        "Arzimaydi."
+      ]
+    ],
+    "reading": [
+      [
+        "أَسْكُنُ فِي قَرْيَةٍ صَغِيرَةٍ.",
+        "Men kichik qishloqda yashayman."
+      ],
+      [
+        "فِي قَرْيَتِنَا مَسْجِدٌ وَمَزْرَعَةٌ.",
+        "Qishlog‘imizda masjid va ferma bor."
+      ],
+      [
+        "الْمَدْرَسَةُ قُرْبَ الْمَيْدَانِ.",
+        "Maktab maydon yaqinida."
+      ],
+      [
+        "الطَّرِيقُ إِلَى الْمَدِينَةِ طَوِيلٌ.",
+        "Shaharga boradigan yo‘l uzoq."
+      ]
+    ],
+    "practice": "Mahallangizdagi uchta joyni ayting. Bir joydan boshqasiga yo‘l ko‘rsatish uchun 4 ta yo‘nalish iborasini ishlating.",
+    "questions": [
+      [
+        "Muzey qaysi joy yonida?",
+        "Teatr",
+        "Maktab",
+        "Bozor",
+        "Mehmonxona"
+      ],
+      [
+        "Muzeyga borishda qaysi tomonga burilish kerak?",
+        "O‘ngga",
+        "Chapga",
+        "Orqaga",
+        "Pastga"
+      ],
+      [
+        "Matnda gapiruvchi qayerda yashaydi?",
+        "Kichik qishloqda",
+        "Katta poytaxtda",
+        "Mehmonxonada",
+        "Universitetda"
+      ],
+      [
+        "Maktab qayerda joylashgan?",
+        "Maydon yaqinida",
+        "Muzey ichida",
+        "Shahardan tashqarida",
+        "Ko‘prik ostida"
+      ],
+      [
+        "بِجَانِبِ nimani bildiradi?",
+        "Yonida",
+        "Ostida",
+        "Uzoqda",
+        "Oldin"
+      ],
+      [
+        "«U uzoq emas» iborasi qaysi?",
+        "لَيْسَ بَعِيدًا",
+        "هُوَ بَعِيدٌ",
+        "أَيْنَ هُوَ؟",
+        "هُوَ هُنَاكَ"
+      ]
+    ],
+    "mustWords": [
+      [
+        "شَمَالٌ",
+        "shimol",
+        "shamaalun"
+      ],
+      [
+        "جَنُوبٌ",
+        "janub",
+        "januubun"
+      ],
+      [
+        "شَرْقٌ",
+        "sharq",
+        "sharqun"
+      ],
+      [
+        "غَرْبٌ",
+        "g‘arb",
+        "g'arbun"
+      ],
+      [
+        "يَمِينٌ",
+        "o‘ng",
+        "yamiinun"
+      ],
+      [
+        "يَسَارٌ",
+        "chap",
+        "yasaarun"
+      ],
+      [
+        "مُقَابِلَ",
+        "ro‘parasida",
+        "muqaabila"
+      ],
+      [
+        "خَلْفَ",
+        "orqasida",
+        "xalfa"
+      ],
+      [
+        "فَوْقَ",
+        "ustida",
+        "favqa"
+      ],
+      [
+        "تَحْتَ",
+        "ostida",
+        "tahta"
+      ],
+      [
+        "بَيْنَ",
+        "orasida",
+        "bayna"
+      ],
+      [
+        "بِجَانِبِ",
+        "yonida",
+        "bijaanibi"
+      ],
+      [
+        "قُرْبَ",
+        "yaqinida",
+        "qurba"
+      ],
+      [
+        "دَاخِلَ",
+        "ichida",
+        "daaxila"
+      ],
+      [
+        "خَارِجَ",
+        "tashqarisida",
+        "xaarija"
+      ],
+      [
+        "مَمَرٌّ",
+        "yo‘lak",
+        "mamarrun"
+      ],
+      [
+        "رَصِيفٌ",
+        "trotuar, platforma",
+        "rasiifun"
+      ],
+      [
+        "إِشَارَةٌ",
+        "belgi, signal",
+        "ishaaratun"
+      ],
+      [
+        "تَقَاطُعٌ",
+        "chorraha",
+        "taqaatu'un"
+      ],
+      [
+        "دَوَّارٌ",
+        "aylana chorraha",
+        "davvaarun"
+      ],
+      [
+        "مَدْخَلٌ",
+        "kirish",
+        "madxalun"
+      ],
+      [
+        "مَخْرَجٌ",
+        "chiqish",
+        "maxrajun"
+      ],
+      [
+        "مَسَافَةٌ",
+        "masofa",
+        "masaafatun"
+      ],
+      [
+        "خَرِيطَةٌ",
+        "xarita",
+        "xariitatun"
+      ],
+      [
+        "مَكْتَبُ الْبَرِيدِ",
+        "pochta bo‘limi",
+        "maktabul-bariid"
+      ],
+      [
+        "مَصْرِفٌ",
+        "bank",
+        "masrifun"
+      ],
+      [
+        "مَرْكَزٌ صِحِّيٌّ",
+        "tibbiyot markazi",
+        "markazun sihhiyyun"
+      ],
+      [
+        "مَخْفَرٌ",
+        "politsiya bo‘limi",
+        "maxfarun"
+      ],
+      [
+        "مِينَاءٌ",
+        "port",
+        "miinaa'un"
+      ],
+      [
+        "مَزْرَعَةٌ",
+        "ferma",
+        "mazra'atun"
+      ]
+    ]
+  },
+  {
+    "title": "Qiziqish va sevimli mashg‘ulotlar",
+    "ar": "الْهِوَايَةُ",
+    "grammar": "أُحِبُّ + ot yoki fe’lning masdari: أُحِبُّ السِّبَاحَةَ — suzishni yoqtiraman. أُمَارِسُ — shug‘ullanaman. لَا أُحِبُّ — yoqtirmayman. Qiziqishni so‘rash: مَا هِوَايَتُكَ؟ / مَا هِوَايَتُكِ؟.",
+    "words": [
+      [
+        "هِوَايَةٌ",
+        "sevimli mashg‘ulot",
+        "hivaayatun"
+      ],
+      [
+        "رِيَاضَةٌ",
+        "sport",
+        "riyaadatun"
+      ],
+      [
+        "سِبَاحَةٌ",
+        "suzish",
+        "sibaahatun"
+      ],
+      [
+        "رَسْمٌ",
+        "rasm chizish",
+        "rasmun"
+      ],
+      [
+        "تَصْوِيرٌ",
+        "suratga olish",
+        "tasviirun"
+      ],
+      [
+        "مُوسِيقَى",
+        "musiqa",
+        "muusiiqaa"
+      ],
+      [
+        "أَدَبٌ",
+        "adabiyot",
+        "adabun"
+      ],
+      [
+        "قِصَّةٌ",
+        "hikoya",
+        "qissatun"
+      ],
+      [
+        "مَجَلَّةٌ",
+        "jurnal",
+        "majallatun"
+      ],
+      [
+        "صَحِيفَةٌ",
+        "gazeta",
+        "sahiifatun"
+      ],
+      [
+        "كُرَةُ الْقَدَمِ",
+        "futbol",
+        "kuratul-qadam"
+      ],
+      [
+        "رَكْضٌ",
+        "yugurish",
+        "rakdun"
+      ],
+      [
+        "فُرُوسِيَّةٌ",
+        "ot sporti",
+        "furuusiyyatun"
+      ],
+      [
+        "سَيْرٌ",
+        "sayr, yurish",
+        "sayrun"
+      ],
+      [
+        "لَعِبٌ",
+        "o‘yin o‘ynash",
+        "la'ibun"
+      ],
+      [
+        "أَرْسُمُ",
+        "rasm chizaman",
+        "arsumu"
+      ],
+      [
+        "أَسْبَحُ",
+        "suzaman",
+        "asbahu"
+      ],
+      [
+        "أَلْعَبُ",
+        "o‘ynayman",
+        "al'abu"
+      ],
+      [
+        "أَقْرَأُ",
+        "o‘qiyman",
+        "aqra'u"
+      ],
+      [
+        "وَقْتُ الْفَرَاغِ",
+        "bo‘sh vaqt",
+        "vaqtul-faraag'"
+      ]
+    ],
+    "dialog": [
+      [
+        "A",
+        "مَا هِوَايَتُكَ يَا عُمَرُ؟",
+        "Ey Umar, sevimli mashg‘uloting nima?"
+      ],
+      [
+        "B",
+        "أُحِبُّ قِرَاءَةَ الْقِصَصِ وَالرَّسْمَ.",
+        "Hikoya o‘qish va rasm chizishni yoqtiraman."
+      ],
+      [
+        "A",
+        "هَلْ تُمَارِسُ الرِّيَاضَةَ؟",
+        "Sport bilan shug‘ullanasanmi?"
+      ],
+      [
+        "B",
+        "نَعَمْ، أَلْعَبُ كُرَةَ الْقَدَمِ يَوْمَ الْجُمُعَةِ.",
+        "Ha, juma kuni futbol o‘ynayman."
+      ],
+      [
+        "A",
+        "أَنَا أُفَضِّلُ السِّبَاحَةَ.",
+        "Men suzishni afzal ko‘raman."
+      ],
+      [
+        "B",
+        "هِوَايَةٌ جَمِيلَةٌ وَمُفِيدَةٌ!",
+        "Chiroyli va foydali mashg‘ulot!"
+      ]
+    ],
+    "reading": [
+      [
+        "فِي وَقْتِ الْفَرَاغِ تَرْسُمُ مَرْيَمُ لَوْحَاتٍ جَمِيلَةً.",
+        "Maryam bo‘sh vaqtida chiroyli kartinalar chizadi."
+      ],
+      [
+        "تَذْهَبُ إِلَى مَعْرِضٍ مَعَ صَدِيقَتِهَا.",
+        "U dugonasi bilan ko‘rgazmaga boradi."
+      ],
+      [
+        "تُحِبُّ أَيْضًا قِرَاءَةَ الْمَجَلَّاتِ.",
+        "U jurnallar o‘qishni ham yoqtiradi."
+      ],
+      [
+        "تَتَعَلَّمُ شَيْئًا جَدِيدًا كُلَّ أُسْبُوعٍ.",
+        "U har hafta yangi bir narsa o‘rganadi."
+      ]
+    ],
+    "practice": "Sevimli mashg‘ulotingiz, qachon shug‘ullanishingiz va nega yoqtirishingiz haqida 5 ta gap yozing.",
+    "questions": [
+      [
+        "Umar nimani yoqtiradi?",
+        "Hikoya o‘qish va rasm",
+        "Suzish va shaxmat",
+        "Qo‘shiq va raqs",
+        "Tennis va velosiped"
+      ],
+      [
+        "Umar futbolni qaysi kuni o‘ynaydi?",
+        "Juma",
+        "Dushanba",
+        "Seshanba",
+        "Yakshanba"
+      ],
+      [
+        "Maryam kim bilan ko‘rgazmaga boradi?",
+        "Dugonasi bilan",
+        "Akasi bilan",
+        "Otasi bilan",
+        "O‘qituvchisi bilan"
+      ],
+      [
+        "أُحِبُّ nimani anglatadi?",
+        "Yoqtiraman",
+        "Qidiraman",
+        "Sotib olaman",
+        "Boraman"
+      ],
+      [
+        "Sevimli mashg‘ulotni so‘rash iborasi?",
+        "مَا هِوَايَتُكَ؟",
+        "مَا اسْمُكَ؟",
+        "أَيْنَ تَسْكُنُ؟",
+        "بِكَمْ؟"
+      ],
+      [
+        "Suzish arabchada?",
+        "سِبَاحَةٌ",
+        "رَسْمٌ",
+        "سَفَرٌ",
+        "صَلَاةٌ"
+      ]
+    ],
+    "mustWords": [
+      [
+        "شَطْرَنْجٌ",
+        "shaxmat",
+        "shatranjun"
+      ],
+      [
+        "تَنِسٌ",
+        "tennis",
+        "tanisun"
+      ],
+      [
+        "كُرَةُ السَّلَّةِ",
+        "basketbol",
+        "kuratus-salla"
+      ],
+      [
+        "كُرَةُ الطَّائِرَةِ",
+        "voleybol",
+        "kuratut-taa'ira"
+      ],
+      [
+        "دَرَّاجَةٌ",
+        "velosiped",
+        "darraajatun"
+      ],
+      [
+        "تَسَلُّقٌ",
+        "toqqa chiqish",
+        "tasalluqun"
+      ],
+      [
+        "تَخْيِيمٌ",
+        "chodirda dam olish",
+        "taxyiimun"
+      ],
+      [
+        "صَيْدٌ",
+        "ov, baliq ovlash",
+        "saydun"
+      ],
+      [
+        "سِينَمَا",
+        "kino",
+        "siinamaa"
+      ],
+      [
+        "فِيلْمٌ",
+        "film",
+        "fiilmun"
+      ],
+      [
+        "أُغْنِيَةٌ",
+        "qo‘shiq",
+        "ug'niyatun"
+      ],
+      [
+        "خَطٌّ",
+        "xattotlik, yozuv",
+        "xattun"
+      ],
+      [
+        "لَوْحَةٌ",
+        "kartina",
+        "lavhatun"
+      ],
+      [
+        "فُرْشَاةٌ",
+        "mo‘yqalam",
+        "furshaatun"
+      ],
+      [
+        "أَلْوَانٌ",
+        "ranglar",
+        "alvaanun"
+      ],
+      [
+        "جَمْعُ الطَّوَابِعِ",
+        "marka yig‘ish",
+        "jam'ut-tavaabi'"
+      ],
+      [
+        "طَابِعٌ",
+        "pochta markasi",
+        "taabi'un"
+      ],
+      [
+        "مَعْرِضٌ",
+        "ko‘rgazma",
+        "ma'ridun"
+      ],
+      [
+        "نَادٍ",
+        "klub",
+        "naadin"
+      ],
+      [
+        "مُسَابَقَةٌ",
+        "musobaqa",
+        "musaabaqatun"
+      ],
+      [
+        "جَائِزَةٌ",
+        "mukofot",
+        "jaa'izatun"
+      ],
+      [
+        "فِرْقَةٌ",
+        "guruh, ansambl",
+        "firqatun"
+      ],
+      [
+        "عَازِفٌ",
+        "sozanda",
+        "aazifun"
+      ],
+      [
+        "مُتْعَةٌ",
+        "zavq",
+        "mut'atun"
+      ],
+      [
+        "مُمْتِعٌ",
+        "qiziqarli",
+        "mumti'un"
+      ],
+      [
+        "مُمِلٌّ",
+        "zerikarli",
+        "mumillun"
+      ],
+      [
+        "مُفِيدٌ",
+        "foydali",
+        "mufiidun"
+      ],
+      [
+        "مَوْهِبَةٌ",
+        "iste’dod",
+        "mavhibatun"
+      ],
+      [
+        "اِهْتِمَامٌ",
+        "qiziqish",
+        "ihtimaamun"
+      ],
+      [
+        "تَدْرِيبٌ",
+        "mashg‘ulot",
+        "tadriibun"
+      ]
+    ]
+  },
+  {
+    "title": "Sayohat",
+    "ar": "السَّفَرُ",
+    "grammar": "Kelasi zamonni سَـ yoki سَوْفَ bilan ifodalash mumkin: سَأُسَافِرُ غَدًا — ertaga sayohat qilaman. Joy tomon harakat: إِلَى + joy, boshlanish joyi: مِنْ + joy. Savollarda مَتَى (qachon), كَمْ (qancha), أَيْنَ (qayerda) ishlatiladi.",
+    "words": [
+      [
+        "سَفَرٌ",
+        "sayohat",
+        "safarun"
+      ],
+      [
+        "رِحْلَةٌ",
+        "safar, sayohat",
+        "rihlatun"
+      ],
+      [
+        "تَذْكِرَةٌ",
+        "chipta",
+        "tazkiratun"
+      ],
+      [
+        "مَطَارٌ",
+        "aeroport",
+        "mataarun"
+      ],
+      [
+        "طَائِرَةٌ",
+        "samolyot",
+        "taa'iratun"
+      ],
+      [
+        "حَافِلَةٌ",
+        "avtobus",
+        "haafilatun"
+      ],
+      [
+        "قِطَارٌ",
+        "poyezd",
+        "qitaarun"
+      ],
+      [
+        "سَيَّارَةٌ",
+        "avtomobil",
+        "sayyaaratun"
+      ],
+      [
+        "جَوَازُ سَفَرٍ",
+        "xorijga chiqish pasporti",
+        "javaazu safar"
+      ],
+      [
+        "حَجْزٌ",
+        "band qilish",
+        "hajzun"
+      ],
+      [
+        "حَقِيبَةُ السَّفَرِ",
+        "yo‘l sumkasi",
+        "haqiibatus-safar"
+      ],
+      [
+        "وُصُولٌ",
+        "yetib borish",
+        "vusuulun"
+      ],
+      [
+        "مُغَادَرَةٌ",
+        "jo‘nab ketish",
+        "mug'aadaratun"
+      ],
+      [
+        "بَوَّابَةٌ",
+        "darvoza, chiqish eshigi",
+        "bavvaabatun"
+      ],
+      [
+        "رَاكِبٌ",
+        "yo‘lovchi",
+        "raakibun"
+      ],
+      [
+        "مَقْعَدٌ",
+        "o‘rindiq",
+        "maq'adun"
+      ],
+      [
+        "أُسَافِرُ",
+        "sayohat qilaman",
+        "usaafiru"
+      ],
+      [
+        "أَصِلُ",
+        "yetib boraman",
+        "asilu"
+      ],
+      [
+        "أَنْتَظِرُ",
+        "kutaman",
+        "antaziru"
+      ],
+      [
+        "أَحْجُزُ",
+        "band qilaman",
+        "ahjuzu"
+      ]
+    ],
+    "dialog": [
+      [
+        "A",
+        "أُرِيدُ تَذْكِرَةً إِلَى سَمَرْقَنْدَ.",
+        "Samarqandga chipta istayman."
+      ],
+      [
+        "B",
+        "مَتَى تُرِيدُ السَّفَرَ؟",
+        "Qachon sayohat qilmoqchisiz?"
+      ],
+      [
+        "A",
+        "غَدًا صَبَاحًا، بِالْقِطَارِ.",
+        "Ertaga ertalab, poyezdda."
+      ],
+      [
+        "B",
+        "هُنَاكَ قِطَارٌ فِي السَّاعَةِ التَّاسِعَةِ.",
+        "Soat to‘qqizda poyezd bor."
+      ],
+      [
+        "A",
+        "جَيِّدٌ، أُرِيدُ مَقْعَدًا بِجَانِبِ النَّافِذَةِ.",
+        "Yaxshi, deraza yonidagi o‘rindiqni istayman."
+      ],
+      [
+        "B",
+        "تَفَضَّلْ، هٰذِهِ تَذْكِرَتُكَ.",
+        "Marhamat, bu chiptangiz."
+      ]
+    ],
+    "reading": [
+      [
+        "سَتُسَافِرُ فَاطِمَةُ إِلَى بُخَارَى يَوْمَ السَّبْتِ.",
+        "Fotima shanba kuni Buxoroga sayohat qiladi."
+      ],
+      [
+        "حَجَزَتْ تَذْكِرَةَ الْقِطَارِ قَبْلَ السَّفَرِ.",
+        "Safardan oldin poyezd chiptasini band qildi."
+      ],
+      [
+        "سَتَأْخُذُ حَقِيبَةً صَغِيرَةً وَجَوَازَ السَّفَرِ.",
+        "Kichik sumka va pasportni oladi."
+      ],
+      [
+        "سَتَعُودُ إِلَى بَيْتِهَا يَوْمَ الْأَحَدِ.",
+        "Yakshanba kuni uyiga qaytadi."
+      ]
+    ],
+    "practice": "Poyezd yoki samolyot chiptasini olish uchun 6 qatorli suhbat tuzing; safar va qaytish vaqtini ayting.",
+    "questions": [
+      [
+        "Dialogda xaridor qayerga borishni xohlaydi?",
+        "Samarqand",
+        "Buxoro",
+        "Andijon",
+        "Toshkent"
+      ],
+      [
+        "Qaysi transport tanlandi?",
+        "Poyezd",
+        "Samolyot",
+        "Avtobus",
+        "Taksi"
+      ],
+      [
+        "Poyezd soat nechada?",
+        "Soat to‘qqizda",
+        "Soat sakkizda",
+        "Soat o‘nda",
+        "Soat oltida"
+      ],
+      [
+        "Fotima qachon qaytadi?",
+        "Yakshanba",
+        "Shanba",
+        "Juma",
+        "Dushanba"
+      ],
+      [
+        "Kelasi zamon ifodasi qaysi?",
+        "سَأُسَافِرُ",
+        "سَافَرْتُ",
+        "سَفَرٌ",
+        "مُسَافِرٌ"
+      ],
+      [
+        "تَذْكِرَةٌ nimani anglatadi?",
+        "Chipta",
+        "Pasport",
+        "Vazn",
+        "O‘rindiq"
+      ]
+    ],
+    "mustWords": [
+      [
+        "تَأْشِيرَةٌ",
+        "viza",
+        "ta'shiiratun"
+      ],
+      [
+        "حُدُودٌ",
+        "chegaralar",
+        "huduudun"
+      ],
+      [
+        "جُمْرُكٌ",
+        "bojxona",
+        "jumrukun"
+      ],
+      [
+        "هُوِيَّةٌ",
+        "shaxsni tasdiqlovchi hujjat",
+        "huviyyatun"
+      ],
+      [
+        "وَثِيقَةٌ",
+        "hujjat",
+        "vasiiqatun"
+      ],
+      [
+        "مُسْتَنَدٌ",
+        "rasmiy hujjat",
+        "mustanadun"
+      ],
+      [
+        "مَحَطَّةٌ",
+        "bekat, stansiya",
+        "mahattatun"
+      ],
+      [
+        "رِحْلَةٌ مُبَاشِرَةٌ",
+        "to‘g‘ridan-to‘g‘ri reys",
+        "rihlatun mubaashiratun"
+      ],
+      [
+        "تَوَقُّفٌ",
+        "to‘xtash",
+        "tavaqqufun"
+      ],
+      [
+        "نَافِذَةُ التَّذَاكِرِ",
+        "chipta kassasi",
+        "naafizatut-tazaakir"
+      ],
+      [
+        "مَوْعِدُ الْإِقْلَاعِ",
+        "uchish vaqti",
+        "mav'idul-iqlaa'"
+      ],
+      [
+        "إِقْلَاعٌ",
+        "uchib chiqish",
+        "iqlaa'un"
+      ],
+      [
+        "هُبُوطٌ",
+        "qo‘nish",
+        "hubuutun"
+      ],
+      [
+        "مَضِيفٌ",
+        "bort kuzatuvchisi",
+        "madiifun"
+      ],
+      [
+        "مَضِيفَةٌ",
+        "bort kuzatuvchisi (ayol)",
+        "madiifatun"
+      ],
+      [
+        "قَائِدٌ",
+        "boshqaruvchi, kapitan",
+        "qaa'idun"
+      ],
+      [
+        "أَمْتِعَةٌ",
+        "yuk, bagaj",
+        "amti'atun"
+      ],
+      [
+        "وَزْنٌ",
+        "vazn",
+        "vaznun"
+      ],
+      [
+        "حَقِيبَةٌ يَدَوِيَّةٌ",
+        "qo‘l yuki",
+        "haqiibatun yadaviyyatun"
+      ],
+      [
+        "مَحَطَّةُ وُقُودٍ",
+        "yonilg‘i quyish shoxobchasi",
+        "mahattatu vuquud"
+      ],
+      [
+        "وُقُودٌ",
+        "yonilg‘i",
+        "vuquudun"
+      ],
+      [
+        "أُجْرَةٌ",
+        "yo‘l haqi",
+        "ujratun"
+      ],
+      [
+        "سَيَّارَةُ أُجْرَةٍ",
+        "taksi",
+        "sayyaaratu ujra"
+      ],
+      [
+        "ذَهَابٌ",
+        "borish",
+        "zahaabun"
+      ],
+      [
+        "إِيَابٌ",
+        "qaytish",
+        "iyaabun"
+      ],
+      [
+        "تَأْخِيرٌ",
+        "kechikish",
+        "ta'xiirun"
+      ],
+      [
+        "إِلْغَاءٌ",
+        "bekor qilish",
+        "ilg'aa'un"
+      ],
+      [
+        "مَمْنُوعٌ",
+        "taqiqlangan",
+        "mamnuu'un"
+      ],
+      [
+        "مَسْمُوحٌ",
+        "ruxsat etilgan",
+        "masmuuhun"
+      ],
+      [
+        "مُتَاحٌ",
+        "mavjud, foydalanish mumkin",
+        "mutaahun"
+      ]
+    ]
+  },
+  {
+    "title": "Haj va umra",
+    "ar": "الْحَجُّ وَالْعُمْرَةُ",
+    "grammar": "أَذْهَبُ إِلَى — ...ga boraman. قَدِمْتُ مِنْ — ...dan keldim. مَعَ + ot — ... bilan. أُرِيدُ أَنْ + hozirgi zamon fe’li: أُرِيدُ أَنْ أَزُورَ الْمَدِينَةَ — Madinani ziyorat qilishni istayman. Ushbu mavzu arabcha muloqot va lug‘atga bag‘ishlangan; fiqhiy ko‘rsatma emas.",
+    "words": [
+      [
+        "حَجٌّ",
+        "haj",
+        "hajjun"
+      ],
+      [
+        "عُمْرَةٌ",
+        "umra",
+        "umratun"
+      ],
+      [
+        "مَكَّةُ",
+        "Makka",
+        "makkatu"
+      ],
+      [
+        "الْمَدِينَةُ الْمُنَوَّرَةُ",
+        "Madinai munavvara",
+        "al-madiinatul-munavvara"
+      ],
+      [
+        "الْكَعْبَةُ",
+        "Ka’ba",
+        "al-ka'ba"
+      ],
+      [
+        "حَاجٌّ",
+        "hoji (erkak)",
+        "haajjun"
+      ],
+      [
+        "مُعْتَمِرٌ",
+        "umra qiluvchi",
+        "mu'tamirun"
+      ],
+      [
+        "إِحْرَامٌ",
+        "ehrom",
+        "ihraamun"
+      ],
+      [
+        "طَوَافٌ",
+        "tavof",
+        "tavaafun"
+      ],
+      [
+        "سَعْيٌ",
+        "sa’y",
+        "sa'yun"
+      ],
+      [
+        "مِيقَاتٌ",
+        "miyqot",
+        "miiqaatun"
+      ],
+      [
+        "الْمَسْجِدُ الْحَرَامُ",
+        "Masjidul Harom",
+        "al-masjidul-haraam"
+      ],
+      [
+        "الْمَسْجِدُ النَّبَوِيُّ",
+        "Masjidun Nabaviy",
+        "al-masjidun-nabaviy"
+      ],
+      [
+        "عَرَفَاتٌ",
+        "Arafot",
+        "arafaatun"
+      ],
+      [
+        "مِنًى",
+        "Mino",
+        "minaa"
+      ],
+      [
+        "مُزْدَلِفَةُ",
+        "Muzdalifa",
+        "muzdalifatu"
+      ],
+      [
+        "الصَّفَا",
+        "Safo",
+        "as-safaa"
+      ],
+      [
+        "الْمَرْوَةُ",
+        "Marva",
+        "al-marva"
+      ],
+      [
+        "زِيَارَةٌ",
+        "ziyorat",
+        "ziyaaratun"
+      ],
+      [
+        "نُسُكٌ",
+        "ibodat amali",
+        "nusukun"
+      ]
+    ],
+    "dialog": [
+      [
+        "A",
+        "إِلَى أَيْنَ سَتُسَافِرُ؟",
+        "Qayerga sayohat qilasiz?"
+      ],
+      [
+        "B",
+        "سَأُسَافِرُ إِلَى مَكَّةَ لِلْعُمْرَةِ.",
+        "Umra uchun Makkaga boraman."
+      ],
+      [
+        "A",
+        "مَعَ مَنْ تَذْهَبُ؟",
+        "Kim bilan borasiz?"
+      ],
+      [
+        "B",
+        "أَذْهَبُ مَعَ أُسْرَتِي وَمَجْمُوعَةٍ مِنَ الزُّوَّارِ.",
+        "Oilam va ziyoratchilar guruhi bilan boraman."
+      ],
+      [
+        "A",
+        "هَلْ سَتَزُورُ الْمَدِينَةَ أَيْضًا؟",
+        "Madinani ham ziyorat qilasizmi?"
+      ],
+      [
+        "B",
+        "نَعَمْ، إِنْ شَاءَ اللَّهُ.",
+        "Ha, inshaalloh."
+      ]
+    ],
+    "reading": [
+      [
+        "وَصَلَ يَحْيَى إِلَى مَكَّةَ مَعَ أُسْرَتِهِ.",
+        "Yahyo oilasi bilan Makkaga yetib keldi."
+      ],
+      [
+        "يُرِيدُ أَنْ يَزُورَ الْمَسْجِدَ الْحَرَامَ.",
+        "Masjidul Haromni ziyorat qilishni istaydi."
+      ],
+      [
+        "يَسْأَلُ الْمُرْشِدَ عَنِ الطَّرِيقِ إِلَى الْفُنْدُقِ.",
+        "Yo‘l ko‘rsatuvchidan mehmonxonaga boradigan yo‘lni so‘raydi."
+      ],
+      [
+        "بَعْدَ ذَلِكَ سَيَذْهَبُ إِلَى الْمَدِينَةِ الْمُنَوَّرَةِ.",
+        "Shundan keyin Madinai munavvaraga boradi."
+      ]
+    ],
+    "practice": "Ziyorat sayohati haqida 5 ta arabcha gap tuzing. Qayerga, kim bilan va qaysi transportda borishni ayting.",
+    "questions": [
+      [
+        "Dialogdagi odam Makkaga nima uchun boradi?",
+        "Umra uchun",
+        "Ish uchun",
+        "Sport uchun",
+        "Savdo uchun"
+      ],
+      [
+        "U kim bilan boradi?",
+        "Oilasi va ziyoratchilar guruhi bilan",
+        "Yolg‘iz",
+        "Do‘sti bilan",
+        "Hamkasbi bilan"
+      ],
+      [
+        "Yahyo kimdan yo‘lni so‘raydi?",
+        "Yo‘l ko‘rsatuvchidan",
+        "Shifokordan",
+        "O‘qituvchidan",
+        "Haydovchidan"
+      ],
+      [
+        "U keyin qayerga boradi?",
+        "Madina",
+        "Buxoro",
+        "Samarqand",
+        "Qohira"
+      ],
+      [
+        "مَعَ مَنْ؟ nimani so‘raydi?",
+        "Kim bilan?",
+        "Qayerdan?",
+        "Necha pul?",
+        "Qachon?"
+      ],
+      [
+        "مُعْتَمِرٌ ma’nosi?",
+        "Umra qiluvchi",
+        "Sotuvchi",
+        "O‘quvchi",
+        "Haydovchi"
+      ]
+    ],
+    "mustWords": [
+      [
+        "زَائِرَةٌ",
+        "ziyoratchi (ayol)",
+        "zaa'iratun"
+      ],
+      [
+        "حَاجَّةٌ",
+        "hoji (ayol)",
+        "haajjatun"
+      ],
+      [
+        "مُعْتَمِرَةٌ",
+        "umra qiluvchi (ayol)",
+        "mu'tamiratun"
+      ],
+      [
+        "مُرْشِدٌ",
+        "yo‘l ko‘rsatuvchi",
+        "murshidun"
+      ],
+      [
+        "قَافِلَةٌ",
+        "karvon",
+        "qaafilatun"
+      ],
+      [
+        "حَمْلَةٌ",
+        "tashkillashtirilgan safar guruhi",
+        "hamlatun"
+      ],
+      [
+        "مَجْمُوعَةٌ",
+        "guruh",
+        "majmuu'atun"
+      ],
+      [
+        "خَيْمَةٌ",
+        "chodir",
+        "xaymatun"
+      ],
+      [
+        "مُخَيَّمٌ",
+        "chodirlar oromgohi",
+        "muxayyamun"
+      ],
+      [
+        "سَاحَةٌ",
+        "maydon",
+        "saahatun"
+      ],
+      [
+        "حَرَمٌ",
+        "muqaddas hudud",
+        "haramun"
+      ],
+      [
+        "مَقَامٌ",
+        "maqom, joy",
+        "maqaamun"
+      ],
+      [
+        "زَمْزَمُ",
+        "Zamzam",
+        "zamzamu"
+      ],
+      [
+        "كِسْوَةٌ",
+        "qoplama, Ka’ba kisvasi",
+        "kisvatun"
+      ],
+      [
+        "قُبَّةٌ",
+        "gumbaz",
+        "qubbatun"
+      ],
+      [
+        "رَوْضَةٌ",
+        "ravza, bog‘",
+        "ravdatun"
+      ],
+      [
+        "تَلْبِيَةٌ",
+        "talbiya",
+        "talbiyatun"
+      ],
+      [
+        "حَلْقٌ",
+        "sochni qirish",
+        "halqun"
+      ],
+      [
+        "تَقْصِيرٌ",
+        "qisqartirish",
+        "taqsiirun"
+      ],
+      [
+        "هَدْيٌ",
+        "haj qurbonligi",
+        "hadyun"
+      ],
+      [
+        "أُضْحِيَّةٌ",
+        "qurbonlik",
+        "udhiyyatun"
+      ],
+      [
+        "جَمْرَةٌ",
+        "jamra",
+        "jamratun"
+      ],
+      [
+        "سِوَاكٌ",
+        "misvok",
+        "sivaakun"
+      ],
+      [
+        "طَاعَةٌ",
+        "itoat",
+        "taa'atun"
+      ],
+      [
+        "صَبْرٌ",
+        "sabr",
+        "sabrun"
+      ],
+      [
+        "سَكِينَةٌ",
+        "xotirjamlik",
+        "sakiinatun"
+      ],
+      [
+        "أَجْرٌ",
+        "ajr, mukofot",
+        "ajrun"
+      ],
+      [
+        "رَحْمَةٌ",
+        "rahmat, mehr",
+        "rahmatun"
+      ],
+      [
+        "بَرَكَةٌ",
+        "baraka",
+        "barakatun"
+      ],
+      [
+        "سَلَامَةٌ",
+        "omonlik",
+        "salaamatun"
+      ]
+    ]
+  },
+  {
+    "title": "Salomatlik",
+    "ar": "الصِّحَّةُ",
+    "grammar": "أَشْعُرُ بِـ — ...ni his qilyapman: أَشْعُرُ بِأَلَمٍ — og‘riq his qilyapman. عِنْدِي — menda ... bor: عِنْدِي صُدَاعٌ. Savol: مَا بِكَ؟ — sizga nima bo‘ldi? Ushbu dars tibbiy tashxis emas, shifokor bilan arabcha muloqot mashqidir.",
+    "words": [
+      [
+        "صِحَّةٌ",
+        "salomatlik",
+        "sihhatun"
+      ],
+      [
+        "مَرَضٌ",
+        "kasallik",
+        "maradun"
+      ],
+      [
+        "مَرِيضٌ",
+        "bemor",
+        "mariidun"
+      ],
+      [
+        "دَوَاءٌ",
+        "dori",
+        "davaa'un"
+      ],
+      [
+        "أَلَمٌ",
+        "og‘riq",
+        "alamun"
+      ],
+      [
+        "حُمَّى",
+        "isitma",
+        "hummaa"
+      ],
+      [
+        "سُعَالٌ",
+        "yo‘tal",
+        "su'aalun"
+      ],
+      [
+        "صُدَاعٌ",
+        "bosh og‘rig‘i",
+        "sudaa'un"
+      ],
+      [
+        "زُكَامٌ",
+        "tumov",
+        "zukaamun"
+      ],
+      [
+        "بَطْنٌ",
+        "qorin",
+        "batnun"
+      ],
+      [
+        "رَأْسٌ",
+        "bosh",
+        "ra'sun"
+      ],
+      [
+        "عَيْنٌ",
+        "ko‘z",
+        "aynun"
+      ],
+      [
+        "أُذُنٌ",
+        "quloq",
+        "uzunun"
+      ],
+      [
+        "سِنٌّ",
+        "tish",
+        "sinnun"
+      ],
+      [
+        "يَدٌ",
+        "qo‘l",
+        "yadun"
+      ],
+      [
+        "جِسْمٌ",
+        "tana",
+        "jismun"
+      ],
+      [
+        "عِيَادَةٌ",
+        "klinika, shifokor xonasi",
+        "iyaadatun"
+      ],
+      [
+        "فَحْصٌ",
+        "tekshiruv",
+        "fahsun"
+      ],
+      [
+        "أَشْعُرُ",
+        "his qilaman",
+        "ash'uru"
+      ],
+      [
+        "أَتَأَلَّمُ",
+        "og‘riq sezaman",
+        "ata'allamu"
+      ]
+    ],
+    "dialog": [
+      [
+        "A",
+        "مَا بِكَ؟",
+        "Sizga nima bo‘ldi?"
+      ],
+      [
+        "B",
+        "عِنْدِي صُدَاعٌ وَأَشْعُرُ بِالتَّعَبِ.",
+        "Boshim og‘riyapti va charchoq his qilyapman."
+      ],
+      [
+        "A",
+        "مُنْذُ مَتَى تَشْعُرُ بِالْأَلَمِ؟",
+        "Qachondan beri og‘riq his qilyapsiz?"
+      ],
+      [
+        "B",
+        "مُنْذُ أَمْسِ.",
+        "Kechadan beri."
+      ],
+      [
+        "A",
+        "سَأَفْحَصُكَ الْآنَ.",
+        "Hozir sizni tekshiraman."
+      ],
+      [
+        "B",
+        "شُكْرًا يَا دُكْتُورُ.",
+        "Rahmat, doktor."
+      ]
+    ],
+    "reading": [
+      [
+        "شَعَرَ حَسَنٌ بِأَلَمٍ فِي بَطْنِهِ.",
+        "Hasan qornida og‘riq his qildi."
+      ],
+      [
+        "اِتَّصَلَ بِالْعِيَادَةِ وَحَجَزَ مَوْعِدًا.",
+        "Klinikaga qo‘ng‘iroq qilib, uchrashuv vaqtini band qildi."
+      ],
+      [
+        "ذَهَبَ إِلَى الطَّبِيبِ وَشَرَحَ لَهُ مَا يَشْعُرُ بِهِ.",
+        "Shifokorga borib, nimalarni his qilayotganini tushuntirdi."
+      ],
+      [
+        "طَلَبَ الطَّبِيبُ فَحْصًا لِمَعْرِفَةِ السَّبَبِ.",
+        "Shifokor sababni aniqlash uchun tekshiruv so‘radi."
+      ]
+    ],
+    "practice": "Shifokorga qayeringiz og‘riyotganini, og‘riq qachon boshlanganini va uchrashuv vaqtini so‘rab, 4 ta gap tuzing.",
+    "questions": [
+      [
+        "Dialogda bemor nimadan shikoyat qildi?",
+        "Bosh og‘rig‘i va charchoq",
+        "Tish og‘rig‘i",
+        "Quloq og‘rig‘i",
+        "Yo‘tal"
+      ],
+      [
+        "Og‘riq qachondan beri?",
+        "Kechadan",
+        "Bir oy oldin",
+        "Bugun ertalab",
+        "Bir yil oldin"
+      ],
+      [
+        "Hasan qayerida og‘riq his qildi?",
+        "Qornida",
+        "Tizzasida",
+        "Qo‘lida",
+        "Ko‘zida"
+      ],
+      [
+        "Hasan klinikada nima band qildi?",
+        "Uchrashuv vaqti",
+        "Poyezd chiptasi",
+        "Mehmonxona",
+        "Kurs"
+      ],
+      [
+        "أَشْعُرُ بِـ ma’nosi?",
+        "...ni his qilaman",
+        "...ga boraman",
+        "...ni sotaman",
+        "...ni yozaman"
+      ],
+      [
+        "صُدَاعٌ tarjimasi?",
+        "Bosh og‘rig‘i",
+        "Tumov",
+        "Charchoq",
+        "Isitma"
+      ]
+    ],
+    "mustWords": [
+      [
+        "أَسْنَانٌ",
+        "tishlar",
+        "asnaanun"
+      ],
+      [
+        "أَنْفٌ",
+        "burun",
+        "anfun"
+      ],
+      [
+        "فَمٌ",
+        "og‘iz",
+        "famun"
+      ],
+      [
+        "لِسَانٌ",
+        "til (a’zo)",
+        "lisaanun"
+      ],
+      [
+        "وَجْهٌ",
+        "yuz",
+        "vajhun"
+      ],
+      [
+        "شَعْرٌ",
+        "soch",
+        "sha'run"
+      ],
+      [
+        "رَقَبَةٌ",
+        "bo‘yin",
+        "raqabatun"
+      ],
+      [
+        "كَتِفٌ",
+        "yelka",
+        "katifun"
+      ],
+      [
+        "فَخِذٌ",
+        "son (oyoq qismi)",
+        "faxizun"
+      ],
+      [
+        "صَدْرٌ",
+        "ko‘krak",
+        "sadrun"
+      ],
+      [
+        "ذِرَاعٌ",
+        "bilak, qo‘l",
+        "ziraa'un"
+      ],
+      [
+        "رُكْبَةٌ",
+        "tizza",
+        "rukbatun"
+      ],
+      [
+        "قَدَمٌ",
+        "oyoq panjasi",
+        "qadamun"
+      ],
+      [
+        "إِصْبَعٌ",
+        "barmoq",
+        "isba'un"
+      ],
+      [
+        "قَلْبٌ",
+        "yurak",
+        "qalbun"
+      ],
+      [
+        "رِئَةٌ",
+        "o‘pka",
+        "ri'atun"
+      ],
+      [
+        "مَعِدَةٌ",
+        "oshqozon",
+        "ma'idatun"
+      ],
+      [
+        "دَمٌ",
+        "qon",
+        "damun"
+      ],
+      [
+        "جِلْدٌ",
+        "teri",
+        "jildun"
+      ],
+      [
+        "جُرْحٌ",
+        "jarohat",
+        "jurhun"
+      ],
+      [
+        "كَسْرٌ",
+        "sinish",
+        "kasrun"
+      ],
+      [
+        "حَسَاسِيَّةٌ",
+        "allergiya, sezuvchanlik",
+        "hasaasiyyatun"
+      ],
+      [
+        "غَثَيَانٌ",
+        "ko‘ngil aynishi",
+        "g'asayaanun"
+      ],
+      [
+        "إِرْهَاقٌ",
+        "holdan toyish",
+        "irhaaqun"
+      ],
+      [
+        "تَعَبٌ",
+        "charchoq",
+        "ta'abun"
+      ],
+      [
+        "وَصْفَةٌ",
+        "retsept",
+        "vasfatun"
+      ],
+      [
+        "حَبَّةٌ",
+        "tabletka, dona",
+        "habbatun"
+      ],
+      [
+        "حُقْنَةٌ",
+        "ukol",
+        "huqnatun"
+      ],
+      [
+        "ضِمَادٌ",
+        "bog‘lam",
+        "dimaadun"
+      ],
+      [
+        "شِفَاءٌ",
+        "shifo",
+        "shifaa'un"
+      ]
+    ]
+  },
+  {
+    "title": "Ta’til",
+    "ar": "الْعُطْلَةُ",
+    "grammar": "O‘tgan voqealar uchun ذَهَبْتُ (bordim), قَضَيْتُ (o‘tkazdim) kabi fe’llar ishlatiladi. Kelasi reja: سَأَقْضِي الْعُطْلَةَ فِي... — ta’tilni ...da o‘tkazaman. Sabab ifodalash: لِأَنَّ — chunki; bir necha voqeani ثُمَّ va وَ bilan bog‘lang.",
+    "words": [
+      [
+        "اِسْتِرَاحَةٌ",
+        "dam olish",
+        "istiraahatun"
+      ],
+      [
+        "فُسْحَةٌ",
+        "sayr uchun vaqt",
+        "fushatun"
+      ],
+      [
+        "نُزْهَةٌ",
+        "sayr, piknik",
+        "nuzhatun"
+      ],
+      [
+        "شَاطِئٌ",
+        "sohil",
+        "shaati'un"
+      ],
+      [
+        "بَحْرٌ",
+        "dengiz",
+        "bahrun"
+      ],
+      [
+        "جَبَلٌ",
+        "tog‘",
+        "jabalun"
+      ],
+      [
+        "غَابَةٌ",
+        "o‘rmon",
+        "g'aabatun"
+      ],
+      [
+        "بُحَيْرَةٌ",
+        "ko‘l",
+        "buhayratun"
+      ],
+      [
+        "نَهْرٌ",
+        "daryo",
+        "nahrun"
+      ],
+      [
+        "جَزِيرَةٌ",
+        "orol",
+        "jaziiratun"
+      ],
+      [
+        "رِمَالٌ",
+        "qum, qumlar",
+        "rimaalun"
+      ],
+      [
+        "بَرٌّ",
+        "quruqlik, dala",
+        "barrun"
+      ],
+      [
+        "رِيفٌ",
+        "qishloq joyi",
+        "riifun"
+      ],
+      [
+        "مَنْظَرٌ",
+        "manzara",
+        "manzarun"
+      ],
+      [
+        "اِسْتِجْمَامٌ",
+        "hordiq chiqarish",
+        "istijmaamun"
+      ],
+      [
+        "ذِكْرَى",
+        "xotira",
+        "zikraa"
+      ],
+      [
+        "هَدِيَّةٌ",
+        "sovg‘a",
+        "hadiyyatun"
+      ],
+      [
+        "سِيَاحَةٌ",
+        "turizm",
+        "siyaahatun"
+      ],
+      [
+        "سَائِحٌ",
+        "sayyoh",
+        "saa'ihun"
+      ],
+      [
+        "أَقْضِي",
+        "o‘tkazaman (vaqt)",
+        "aqdii"
+      ]
+    ],
+    "dialog": [
+      [
+        "A",
+        "أَيْنَ قَضَيْتَ الْعُطْلَةَ؟",
+        "Ta’tilni qayerda o‘tkazdingiz?"
+      ],
+      [
+        "B",
+        "قَضَيْتُهَا فِي الْجِبَالِ مَعَ أُسْرَتِي.",
+        "Uni oilam bilan tog‘larda o‘tkazdim."
+      ],
+      [
+        "A",
+        "مَاذَا فَعَلْتُمْ هُنَاكَ؟",
+        "U yerda nima qildingizlar?"
+      ],
+      [
+        "B",
+        "مَشَيْنَا فِي الْغَابَةِ وَشَاهَدْنَا الشَّلَّالَ.",
+        "O‘rmonda yurdik va sharsharani tomosha qildik."
+      ],
+      [
+        "A",
+        "هَلْ كَانَتِ الْعُطْلَةُ مُمْتِعَةً؟",
+        "Ta’til maroqli bo‘ldimi?"
+      ],
+      [
+        "B",
+        "نَعَمْ، كَانَتْ جَمِيلَةً جِدًّا.",
+        "Ha, juda ajoyib bo‘ldi."
+      ]
+    ],
+    "reading": [
+      [
+        "سَتَقْضِي أُسْرَةُ نُورٍ عُطْلَةَ الصَّيْفِ قُرْبَ الْبَحْرِ.",
+        "Nurning oilasi yozgi ta’tilni dengiz yaqinida o‘tkazadi."
+      ],
+      [
+        "سَيُقِيمُونَ فِي فُنْدُقٍ صَغِيرٍ.",
+        "Ular kichik mehmonxonada turadilar."
+      ],
+      [
+        "سَيَسْبَحُونَ فِي الصَّبَاحِ وَيَتَنَزَّهُونَ فِي الْمَسَاءِ.",
+        "Ertalab suzishadi va kechqurun sayr qilishadi."
+      ],
+      [
+        "سَيَشْتَرُونَ هَدَايَا لِلْأَقَارِبِ.",
+        "Qarindoshlari uchun sovg‘alar sotib olishadi."
+      ]
+    ],
+    "practice": "O‘tgan ta’tilingiz haqida 4 gap va keyingi ta’til rejangiz haqida 4 gap yozing. O‘tgan va kelasi zamon fe’llarini ajrating.",
+    "questions": [
+      [
+        "Dialogdagi odam ta’tilni qayerda o‘tkazdi?",
+        "Tog‘larda",
+        "Dengizda",
+        "Shaharda",
+        "Qishloqda"
+      ],
+      [
+        "Ular nimani tomosha qildilar?",
+        "Sharsharani",
+        "Muzeyni",
+        "Kinoni",
+        "Dengizni"
+      ],
+      [
+        "Nurning oilasi qayerda turadi?",
+        "Kichik mehmonxonada",
+        "Katta uyda",
+        "Maktabda",
+        "Samolyotda"
+      ],
+      [
+        "Ular kechqurun nima qiladi?",
+        "Sayr qiladi",
+        "Uxlaydi",
+        "Ishlaydi",
+        "Dars qiladi"
+      ],
+      [
+        "O‘tgan zamon fe’li qaysi?",
+        "قَضَيْتُ",
+        "سَأَقْضِي",
+        "أَقْضِي",
+        "مَنْظَرٌ"
+      ],
+      [
+        "هَدِيَّةٌ ma’nosi?",
+        "Sovg‘a",
+        "Qayiq",
+        "Sohil",
+        "Ta’til"
+      ]
+    ],
+    "mustWords": [
+      [
+        "مُنْتَجَعٌ",
+        "dam olish maskani",
+        "muntaja'un"
+      ],
+      [
+        "شَلَّالٌ",
+        "sharshara",
+        "shallaalun"
+      ],
+      [
+        "وَادٍ",
+        "vodiy",
+        "vaadin"
+      ],
+      [
+        "صَحْرَاءُ",
+        "cho‘l",
+        "sahraa'u"
+      ],
+      [
+        "تَلٌّ",
+        "tepalik",
+        "tallun"
+      ],
+      [
+        "قِمَّةٌ",
+        "cho‘qqi",
+        "qimmatun"
+      ],
+      [
+        "غُرُوبٌ",
+        "quyosh botishi",
+        "g'uruubun"
+      ],
+      [
+        "شُرُوقٌ",
+        "quyosh chiqishi",
+        "shuruuqun"
+      ],
+      [
+        "نَجْمٌ",
+        "yulduz",
+        "najmun"
+      ],
+      [
+        "كَوْكَبٌ",
+        "sayyora",
+        "kavkabun"
+      ],
+      [
+        "مُحِيطٌ",
+        "okean",
+        "muhiitun"
+      ],
+      [
+        "شِعَابٌ",
+        "daralar",
+        "shi'aabun"
+      ],
+      [
+        "صَخْرَةٌ",
+        "qoya, katta tosh",
+        "saxratun"
+      ],
+      [
+        "كَهْفٌ",
+        "g‘or",
+        "kahfun"
+      ],
+      [
+        "مَسَارٌ",
+        "yo‘nalish, so‘qmoq",
+        "masaarun"
+      ],
+      [
+        "مَشْهَدٌ",
+        "ko‘rinish, manzara",
+        "mashhadun"
+      ],
+      [
+        "مَنَاظِرُ",
+        "manzaralar",
+        "manaaziru"
+      ],
+      [
+        "مُرَافِقٌ",
+        "hamroh",
+        "muraafiqun"
+      ],
+      [
+        "مَرَاكِبُ",
+        "qayiqlar",
+        "maraakibu"
+      ],
+      [
+        "قَارِبٌ",
+        "qayiq",
+        "qaaribun"
+      ],
+      [
+        "مِرْسَاةٌ",
+        "langar",
+        "mirsaatun"
+      ],
+      [
+        "فُنْدُقٌ",
+        "mehmonxona",
+        "funduqun"
+      ],
+      [
+        "غُرْفَةٌ فُنْدُقِيَّةٌ",
+        "mehmonxona xonasi",
+        "g'urfatun funduqiyyatun"
+      ],
+      [
+        "مَسْبَحٌ",
+        "suzish havzasi",
+        "masbahun"
+      ],
+      [
+        "مِنْطَقَةٌ",
+        "hudud",
+        "mintaqatun"
+      ],
+      [
+        "مَوْسِمٌ",
+        "mavsum",
+        "mavsimun"
+      ],
+      [
+        "دَلِيلٌ",
+        "yo‘riqnoma, qo‘llanma",
+        "daliilun"
+      ],
+      [
+        "تُحْفَةٌ",
+        "esdalik buyumi",
+        "tuhfatun"
+      ],
+      [
+        "ذِكْرَيَاتٌ",
+        "xotiralar",
+        "zikrayaatun"
+      ],
+      [
+        "مَغَامَرَةٌ",
+        "sarguzasht",
+        "mag'aamaratun"
+      ]
+    ]
   }
 ];
