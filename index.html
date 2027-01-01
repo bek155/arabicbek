@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <script>
-var APP_VERSION = 13;
+var APP_VERSION = 14;
 // Clear sensitive Auth redirect fragments before rendering or loading third-party resources.
 var arabicbekAuthReturn = null;
 try{
@@ -33,7 +33,7 @@ try{document.documentElement.setAttribute('data-theme',arabicbekStorage.getItem(
 </script>
 <!-- Har yangi versiyani chiqarishda APP_VERSION, sw.js CACHE_NAME va ushbu ro‘yxatni yangilang. -->
 <script id="releaseNotes" type="application/json">
-[{"version":13,"notes":["Bayna Yadak 2-kitob (A2): 2 qism, 16 mavzu va 112 bo‘lim. 320 mavzu so‘zi, 480 majburiy so‘z A1 bilan ham takrorlanmaydi. Yashil o‘qilish, grammatika, original dialog va matnlar, testlar hamda MP3 tizimi."]},{"version":12,"notes":["Bayna Yadak A1 (1-kitob) to‘liq: ikki qism, 16 mavzu, 112 dars bo‘limi va 800 ta so‘z. 2-qismga lug‘at, dialoglar, matnlar, grammatik mashqlar, testlar va audio tizimi qo‘shildi."]},{"version":11,"notes":["Bayna Yadak: har mavzuda 30 ta takrorlanmaydigan majburiy so‘z (8 mavzu — 240 yangi so‘z), yashil o‘qilishi, 30 savollik majburiy lug‘at testi va aralash umumiy test."]},{"version":10,"notes":["Bayna Yadak: har mavzuda 7 bo‘lim, mavzuni o‘qish, mavzu testi, lug‘at, majburiy so‘zlar va umumiy test. O‘zbekcha o‘qilishi yashil rangda."]},{"version":9,"notes":["Bayna Yadak 1-kitob, 1-qism: 8 mavzu, 160 so‘z, o‘zbekcha o‘qilishi, dialoglar, matnlar, testlar va MP3 yuklab olish."]},{"version":8,"notes":["Asosiy menyuga Bayna Yadak kursi qo‘shildi: 4 ta kitob, har birida 2 ta qism."]},{"version":7,"notes":["Arabicbek Arena: yakka o‘yin, jumla to‘ldirish, ovozli test, jamoaviy poyga, xatolar daftari va onlayn turnir."]},{"version":6,"notes":["Majburiy so‘zlar me’yori: A1 — 20, A2 — 25, B1 — 30, B2 — 35, C1 — 40.","A1 ning 5 ta darsi kengaytirildi, A2–C1 uchun dastlabki mavzuli lug‘at darslari qo‘shildi. Majburiy test barcha so‘zlarni qamrab oladi."]},{"version":5,"notes":["Arabcha talaffuz uchun ilova ichidagi MP3 audio kutubxonasi va ketma-ket tinglash qo‘shildi."]},{"version":4,"notes":["Arabicbek alohida Supabase Auth loyihasiga ulandi.","Email hisoblari va qurilmadagi UID bo‘yicha alohida natijalar tayyor. Email tasdiqlash imkoniyati server sozlamalariga bog‘liq."]},{"version":3,"notes":["Deutschbek singari email bilan kirish, ro‘yxatdan o‘tish va mehmon rejimi qayta ko‘rsatildi.","Hisoblarni alohida saqlash va autentifikatsiya tayyorlandi; Supabase ulanishi talab etiladi."]},{"version":2,"notes":["GitHub Pages uchun fayl nomlari, ikonkalar va oflayn saqlash tuzatildi.","Dastlabki 5 ta dars mehmon rejimida sinov uchun tayyorlandi.","Bulutli hisob va to‘lovlar to‘liq xavfsizlik sinovidan keyin yoqiladi."]},{"version":1,"notes":["Arabicbek ilovasining 1-versiyasi ishga tushirildi.","A1 bosqichining dastlabki 5 ta to‘liq darsi (28 harfli arab alifbosi, harakatlar, salomlashish, oila va sonlar) ochildi.","Arabcha talaffuz (TTS), so‘z kartochkalari, moslashtirish, marra, reyting va admin panel qo‘shildi."]}]
+[{"version":14,"notes":["Marra: 5 daqiqa faol vaqt, kunlik +5 token, uzluksiz marra tarixi, muzli kunlar, Bozordan 100 token evaziga muz va reytingdagi yangilanishlar. Serverga bog‘liq qoidalar server tasdiqlanmaguncha mahalliy balansdan yechilmaydi."]},{"version":13,"notes":["Bayna Yadak 2-kitob (A2): 2 qism, 16 mavzu va 112 bo‘lim. 320 mavzu so‘zi, 480 majburiy so‘z A1 bilan ham takrorlanmaydi. Yashil o‘qilish, grammatika, original dialog va matnlar, testlar hamda MP3 tizimi."]},{"version":12,"notes":["Bayna Yadak A1 (1-kitob) to‘liq: ikki qism, 16 mavzu, 112 dars bo‘limi va 800 ta so‘z. 2-qismga lug‘at, dialoglar, matnlar, grammatik mashqlar, testlar va audio tizimi qo‘shildi."]},{"version":11,"notes":["Bayna Yadak: har mavzuda 30 ta takrorlanmaydigan majburiy so‘z (8 mavzu — 240 yangi so‘z), yashil o‘qilishi, 30 savollik majburiy lug‘at testi va aralash umumiy test."]},{"version":10,"notes":["Bayna Yadak: har mavzuda 7 bo‘lim, mavzuni o‘qish, mavzu testi, lug‘at, majburiy so‘zlar va umumiy test. O‘zbekcha o‘qilishi yashil rangda."]},{"version":9,"notes":["Bayna Yadak 1-kitob, 1-qism: 8 mavzu, 160 so‘z, o‘zbekcha o‘qilishi, dialoglar, matnlar, testlar va MP3 yuklab olish."]},{"version":8,"notes":["Asosiy menyuga Bayna Yadak kursi qo‘shildi: 4 ta kitob, har birida 2 ta qism."]},{"version":7,"notes":["Arabicbek Arena: yakka o‘yin, jumla to‘ldirish, ovozli test, jamoaviy poyga, xatolar daftari va onlayn turnir."]},{"version":6,"notes":["Majburiy so‘zlar me’yori: A1 — 20, A2 — 25, B1 — 30, B2 — 35, C1 — 40.","A1 ning 5 ta darsi kengaytirildi, A2–C1 uchun dastlabki mavzuli lug‘at darslari qo‘shildi. Majburiy test barcha so‘zlarni qamrab oladi."]},{"version":5,"notes":["Arabcha talaffuz uchun ilova ichidagi MP3 audio kutubxonasi va ketma-ket tinglash qo‘shildi."]},{"version":4,"notes":["Arabicbek alohida Supabase Auth loyihasiga ulandi.","Email hisoblari va qurilmadagi UID bo‘yicha alohida natijalar tayyor. Email tasdiqlash imkoniyati server sozlamalariga bog‘liq."]},{"version":3,"notes":["Deutschbek singari email bilan kirish, ro‘yxatdan o‘tish va mehmon rejimi qayta ko‘rsatildi.","Hisoblarni alohida saqlash va autentifikatsiya tayyorlandi; Supabase ulanishi talab etiladi."]},{"version":2,"notes":["GitHub Pages uchun fayl nomlari, ikonkalar va oflayn saqlash tuzatildi.","Dastlabki 5 ta dars mehmon rejimida sinov uchun tayyorlandi.","Bulutli hisob va to‘lovlar to‘liq xavfsizlik sinovidan keyin yoqiladi."]},{"version":1,"notes":["Arabicbek ilovasining 1-versiyasi ishga tushirildi.","A1 bosqichining dastlabki 5 ta to‘liq darsi (28 harfli arab alifbosi, harakatlar, salomlashish, oila va sonlar) ochildi.","Arabcha talaffuz (TTS), so‘z kartochkalari, moslashtirish, marra, reyting va admin panel qo‘shildi."]}]
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Arabicbek — Arab tili darslari</title>
@@ -1878,6 +1878,7 @@ function dirTag(s){return hasArabicChars(s)?' dir="auto"':'';}
 
 function enter(u){user=u; store.set("user",u); show()}
 function show(){
+  if(user)marraLocalIce();
   var loginEl = $("#login"), appEl = $("#app");
   if(user){
     document.body.classList.add("logged-in");
@@ -2524,7 +2525,35 @@ function tokUpd(){
   if(header)header.textContent='🪙 '+tokens;
   if(marketBalance)marketBalance.textContent=tokens;
 }
-function isAct(r){return !!r&&(r.t||0)>=300}
+var MARRA_DAILY_SECONDS=300;
+function isAct(r){return !!r&&(r.t||0)>=MARRA_DAILY_SECONDS}
+function marraDate(day,delta){var d=new Date(day+'T12:00:00');d.setDate(d.getDate()+delta);return dstr(d)}
+// Local ice is deliberately isolated from the cloud wallet until the server is verified.
+function marraLocalIce(){
+  if(!user||user.type!=='account')return;
+  var a=actLoad(),today=dstr();
+  if(!a.marraIceDay){a.marraIceDay=today;store.set('act',a);return}
+  if(a.marraIceDay>=today)return;
+  var day=a.marraIceDay,previous=marraDate(day,-1),hasRun=isAct(a.d[previous])||!!(a.d[previous]&&a.d[previous].fz);
+  // At most existing ice plus actual activity days can bridge a streak; skip long empty gaps.
+  var limit=Object.keys(a.d).length+Math.max(0,Number(a.ice)||0)+2;
+  for(var n=0;day<today&&n<limit;n++,day=marraDate(day,1)){
+    var r=a.d[day];
+    if(isAct(r)){hasRun=true;continue}
+    if(r&&r.fz){continue}
+    if(hasRun&&(Number(a.ice)||0)>0){a.ice--;(a.d[day]||(a.d[day]={q:0,c:0,t:0})).fz=1}
+    else {hasRun=false;var future=Object.keys(a.d).filter(function(k){return k>day&&k<today&&isAct(a.d[k])}).sort()[0];if(!future)break;day=marraDate(future,-1)}
+  }
+  a.marraIceDay=today;store.set('act',a);
+}
+function marraBuyLocalIce(n){
+  if(!user||user.type!=='account'||[1,3].indexOf(n)<0)return Promise.reject(new Error('Hisobga kiring.'));
+  var account=user.uid;
+  function buy(){if(!user||user.uid!==account||user.type!=='account')throw new Error('Hisob o‘zgardi.');
+    marraLocalIce();var a=actLoad();if(a.xp<n*100)throw new Error(n*100+' token kerak.');
+    a.xp-=n*100;a.ice=(Number(a.ice)||0)+n;store.set('act',a);tokUpd();iceUpd();refreshMarra();return {tokens:a.xp,ice:a.ice};}
+  return navigator.locks?navigator.locks.request('marra-local:'+account,buy):Promise.resolve().then(buy);
+}
 function totalSecs(a){return Object.keys(a.d).reduce(function(s,k){return s+(a.d[k].t||0)},0)}
 function streakInfo(a){
   var cur=0,d=new Date(); if(!isAct(a.d[dstr(d)]))d.setDate(d.getDate()-1);
@@ -2532,9 +2561,13 @@ function streakInfo(a){
     if(isAct(a.d[dstr(d)]))cur++;
     d.setDate(d.getDate()-1);
   }
-  var keys=Object.keys(a.d).filter(function(k){return isAct(a.d[k])}).sort(), best=0, run=0, prev=null;
-  keys.forEach(function(k){var t=new Date(k+'T00:00:00'); if(prev&&Math.round((t-prev)/864e5)==1)run++; else run=1; if(run>best)best=run; prev=t});
-  var o={cur:cur,best:best,days:keys.length,ice:0,burned:false,lost:0}, sv=isCloud()&&store.get('srv');
+  var keys=Object.keys(a.d).filter(function(k){return k<=dstr()&&isAct(a.d[k])}).sort(), best=0, run=0, prev=null;
+  Object.keys(a.d).filter(function(k){return k<=dstr()&&(isAct(a.d[k])||a.d[k].fz)}).sort().forEach(function(k){
+    if(!prev||marraDate(prev,1)!==k)run=0;
+    if(isAct(a.d[k]))run++;best=Math.max(best,run);prev=k;
+  });
+  var o={cur:cur,best:Math.max(best,cur),days:keys.length,ice:user&&user.type==='account'?Math.max(0,Number(a.ice)||0):0,burned:false,lost:0}, sv=isCloud()&&store.get('srv');
+  if(!sv&&!cur&&keys.length){var prior=keys[keys.length-1],before=0;while(isAct(a.d[prior])||(a.d[prior]&&a.d[prior].fz)){if(isAct(a.d[prior]))before++;prior=marraDate(prior,-1)}o.lost=before;o.burned=before>0;}
   if(sv){ o.cur=Math.max(o.cur,sv.live||0,(sv.streak||0)+(isAct(a.d[dstr()])?1:0)); o.best=Math.max(o.best,sv.best||0,o.cur); o.ice=sv.ice||0; o.lost=sv.lost||0; o.burned=!!sv.burned&&o.cur===0; }
   return o;
 }
@@ -2734,12 +2767,18 @@ function applySrv(r,pendingTokens){
   if(r.welcome)toast('🎁 Xush kelibsiz! +300 🪙 token, +2 💎 olmos, +1 ❄️ muz!');
   return r;
 }
-function iceUpd(){ var e=$("#icen"); var r=store.get('srv'); if(e&&r) e.textContent=r.ice||0 }
+function iceUpd(){var n=streakInfo(sharedActivity()).ice,e=$("#icen"),market=$("#marketIce");if(e)e.textContent=n;if(market)market.textContent=n;}
+function marraPolicyCard(){
+  var sv=isCloud()&&store.get('srv'),ready=sv&&sv.wealth_policy==='hourly_v289';
+  var status=ready?'Keyingi foydalanish to‘lovi: '+Math.ceil(sv.wealth_usage_remaining_seconds/60)+' daqiqa. Faolsizlik jarimasi: '+Math.ceil(sv.wealth_remaining_seconds/60)+' daqiqa.':'Server tasdiqlanmaguncha soatbay yechim va 72 soatlik nollanish qo‘llanmaydi.';
+  return '<div class="mc"><div class="mh"><b>🪙 Tanga qoidalari</b></div><p class="m">Deutschbek tartibi: har soat −1 tanga, to‘liq faol bo‘lmagan soat uchun qo‘shimcha −1 tanga. 72 soat o‘qilmasa musbat balans 0 bo‘ladi; manfiy balans saqlanadi. Muz, olmos va natijalar saqlanadi.</p><p class="m" role="status">'+esc(status)+'</p></div>';
+}
 function iceModal(){
-  if(!isCloud()){ toast('Muz uchun email bilan ro‘yxatdan o‘ting. Mehmonlarga muz berilmaydi.'); return }
+  if(!isCloud()&&(!user||user.type!=='account')){toast('Muz uchun email bilan ro‘yxatdan o‘ting. Mehmonlarga muz berilmaydi.');return}
+  marraLocalIce();
   var old=$("#icem"); if(old) old.remove();
-  var r=store.get('srv')||{}, m=document.createElement('div'); m.id='icem'; m.className='icem';
-  m.innerHTML='<div class="icec"><h3>❄️ Muz</h3><p class="m">Muz o‘tkazib yuborilgan kunni muzlatadi: marra uzilmaydi, lekin o‘sha kun marraga qo‘shilmaydi. Narxi: 100 token.</p>'+
+  var r=isCloud()?(store.get('srv')||{}):{ice:streakInfo(actLoad()).ice}, m=document.createElement('div'); m.id='icem'; m.className='icem';
+  m.innerHTML='<div class="icec"><h3>❄️ Muz</h3><p class="m">Muz o‘tkazib yuborilgan kunni muzlatadi: marra uzilmaydi, lekin o‘sha kun marraga qo‘shilmaydi. Narxi: 100 token. Har o‘tkazib yuborilgan faol kun uchun avtomatik 1 ta muz ishlatiladi.</p>'+(!isCloud()?'<p class="m">Hozircha muz va tangalar shu qurilmada saqlanadi.</p>':'')+
    '<p>Sizda: <b id="icn">'+(r.ice||0)+'</b> ❄️ · <b id="ict">'+actLoad().xp+'</b> 🪙</p>'+
    '<button class="btn" data-n="1">1 muz · 100 🪙</button><button class="btn alt" data-n="3" style="margin-top:8px">3 muz · 300 🪙</button>'+
    '<p class="msg" id="icm" aria-live="polite"></p><button class="btn alt" id="icx">Yopish</button></div>';
@@ -2747,8 +2786,8 @@ function iceModal(){
   m.onclick=function(e){ if(e.target===m) m.remove() }; $("#icx").onclick=function(){ m.remove() };
   m.querySelectorAll('button[data-n]').forEach(function(b){ b.onclick=function(){
     var bs=m.querySelectorAll('button[data-n]'); bs.forEach(function(x){x.disabled=true});
-    srvCall('buy_ice',{p_n:+b.dataset.n}).then(function(x){ $("#icn").textContent=x.ice; $("#ict").textContent=x.tokens; $("#icm").textContent='✓ '+b.dataset.n+' ❄️ olindi'; })
-      .catch(function(e){ $("#icm").textContent=(e&&e.message)||'Xato'; }).then(function(){ bs.forEach(function(x){x.disabled=false}) });
+    (isCloud()?srvCall('buy_ice',{p_n:+b.dataset.n}):marraBuyLocalIce(+b.dataset.n)).then(function(x){m.querySelector("#icn").textContent=x.ice;m.querySelector("#ict").textContent=x.tokens;m.querySelector("#icm").textContent='✓ '+b.dataset.n+' ❄️ olindi';})
+      .catch(function(e){m.querySelector("#icm").textContent=(e&&e.message)||'Xato';}).then(function(){ bs.forEach(function(x){x.disabled=false}) });
   }});
 }
 function lbPlan(r){
@@ -2809,25 +2848,31 @@ function cloudInit(){
 var IDLE=Date.now();
 ['pointerdown','keydown','scroll','touchstart'].forEach(function(e){addEventListener(e,function(){IDLE=Date.now()},{passive:true})});
 function startTimer(){
+  var lastDay=dstr();
   setInterval(function(){
-    if(!user||document.visibilityState!=='visible'||Date.now()-IDLE>60000)return;
-    var a=actLoad(),t=dstr(),r=a.d[t]||(a.d[t]={q:0,c:0,t:0}), b=r.t||0; r.t=b+5; pendAdd('s',5,t);
-    var got=(b<300&&r.t>=300); if(got&&!isCloud())a.xp+=5;
-    store.set('act',a); refreshMarra();
-    if(got){tokUpd(); toast('Bugungi 5 daqiqa bajarildi! 🎉'); sync()}
+    if(!user||document.visibilityState!=='visible')return;
+    var t=dstr();
+    if(t!==lastDay){lastDay=t;marraLocalIce();refreshMarra();iceUpd();}
+    if(Date.now()-IDLE>60000||!document.hasFocus())return;
+    var account=user.uid||user.name,kind=user.type;
+    function tick(){
+      if(!user||(user.uid||user.name)!==account||user.type!==kind||document.visibilityState!=='visible'||Date.now()-IDLE>60000||!document.hasFocus())return;
+      marraLocalIce();var a=actLoad(),day=dstr(),r=a.d[day]||(a.d[day]={q:0,c:0,t:0});
+      var now=Date.now();if(a.marraLastTick&&now-a.marraLastTick<4000)return;a.marraLastTick=now;
+      var b=r.t||0;r.t=b+5;pendAdd('s',5,day);
+      var got=b<MARRA_DAILY_SECONDS&&isAct(r);if(got&&!isCloud())a.xp+=5;
+      store.set('act',a);refreshMarra();if(got){tokUpd();toast('Bugungi 5 daqiqa bajarildi! 🎉');sync()}
+    }
+    if(navigator.locks)navigator.locks.request('marra-local:'+account,tick).catch(function(){});else tick();
   },5000);
   setInterval(sync,60000);
-  setInterval(function(){if(document.visibilityState==='visible'){applyOrders(); refreshPlan()}},30000);
+  setInterval(function(){if(document.visibilityState==='visible'){applyOrders();refreshPlan()}},30000);
   document.addEventListener('visibilitychange',function(){
-    if(document.visibilityState==='visible'){applyOrders(); refreshPlan()}
-    else sync();
+    if(document.visibilityState==='visible'){marraLocalIce();refreshMarra();iceUpd();sync();applyOrders();refreshPlan()}else sync();
   });
-  window.addEventListener('online',function(){
-    refreshPlan();
-    applyOrders().then(function(){var select=$("#lbSort"); if(select)loadLb(select.value)});
-  });
+  window.addEventListener('storage',function(e){if(e.key===scopedKey('act')||e.key===scopedKey('srv')){tokUpd();iceUpd();refreshMarra()}});
+  window.addEventListener('online',function(){sync();refreshPlan();applyOrders().then(function(){var select=$("#lbSort");if(select)loadLb(select.value)})});
 }
-
 // ---------- Kirish va ro‘yxatdan o‘tish (Deutschbek tartibida) ----------
 (function(){
   var mode='in', busy=false;
@@ -2885,10 +2930,12 @@ function dt(s){var d=new Date(s); if(isNaN(d))return '—'; return ('0'+d.getDat
 function loadLb(sortBy){
   sortBy = sortBy || 'streak';
   var el=$("#lb"); if(!el)return;
-  if(!isCloud()){el.innerHTML='<p class="m">Umumiy reyting hali yoqilmagan. Natijalar shu qurilmada saqlanadi.</p>'; if($("#podium"))$("#podium").innerHTML=''; return}
+  if(!isCloud()){el.innerHTML='<p class="m">Umumiy reyting server tasdiqlangach yoqiladi. Hozircha natijalar shu qurilmada saqlanadi.</p>'; if($("#podium"))$("#podium").innerHTML=''; return}
   if(!navigator.onLine){el.innerHTML='<p class="m">Reyting uchun internet kerak.</p>'; if($("#podium"))$("#podium").innerHTML=''; return}
+  var account=user.uid,request=(el._lbRequest||0)+1;el._lbRequest=request;
+  function current(){return $("#lb")===el&&user&&user.uid===account&&el._lbRequest===request;}
   function draw(rows){
-    if(!$("#lb"))return;
+    if(!current())return;
     if(!rows) rows=[];
     rows = rows.slice().sort(function(a,b){
       var ta=a.total!=null?a.total:(a.tokens||0), tb=b.total!=null?b.total:(b.tokens||0);
@@ -2938,13 +2985,14 @@ function loadLb(sortBy){
       return rows;
     }).catch(function(){ return rows; });
   }).then(draw).catch(function(){
+    if(!current())return;
     api('/rest/v1/profiles?select=id,username,tokens,streak,minutes,plan,avatar&order=tokens.desc','GET')
       .catch(function(){return api('/rest/v1/profiles?select=username,tokens,streak,minutes,plan&order=tokens.desc','GET');})
       .then(function(rows){
         if(rows && user) rows.forEach(function(r){ if((r.id&&user.uid&&r.id===user.uid)||r.username===user.name) r.me=true; });
         draw(rows||[]);
       })
-      .catch(function(){ if($("#lb"))$("#lb").innerHTML='<p class="m">Reytingni yuklab bo‘lmadi. Internet yoki RLS tekshiring.</p>'; if($("#podium"))$("#podium").innerHTML=''; });
+       .catch(function(){if(!current())return;if($("#lb"))$("#lb").innerHTML='<p class="m">Reytingni yuklab bo‘lmadi. Internet yoki server sozlamasini tekshiring.</p>'; if($("#podium"))$("#podium").innerHTML=''; });
   });
 }
 
@@ -2960,7 +3008,7 @@ function fmt(x){return Math.floor(x/60)+':'+('0'+(x%60)).slice(-2)}
 function refreshMarra(){
   var progress=$("#marraProgress"), history=$("#marraHistory");
   if(!progress||!history)return;
-  var a=sharedActivity(), si=streakInfo(a), t=a.d[dstr()]||{q:0,c:0,t:0}, sec=t.t||0, done=sec>=300, p=Math.min(1,sec/300);
+  var a=sharedActivity(), si=streakInfo(a), t=a.d[dstr()]||{q:0,c:0,t:0}, sec=t.t||0, done=isAct(t), p=Math.min(1,sec/MARRA_DAILY_SECONDS);
   var nx=MS.filter(function(m){return m>si.cur})[0]||si.cur, now=new Date(), wd=(now.getDay()+6)%7, wk='';
   for(var i=0;i<7;i++){var d=new Date(now); d.setDate(now.getDate()-wd+i); var k=dstr(d); wk+='<div class="wd"><span class="dot'+(isAct(a.d[k])?' on':(a.d[k]&&a.d[k].fz?' fz':''))+(k==dstr()?' td':'')+'">'+d.getDate()+'</span><small>'+WD[i]+'</small></div>'}
   var pm=new Date(now.getFullYear(),now.getMonth()-1,1);
@@ -2972,7 +3020,8 @@ function refreshMarra(){
   '<p class="m" style="text-align:center">Boshlangan: '+esc(a.s)+' · Faol kunlar: '+si.days+' · Jami: '+Math.round(totalSecs(a)/60)+' daq.</p>';
 }
 function marra(){
-  $("#view").innerHTML='<div class="mt"><h2>Marra</h2><button class="icechip" id="ice" aria-label="Muz sotib olish">❄️ <b id="icen">'+streakInfo(actLoad()).ice+'</b></button></div><div id="marraProgress"></div>'+
+  marraLocalIce();
+  $("#view").innerHTML='<div class="mt"><h2>Marra</h2><button class="icechip" id="ice" aria-label="Muz sotib olish">❄️ <b id="icen">'+streakInfo(actLoad()).ice+'</b></button></div><div id="marraProgress"></div>'+marraPolicyCard()+
   '<div class="mc"><div class="mh"><b>Reyting 🏆</b><span id="lbme"></span></div>'+
   '<div class="lb-filter"><select id="lbSort"><option value="streak">Marra bo‘yicha</option><option value="tokens">Jami token</option><option value="minutes">Vaqt bo‘yicha</option></select></div>'+
   '<div id="podium" class="podium"></div>'+
@@ -3309,7 +3358,7 @@ function settings(){
 // ===== BOZOR =====
 var ST_TXT={pending:'⏳ Kutilmoqda',approved:'✅ Tasdiqlandi',done:'✅ Tasdiqlandi',rejected:'❌ Rad etildi'};
 function market(){
-  VK='ui';
+  VK='ui';marraLocalIce();
   var adm=isAdmin();
   var h='<button class="back" id="bk">‹ Profil</button><h2>Bozor 🛒</h2><p class="m">Tokenni olmosga almashtirishingiz mumkin. Pulli xaridlar hozircha yoqilmagan.</p>'+
     '<div class="mk gem"><span class="pro" style="background:linear-gradient(90deg,#8fe3ff,#a58bff)">💎 Olmos</span><h3 style="margin-top:8px">Sizda: <span id="gbal">'+gmBal()+'</span> 💎</h3>'+
@@ -3317,6 +3366,7 @@ function market(){
       GEM_PACKS.map(function(p){ return '<button class="btn alt gp"'+' disabled'+' data-n="'+p.n+'"><span>💎 '+p.n+' olmos</span><b>'+fm(p.p)+' so‘m</b></button>'; }).join('')+
       '<button class="btn" id="gx" style="margin-top:12px">🪙 '+GEM_TOKENS+' token → 1 💎</button>'+
       '<small style="display:block;color:var(--mute);margin-top:6px">Tokeningiz: <span id="marketTokens">'+actLoad().xp+'</span> 🪙</small></div>'+
+    '<div class="mk"><h3>❄️ Muz</h3><p class="m">O‘tkazib yuborilgan kun marra uzilishidan saqlanadi. Har bir kun uchun 1 muz. Qoldiq: <b id="marketIce">'+streakInfo(sharedActivity()).ice+'</b> ❄️</p><button class="btn alt" id="marketBuyIce">100 🪙 → 1 ❄️</button></div>'+
     '<div class="mk pro"><span class="pro">💎 Pro Plus</span><h3 style="margin-top:8px">Pro Plus · 1 oy</h3>'+
       '<div class="pr">'+fm(PRICE_PRO)+' <small>so‘m / oyiga</small></div>'+
       '<p class="m" style="margin:0 0 8px">'+PRO_DAYS+' kun davomida barcha darslar ochiq, testlarda ×2 token va profilda yaltiroq moviy xalqa!'+
@@ -3329,6 +3379,7 @@ function market(){
     '<div class="mc" id="myo" hidden><div class="mh"><b>Buyurtmalarim</b></div><div id="myol"></div></div>';
   $("#view").innerHTML=h;
   $("#bk").onclick=profil;
+  $("#marketBuyIce").onclick=iceModal;
   $("#b1").onclick=function(){ buy('pro'); };
   document.querySelectorAll('.gp').forEach(function(b){ b.onclick=function(){ var n=+b.dataset.n; buy('gems',GEM_PACKS.filter(function(p){return p.n===n})[0]); }; });
   $("#gx").onclick=function(){ if(gmExchange()){ toast('1 💎 olmos olindi'); market(); } else toast(GEM_TOKENS+' token kerak. Sizda '+actLoad().xp+' 🪙'); };
