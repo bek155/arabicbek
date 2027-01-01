@@ -157,20 +157,6 @@ window.BAYNA_UNITS = [
       ]
     ],
     "practice": "O‘zingizni arab tilida tanishtiring: ism, shahar va kasbingizni ayting.",
-    "must": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      8,
-      9,
-      10,
-      11,
-      12,
-      14,
-      15
-    ],
     "questions": [
       [
         "Ahmadning ismini so‘rash uchun qaysi ibora ishlatiladi?",
@@ -213,6 +199,158 @@ window.BAYNA_UNITS = [
         "Qachon?",
         "Nega?",
         "Nechta?"
+      ]
+    ],
+    "mustWords": [
+      [
+        "أَنَا",
+        "men",
+        "anaa"
+      ],
+      [
+        "أَنْتَ",
+        "sen, siz (erkak)",
+        "anta"
+      ],
+      [
+        "تَقْدِيمٌ",
+        "tanishtirish, taqdim etish",
+        "taqdiimun"
+      ],
+      [
+        "هُوَ",
+        "u (erkak)",
+        "huva"
+      ],
+      [
+        "هِيَ",
+        "u (ayol)",
+        "hiya"
+      ],
+      [
+        "نَحْنُ",
+        "biz",
+        "nahnu"
+      ],
+      [
+        "هُمْ",
+        "ular (erkaklar)",
+        "hum"
+      ],
+      [
+        "نَعَمْ",
+        "ha",
+        "na'am"
+      ],
+      [
+        "لَا",
+        "yo‘q",
+        "laa"
+      ],
+      [
+        "أَيْنَ",
+        "qayerda?",
+        "ayna"
+      ],
+      [
+        "هٰذَا",
+        "bu (muzakkar)",
+        "haazaa"
+      ],
+      [
+        "إِلَى",
+        "ga, tomon",
+        "ilaa"
+      ],
+      [
+        "مَا",
+        "nima?",
+        "maa"
+      ],
+      [
+        "مَنْ",
+        "kim?",
+        "man"
+      ],
+      [
+        "كَيْفَ",
+        "qanday?",
+        "kayfa"
+      ],
+      [
+        "هَلْ",
+        "mi? (so‘roq yuklamasi)",
+        "hal"
+      ],
+      [
+        "أَيُّ",
+        "qaysi?",
+        "ayyu"
+      ],
+      [
+        "مَاذَا",
+        "nima?",
+        "maazaa"
+      ],
+      [
+        "جِنْسِيَّةٌ",
+        "millat, fuqarolik",
+        "jinsiyyatun"
+      ],
+      [
+        "أُوزْبَكِيٌّ",
+        "o‘zbek (erkak)",
+        "uuzbakiyyun"
+      ],
+      [
+        "عَرَبِيٌّ",
+        "arab (erkak)",
+        "arabiyyun"
+      ],
+      [
+        "مِصْرِيٌّ",
+        "misrlik",
+        "misriyyun"
+      ],
+      [
+        "تُرْكِيٌّ",
+        "turk",
+        "turkiyyun"
+      ],
+      [
+        "ضَيْفٌ",
+        "mehmon",
+        "dayfun"
+      ],
+      [
+        "مُسَافِرٌ",
+        "sayohatchi",
+        "musaafirun"
+      ],
+      [
+        "لِقَاءٌ",
+        "uchrashuv",
+        "liqaa'un"
+      ],
+      [
+        "تَعَارُفٌ",
+        "tanishuv",
+        "ta'aarufun"
+      ],
+      [
+        "تَحِيَّةٌ",
+        "salomlashuv",
+        "tahiyyatun"
+      ],
+      [
+        "مَعَ السَّلَامَةِ",
+        "xayr, omon bo‘ling",
+        "ma'as-salaama"
+      ],
+      [
+        "أُوزْبَكِسْتَانَ",
+        "O‘zbekiston",
+        "uuzbakistaana"
       ]
     ]
   },
@@ -369,20 +507,6 @@ window.BAYNA_UNITS = [
       ]
     ],
     "practice": "Oilangizning uch a’zosi haqida هٰذَا va هٰذِهِ bilan gap tuzing.",
-    "must": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      12
-    ],
     "questions": [
       [
         "Matnda gapiruvchi kim bilan yashaydi?",
@@ -425,6 +549,158 @@ window.BAYNA_UNITS = [
         "هٰذَا أَبِي",
         "هٰذِهِ أُمِّي",
         "أُخْتِي طَالِبَةٌ"
+      ]
+    ],
+    "mustWords": [
+      [
+        "رَجُلٌ",
+        "erkak, kishi",
+        "rajulun"
+      ],
+      [
+        "اِمْرَأَةٌ",
+        "ayol",
+        "imra'atun"
+      ],
+      [
+        "وَلَدٌ",
+        "bola, o‘g‘il",
+        "valadun"
+      ],
+      [
+        "فَتًى",
+        "yigit",
+        "fatan"
+      ],
+      [
+        "فَتَاةٌ",
+        "qiz bola",
+        "fataatun"
+      ],
+      [
+        "حَفِيدٌ",
+        "nevara (o‘g‘il)",
+        "hafiidun"
+      ],
+      [
+        "حَفِيدَةٌ",
+        "nevara (qiz)",
+        "hafiidatun"
+      ],
+      [
+        "أَقَارِبُ",
+        "qarindoshlar",
+        "aqaaribu"
+      ],
+      [
+        "عَائِلَةٌ",
+        "oila",
+        "aa'ilatun"
+      ],
+      [
+        "وَالِدٌ",
+        "ota",
+        "vaalidun"
+      ],
+      [
+        "وَالِدَةٌ",
+        "ona",
+        "vaalidatun"
+      ],
+      [
+        "أَبْنَاءٌ",
+        "o‘g‘illar",
+        "abnaa'un"
+      ],
+      [
+        "بَنَاتٌ",
+        "qizlar",
+        "banaatun"
+      ],
+      [
+        "إِخْوَةٌ",
+        "aka-ukalar",
+        "ixvatun"
+      ],
+      [
+        "أَخَوَاتٌ",
+        "opa-singillar",
+        "axavaatun"
+      ],
+      [
+        "صِغَارٌ",
+        "kichiklar",
+        "sig'aarun"
+      ],
+      [
+        "كِبَارٌ",
+        "kattalar",
+        "kibaarun"
+      ],
+      [
+        "شَابٌّ",
+        "yosh yigit",
+        "shaabbun"
+      ],
+      [
+        "شَابَّةٌ",
+        "yosh qiz",
+        "shaabbatun"
+      ],
+      [
+        "مُتَزَوِّجٌ",
+        "uylangan",
+        "mutazavvijun"
+      ],
+      [
+        "عَازِبٌ",
+        "bo‘ydoq",
+        "aazibun"
+      ],
+      [
+        "حَنُونٌ",
+        "mehribon",
+        "hanuunun"
+      ],
+      [
+        "لَطِيفٌ",
+        "muloyim",
+        "latiifun"
+      ],
+      [
+        "كَرِيمٌ",
+        "saxiy",
+        "kariimun"
+      ],
+      [
+        "مُهَذَّبٌ",
+        "odobli",
+        "muhazzabun"
+      ],
+      [
+        "هَادِئٌ",
+        "bosiq, tinch",
+        "haadi'un"
+      ],
+      [
+        "نَشِيطٌ",
+        "faol",
+        "nashiitun"
+      ],
+      [
+        "مَحْبُوبٌ",
+        "sevimli",
+        "mahbuubun"
+      ],
+      [
+        "حُبٌّ",
+        "muhabbat",
+        "hubbun"
+      ],
+      [
+        "صُورَةٌ",
+        "rasm",
+        "suuratun"
       ]
     ]
   },
@@ -571,20 +847,6 @@ window.BAYNA_UNITS = [
       ]
     ],
     "practice": "O‘z uyingizdagi xonalar va jihozlarni besh gapda tasvirlang.",
-    "must": [
-      0,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      12,
-      17
-    ],
     "questions": [
       [
         "Dialogda gapiruvchi qayerda yashaydi?",
@@ -627,6 +889,158 @@ window.BAYNA_UNITS = [
         "Ustida",
         "Oldin",
         "Keyin"
+      ]
+    ],
+    "mustWords": [
+      [
+        "بِنَايَةٌ",
+        "bino",
+        "binaayatun"
+      ],
+      [
+        "طَابِقٌ",
+        "qavat",
+        "taabiqun"
+      ],
+      [
+        "سُلَّمٌ",
+        "zina",
+        "sullamun"
+      ],
+      [
+        "مِصْعَدٌ",
+        "lift",
+        "mis'adun"
+      ],
+      [
+        "سَقْفٌ",
+        "shift, tom",
+        "saqfun"
+      ],
+      [
+        "جِدَارٌ",
+        "devor",
+        "jidaarun"
+      ],
+      [
+        "أَرْضِيَّةٌ",
+        "pol",
+        "ardiyyatun"
+      ],
+      [
+        "حَدِيقَةٌ",
+        "bog‘",
+        "hadiiqatun"
+      ],
+      [
+        "شُرْفَةٌ",
+        "ayvon, balkon",
+        "shurfatun"
+      ],
+      [
+        "مِفْتَاحٌ",
+        "kalit",
+        "miftaahun"
+      ],
+      [
+        "قُفْلٌ",
+        "qulf",
+        "quflun"
+      ],
+      [
+        "مِصْبَاحٌ",
+        "chiroq",
+        "misbaahun"
+      ],
+      [
+        "سِجَّادَةٌ",
+        "gilam",
+        "sijjaadatun"
+      ],
+      [
+        "سِتَارَةٌ",
+        "parda",
+        "sitaaratun"
+      ],
+      [
+        "مِرْآةٌ",
+        "ko‘zgu",
+        "mir'aatun"
+      ],
+      [
+        "وِسَادَةٌ",
+        "yostiq",
+        "visaadatun"
+      ],
+      [
+        "بَطَّانِيَّةٌ",
+        "adyol",
+        "bataaniyyatun"
+      ],
+      [
+        "أَرِيكَةٌ",
+        "divan",
+        "ariikatun"
+      ],
+      [
+        "رَفٌّ",
+        "tokcha",
+        "raffun"
+      ],
+      [
+        "ثَلَّاجَةٌ",
+        "muzlatkich",
+        "sallaajatun"
+      ],
+      [
+        "فُرْنٌ",
+        "pech",
+        "furnun"
+      ],
+      [
+        "غَسَّالَةٌ",
+        "kir yuvish mashinasi",
+        "g'assaalatun"
+      ],
+      [
+        "مِكْنَسَةٌ",
+        "supurgi",
+        "miknasatun"
+      ],
+      [
+        "مَغْسَلَةٌ",
+        "yuvinish chig‘anog‘i",
+        "mag'salatun"
+      ],
+      [
+        "حَنَفِيَّةٌ",
+        "jo‘mrak",
+        "hanafiyyatun"
+      ],
+      [
+        "صَابُونٌ",
+        "sovun",
+        "saabuunun"
+      ],
+      [
+        "مَنْشَفَةٌ",
+        "sochiq",
+        "minshafatun"
+      ],
+      [
+        "جَارٌ",
+        "qo‘shni (erkak)",
+        "jaarun"
+      ],
+      [
+        "حَيٌّ",
+        "mahalla",
+        "hayyun"
+      ],
+      [
+        "إِيجَارٌ",
+        "ijara",
+        "iijaarun"
       ]
     ]
   },
@@ -773,20 +1187,6 @@ window.BAYNA_UNITS = [
       ]
     ],
     "practice": "Bugungi kun tartibingizni besh fe’l yordamida ayting.",
-    "must": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      10,
-      11,
-      12,
-      17
-    ],
     "questions": [
       [
         "Matnda gapiruvchi ertalab nechada uyg‘onadi?",
@@ -829,6 +1229,158 @@ window.BAYNA_UNITS = [
         "Oldin",
         "Lekin",
         "Ham emas"
+      ]
+    ],
+    "mustWords": [
+      [
+        "أَسْتَحِمُّ",
+        "cho‘milaman",
+        "astahimmu"
+      ],
+      [
+        "أَفْتَحُ",
+        "ochaman",
+        "aftahu"
+      ],
+      [
+        "أُغْلِقُ",
+        "yopaman",
+        "ug'liqu"
+      ],
+      [
+        "أَخْرُجُ",
+        "chiqaman",
+        "axruju"
+      ],
+      [
+        "أَدْخُلُ",
+        "kiraman",
+        "adxulu"
+      ],
+      [
+        "أَجْلِسُ",
+        "o‘tiraman",
+        "ajlisu"
+      ],
+      [
+        "أَقِفُ",
+        "turaman",
+        "aqifu"
+      ],
+      [
+        "أَمْشِي",
+        "piyoda yuraman",
+        "amshii"
+      ],
+      [
+        "أَجْرِي",
+        "yuguraman",
+        "ajrii"
+      ],
+      [
+        "أَرْكَبُ",
+        "minaman",
+        "arkabu"
+      ],
+      [
+        "أَسْتَرِيحُ",
+        "dam olaman",
+        "astariihu"
+      ],
+      [
+        "أُنَظِّفُ",
+        "tozalayman",
+        "unazzifu"
+      ],
+      [
+        "أُرَتِّبُ",
+        "tartiblayman",
+        "urattibu"
+      ],
+      [
+        "أُسَاعِدُ",
+        "yordam beraman",
+        "usaa'idu"
+      ],
+      [
+        "أَزُورُ",
+        "ziyorat qilaman, borib ko‘raman",
+        "azuuru"
+      ],
+      [
+        "أَتَّصِلُ",
+        "qo‘ng‘iroq qilaman",
+        "attasilu"
+      ],
+      [
+        "أُشَاهِدُ",
+        "tomosha qilaman",
+        "ushaahidu"
+      ],
+      [
+        "أَسْمَعُ",
+        "eshitaman",
+        "asma'u"
+      ],
+      [
+        "أَسْتَمِعُ",
+        "tinglayman",
+        "astami'u"
+      ],
+      [
+        "أَشْتَرِي",
+        "sotib olaman",
+        "ashtarii"
+      ],
+      [
+        "أُنْهِي",
+        "tugataman",
+        "unhii"
+      ],
+      [
+        "الْيَوْمَ",
+        "bugun",
+        "al-yavma"
+      ],
+      [
+        "غَدًا",
+        "ertaga",
+        "g'adan"
+      ],
+      [
+        "أَمْسِ",
+        "kecha",
+        "amsi"
+      ],
+      [
+        "دَائِمًا",
+        "doimo",
+        "daa'iman"
+      ],
+      [
+        "غَالِبًا",
+        "ko‘pincha",
+        "g'aaliban"
+      ],
+      [
+        "مُبَكِّرًا",
+        "erta",
+        "mubakkiran"
+      ],
+      [
+        "مُتَأَخِّرًا",
+        "kech",
+        "mutaaxxiran"
+      ],
+      [
+        "عُطْلَةٌ",
+        "ta’til, dam olish",
+        "utlatun"
+      ],
+      [
+        "دَقِيقَةٌ",
+        "daqiqa",
+        "daqiiqatun"
       ]
     ]
   },
@@ -975,20 +1527,6 @@ window.BAYNA_UNITS = [
       ]
     ],
     "practice": "Restoranda uchta taom va ichimlikni arabcha buyurtma qiling.",
-    "must": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      12,
-      17,
-      18
-    ],
     "questions": [
       [
         "Dialogda qanday ichimlik buyurtma qilindi?",
@@ -1031,6 +1569,158 @@ window.BAYNA_UNITS = [
         "Qayerda?",
         "Qachon?",
         "Kim?"
+      ]
+    ],
+    "mustWords": [
+      [
+        "تُفَّاحَةٌ",
+        "olma",
+        "tuffaahatun"
+      ],
+      [
+        "مَوْزَةٌ",
+        "banan",
+        "mavzatun"
+      ],
+      [
+        "بُرْتُقَالَةٌ",
+        "apelsin",
+        "burtuqaalatun"
+      ],
+      [
+        "عِنَبٌ",
+        "uzum",
+        "inabun"
+      ],
+      [
+        "تَمْرٌ",
+        "xurmo",
+        "tamrun"
+      ],
+      [
+        "بَطِّيخٌ",
+        "tarvuz",
+        "battiixun"
+      ],
+      [
+        "خِيَارٌ",
+        "bodring",
+        "xiyaarun"
+      ],
+      [
+        "طَمَاطِمُ",
+        "pomidor",
+        "tamaatimu"
+      ],
+      [
+        "بَطَاطِسُ",
+        "kartoshka",
+        "bataatisu"
+      ],
+      [
+        "جَزَرٌ",
+        "sabzi",
+        "jazarun"
+      ],
+      [
+        "بَصَلٌ",
+        "piyoz",
+        "basalun"
+      ],
+      [
+        "ثُومٌ",
+        "sarimsoq",
+        "suumun"
+      ],
+      [
+        "جُبْنٌ",
+        "pishloq",
+        "jubnun"
+      ],
+      [
+        "زُبْدَةٌ",
+        "sariyog‘",
+        "zubdatun"
+      ],
+      [
+        "زَيْتٌ",
+        "yog‘",
+        "zaytun"
+      ],
+      [
+        "مِلْحٌ",
+        "tuz",
+        "milhun"
+      ],
+      [
+        "سُكَّرٌ",
+        "shakar",
+        "sukkarun"
+      ],
+      [
+        "عَسَلٌ",
+        "asal",
+        "asalun"
+      ],
+      [
+        "مَعْكَرُونَةٌ",
+        "makaron",
+        "ma'karuunatun"
+      ],
+      [
+        "شُورْبَةٌ",
+        "sho‘rva",
+        "shuurbatun"
+      ],
+      [
+        "عَصِيرٌ",
+        "sharbat",
+        "asiirun"
+      ],
+      [
+        "غَدَاءٌ",
+        "tushlik",
+        "g'adaa'un"
+      ],
+      [
+        "وَجْبَةٌ",
+        "ovqat, bir mahal taom",
+        "vajbatun"
+      ],
+      [
+        "صَحْنٌ",
+        "likopcha",
+        "sahnun"
+      ],
+      [
+        "كُوبٌ",
+        "stakan",
+        "kuubun"
+      ],
+      [
+        "مِلْعَقَةٌ",
+        "qoshiq",
+        "mil'aqatun"
+      ],
+      [
+        "شَوْكَةٌ",
+        "sanchqi",
+        "shavkatun"
+      ],
+      [
+        "سِكِّينٌ",
+        "pichoq",
+        "sikkiinun"
+      ],
+      [
+        "جَائِعٌ",
+        "och (qorni och)",
+        "jaa'iun"
+      ],
+      [
+        "عَطْشَانُ",
+        "chanqagan",
+        "atshaanu"
       ]
     ]
   },
@@ -1177,20 +1867,6 @@ window.BAYNA_UNITS = [
       ]
     ],
     "practice": "Masjid va namoz bilan bog‘liq beshta yangi so‘zni ishlatib gap tuzing.",
-    "must": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      9,
-      10,
-      11,
-      15,
-      16
-    ],
     "questions": [
       [
         "Dialogdagi odam juma namozini qayerda o‘qiydi?",
@@ -1233,6 +1909,158 @@ window.BAYNA_UNITS = [
         "Tahorat olaman",
         "Uyga qaytaman",
         "Uxlayman"
+      ]
+    ],
+    "mustWords": [
+      [
+        "مِئْذَنَةٌ",
+        "minora",
+        "mi'zanatun"
+      ],
+      [
+        "مِحْرَابٌ",
+        "mehrob",
+        "mihraabun"
+      ],
+      [
+        "مِنْبَرٌ",
+        "minbar",
+        "minbarun"
+      ],
+      [
+        "مُؤَذِّنٌ",
+        "muazzin",
+        "mu'azzinun"
+      ],
+      [
+        "مُصَلًّى",
+        "namoz o‘qiladigan joy",
+        "musallaa"
+      ],
+      [
+        "مُصَلٍّ",
+        "namozxon",
+        "musallin"
+      ],
+      [
+        "جَمَاعَةٌ",
+        "jamoat",
+        "jamaa'atun"
+      ],
+      [
+        "صَفٌّ",
+        "saf",
+        "saffun"
+      ],
+      [
+        "قِيَامٌ",
+        "tik turish",
+        "qiyaamun"
+      ],
+      [
+        "رُكُوعٌ",
+        "ruku’",
+        "rukuu'un"
+      ],
+      [
+        "سُجُودٌ",
+        "sajda qilish",
+        "sujuudun"
+      ],
+      [
+        "تَكْبِيرٌ",
+        "takbir",
+        "takbiirun"
+      ],
+      [
+        "تَسْلِيمٌ",
+        "salom berish",
+        "tasliimun"
+      ],
+      [
+        "دُعَاءٌ",
+        "duo",
+        "du'aa'un"
+      ],
+      [
+        "ذِكْرٌ",
+        "zikr",
+        "zikrun"
+      ],
+      [
+        "تَسْبِيحٌ",
+        "tasbeh aytish",
+        "tasbiihun"
+      ],
+      [
+        "اِسْتِغْفَارٌ",
+        "istig‘for",
+        "istig'faarun"
+      ],
+      [
+        "نِيَّةٌ",
+        "niyat",
+        "niyyatun"
+      ],
+      [
+        "طَهَارَةٌ",
+        "poklik",
+        "tahaaratun"
+      ],
+      [
+        "صِيَامٌ",
+        "ro‘za tutish",
+        "siyaamun"
+      ],
+      [
+        "صَدَقَةٌ",
+        "sadaqa",
+        "sadaqatun"
+      ],
+      [
+        "زَكَاةٌ",
+        "zakot",
+        "zakaatun"
+      ],
+      [
+        "سُورَةٌ",
+        "sura",
+        "suuratun"
+      ],
+      [
+        "آيَةٌ",
+        "oyat",
+        "aayatun"
+      ],
+      [
+        "مُصْحَفٌ",
+        "Qur’on nusxasi",
+        "mushafun"
+      ],
+      [
+        "خُطْبَةٌ",
+        "xutba",
+        "xutbatun"
+      ],
+      [
+        "عِبَادَةٌ",
+        "ibodat",
+        "ibaadatun"
+      ],
+      [
+        "إِيمَانٌ",
+        "iymon",
+        "iimaanun"
+      ],
+      [
+        "خُشُوعٌ",
+        "xushu’, ehtirom",
+        "xushuu'un"
+      ],
+      [
+        "ثَوَابٌ",
+        "savob",
+        "savaabun"
       ]
     ]
   },
@@ -1379,20 +2207,6 @@ window.BAYNA_UNITS = [
       ]
     ],
     "practice": "Darsingiz, kitoblaringiz va o‘qituvchingiz haqida gapiring.",
-    "must": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      14,
-      15
-    ],
     "questions": [
       [
         "Matnga ko‘ra, sinfda nechta talaba bor?",
@@ -1435,6 +2249,158 @@ window.BAYNA_UNITS = [
         "Nega?",
         "Qachon?",
         "Qayerdan?"
+      ]
+    ],
+    "mustWords": [
+      [
+        "تِلْمِيذٌ",
+        "o‘quvchi (erkak)",
+        "tilmiizun"
+      ],
+      [
+        "تِلْمِيذَةٌ",
+        "o‘quvchi (ayol)",
+        "tilmiizatun"
+      ],
+      [
+        "أُسْتَاذٌ",
+        "ustoz",
+        "ustaazun"
+      ],
+      [
+        "أُسْتَاذَةٌ",
+        "ustoz (ayol)",
+        "ustaazatun"
+      ],
+      [
+        "زَمِيلٌ",
+        "sinfdosh, hamkurs",
+        "zamiilun"
+      ],
+      [
+        "زَمِيلَةٌ",
+        "sinfdosh (ayol)",
+        "zamiilatun"
+      ],
+      [
+        "مَادَّةٌ",
+        "fan",
+        "maaddatun"
+      ],
+      [
+        "تَارِيخٌ",
+        "tarix",
+        "taariixun"
+      ],
+      [
+        "جُغْرَافِيَا",
+        "geografiya",
+        "jug'raafiyaa"
+      ],
+      [
+        "رِيَاضِيَّاتٌ",
+        "matematika",
+        "riyaadiyyaatun"
+      ],
+      [
+        "عُلُومٌ",
+        "fanlar, ilm",
+        "uluumun"
+      ],
+      [
+        "اِمْتِحَانٌ",
+        "imtihon",
+        "imtihaanun"
+      ],
+      [
+        "اِخْتِبَارٌ",
+        "test",
+        "ixtibaarun"
+      ],
+      [
+        "سُؤَالٌ",
+        "savol",
+        "su'aalun"
+      ],
+      [
+        "جَوَابٌ",
+        "javob",
+        "javaabun"
+      ],
+      [
+        "وَاجِبٌ",
+        "vazifa",
+        "vaajibun"
+      ],
+      [
+        "تَمْرِينٌ",
+        "mashq",
+        "tamriinun"
+      ],
+      [
+        "دَرَجَةٌ",
+        "baho, daraja",
+        "darajatun"
+      ],
+      [
+        "نَجَاحٌ",
+        "muvaffaqiyat",
+        "najaahun"
+      ],
+      [
+        "خَطَأٌ",
+        "xato",
+        "xata'un"
+      ],
+      [
+        "صَحِيحٌ",
+        "to‘g‘ri",
+        "sahiihun"
+      ],
+      [
+        "مِثَالٌ",
+        "misol",
+        "misaalun"
+      ],
+      [
+        "قَاعِدَةٌ",
+        "qoida",
+        "qaa'idatun"
+      ],
+      [
+        "صَفْحَةٌ",
+        "sahifa",
+        "safhatun"
+      ],
+      [
+        "وَرَقَةٌ",
+        "qog‘oz",
+        "varaqatun"
+      ],
+      [
+        "قَامُوسٌ",
+        "lug‘at",
+        "qaamuusun"
+      ],
+      [
+        "كَلِمَةٌ",
+        "so‘z",
+        "kalimatun"
+      ],
+      [
+        "جُمْلَةٌ",
+        "gap, jumla",
+        "jumlatun"
+      ],
+      [
+        "حَرْفٌ",
+        "harf",
+        "harfun"
+      ],
+      [
+        "مَعْنًى",
+        "ma’no",
+        "ma'naa"
       ]
     ]
   },
@@ -1581,20 +2547,6 @@ window.BAYNA_UNITS = [
       ]
     ],
     "practice": "Kasbingiz yoki kelajakda tanlaydigan kasbingiz haqida uchta gap ayting.",
-    "must": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      9,
-      10,
-      11,
-      12,
-      17
-    ],
     "questions": [
       [
         "Dialogda odamning kasbi nima?",
@@ -1637,6 +2589,158 @@ window.BAYNA_UNITS = [
         "Ismingiz nima?",
         "Qayerdansiz?",
         "Necha yoshdasiz?"
+      ]
+    ],
+    "mustWords": [
+      [
+        "شَرِكَةٌ",
+        "kompaniya",
+        "sharikatun"
+      ],
+      [
+        "مُوَظَّفٌ",
+        "xodim (erkak)",
+        "muvazzafun"
+      ],
+      [
+        "مُوَظَّفَةٌ",
+        "xodim (ayol)",
+        "muvazzafatun"
+      ],
+      [
+        "مُحَاسِبٌ",
+        "hisobchi",
+        "muhaasibun"
+      ],
+      [
+        "مُحَامٍ",
+        "advokat",
+        "muhaamin"
+      ],
+      [
+        "صَحَفِيٌّ",
+        "jurnalist",
+        "sahafiyyun"
+      ],
+      [
+        "طَبَّاخٌ",
+        "oshpaz",
+        "tabbaaxun"
+      ],
+      [
+        "خَبَّازٌ",
+        "novvoy",
+        "xabbaazun"
+      ],
+      [
+        "نَجَّارٌ",
+        "duradgor",
+        "najjaarun"
+      ],
+      [
+        "حَدَّادٌ",
+        "temirchi",
+        "haddaadun"
+      ],
+      [
+        "خَيَّاطٌ",
+        "tikuvchi",
+        "xayyaatun"
+      ],
+      [
+        "بَنَّاءٌ",
+        "quruvchi",
+        "bannaa'un"
+      ],
+      [
+        "شُرْطِيٌّ",
+        "politsiyachi",
+        "shurtiyyun"
+      ],
+      [
+        "حَارِسٌ",
+        "qo‘riqchi",
+        "haarisun"
+      ],
+      [
+        "مُتَرْجِمٌ",
+        "tarjimon",
+        "mutarjimun"
+      ],
+      [
+        "كَاتِبٌ",
+        "yozuvchi",
+        "kaatibun"
+      ],
+      [
+        "مُصَوِّرٌ",
+        "suratkash",
+        "musavvirun"
+      ],
+      [
+        "بَائِعٌ",
+        "sotuvchi",
+        "baa'iun"
+      ],
+      [
+        "مُهَنْدِسَةٌ",
+        "muhandis (ayol)",
+        "muhandisatun"
+      ],
+      [
+        "طَبِيبَةٌ",
+        "shifokor (ayol)",
+        "tabiibatun"
+      ],
+      [
+        "مُمَرِّضَةٌ",
+        "hamshira (ayol)",
+        "mumarridatun"
+      ],
+      [
+        "مُدِيرَةٌ",
+        "rahbar (ayol)",
+        "mudiiratun"
+      ],
+      [
+        "مُقَابَلَةٌ",
+        "suhbat, intervyu",
+        "muqaabalatun"
+      ],
+      [
+        "خِبْرَةٌ",
+        "tajriba",
+        "xibratun"
+      ],
+      [
+        "عَقْدٌ",
+        "shartnoma",
+        "aqdun"
+      ],
+      [
+        "فَرِيقٌ",
+        "jamoa",
+        "fariiqun"
+      ],
+      [
+        "مَشْرُوعٌ",
+        "loyiha",
+        "mashruu'un"
+      ],
+      [
+        "مُهِمَّةٌ",
+        "topshiriq",
+        "muhimmatun"
+      ],
+      [
+        "اِجْتِمَاعٌ",
+        "yig‘ilish",
+        "ijtimaa'un"
+      ],
+      [
+        "إِجَازَةٌ",
+        "ta’til, ruxsat",
+        "ijaazatun"
       ]
     ]
   }

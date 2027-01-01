@@ -19,14 +19,36 @@ def key(text):
 def whole(rows, col):
     return " ".join(row[col].strip() + ("" if row[col].strip()[-1] in ".!?؟" else ".") for row in rows)
 
+def vocabulary_key(text):
+    # Ignore vowel marks and decorative elongation when detecting repeated words.
+    plain = "".join(ch for ch in unicodedata.normalize("NFD", text) if unicodedata.category(ch) != "Mn" and ch != "ـ")
+    return " ".join(plain.split())
+
+def validate_mandatory(lessons):
+    thematic = {vocabulary_key(w[0]) for u in lessons for w in u["words"]}
+    seen = set()
+    for i, u in enumerate(lessons, 1):
+        words = u.get("mustWords", [])
+        if len(words) != 30:
+            raise ValueError(f"Unit {i} must contain 30 mandatory words")
+        for w in words:
+            if len(w) != 3 or not all(isinstance(s, str) and s.strip() for s in w):
+                raise ValueError(f"Invalid mandatory word in unit {i}")
+            normalized = vocabulary_key(w[0])
+            if normalized in seen or normalized in thematic:
+                raise ValueError(f"Repeated mandatory word in unit {i}: {w[0]}")
+            seen.add(normalized)
+    print(f"Validated {len(seen)} unique mandatory words across {len(lessons)} units")
+
 async def main():
     lessons = read_js(ROOT / "bayna-data.js")
+    validate_mandatory(lessons)
     old = read_js(ROOT / "audio/index.js")
     manifest = ROOT / "audio/bayna-index.js"
     new = read_js(manifest)
     requested = set()
     for u in lessons:
-        requested.update(map(key, [w[0] for w in u["words"]] + [d[1] for d in u["dialog"]] + [r[0] for r in u["reading"]] + [whole(u["dialog"], 1), whole(u["reading"], 0)]))
+        requested.update(map(key, [w[0] for w in u["words"] + u["mustWords"]] + [d[1] for d in u["dialog"]] + [r[0] for r in u["reading"]] + [whole(u["dialog"], 1), whole(u["reading"], 0)]))
     out = ROOT / "audio/bayna"
     out.mkdir(parents=True, exist_ok=True)
     semaphore = asyncio.Semaphore(LIMIT)

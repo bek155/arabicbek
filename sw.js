@@ -1,5 +1,5 @@
 const CACHE_PREFIX = 'arabicbek:' + self.registration.scope + ':';
-const CACHE_NAME = CACHE_PREFIX + 'v10';
+const CACHE_NAME = CACHE_PREFIX + 'v11';
 const STATIC_ASSETS = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon.svg', './audio/index.js', './audio/bayna-index.js', './bayna-data.js', './arena.js', './arena.css'];
 const ASSET_URLS = new Set(STATIC_ASSETS.map(p => new URL(p, self.registration.scope).href));
 

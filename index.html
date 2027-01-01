@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <script>
-var APP_VERSION = 10;
+var APP_VERSION = 11;
 // Clear sensitive Auth redirect fragments before rendering or loading third-party resources.
 var arabicbekAuthReturn = null;
 try{
@@ -33,7 +33,7 @@ try{document.documentElement.setAttribute('data-theme',arabicbekStorage.getItem(
 </script>
 <!-- Har yangi versiyani chiqarishda APP_VERSION, sw.js CACHE_NAME va ushbu ro‘yxatni yangilang. -->
 <script id="releaseNotes" type="application/json">
-[{"version":10,"notes":["Bayna Yadak: har mavzuda 7 bo‘lim, mavzuni o‘qish, mavzu testi, lug‘at, majburiy so‘zlar va umumiy test. O‘zbekcha o‘qilishi yashil rangda."]},{"version":9,"notes":["Bayna Yadak 1-kitob, 1-qism: 8 mavzu, 160 so‘z, o‘zbekcha o‘qilishi, dialoglar, matnlar, testlar va MP3 yuklab olish."]},{"version":8,"notes":["Asosiy menyuga Bayna Yadak kursi qo‘shildi: 4 ta kitob, har birida 2 ta qism."]},{"version":7,"notes":["Arabicbek Arena: yakka o‘yin, jumla to‘ldirish, ovozli test, jamoaviy poyga, xatolar daftari va onlayn turnir."]},{"version":6,"notes":["Majburiy so‘zlar me’yori: A1 — 20, A2 — 25, B1 — 30, B2 — 35, C1 — 40.","A1 ning 5 ta darsi kengaytirildi, A2–C1 uchun dastlabki mavzuli lug‘at darslari qo‘shildi. Majburiy test barcha so‘zlarni qamrab oladi."]},{"version":5,"notes":["Arabcha talaffuz uchun ilova ichidagi MP3 audio kutubxonasi va ketma-ket tinglash qo‘shildi."]},{"version":4,"notes":["Arabicbek alohida Supabase Auth loyihasiga ulandi.","Email hisoblari va qurilmadagi UID bo‘yicha alohida natijalar tayyor. Email tasdiqlash imkoniyati server sozlamalariga bog‘liq."]},{"version":3,"notes":["Deutschbek singari email bilan kirish, ro‘yxatdan o‘tish va mehmon rejimi qayta ko‘rsatildi.","Hisoblarni alohida saqlash va autentifikatsiya tayyorlandi; Supabase ulanishi talab etiladi."]},{"version":2,"notes":["GitHub Pages uchun fayl nomlari, ikonkalar va oflayn saqlash tuzatildi.","Dastlabki 5 ta dars mehmon rejimida sinov uchun tayyorlandi.","Bulutli hisob va to‘lovlar to‘liq xavfsizlik sinovidan keyin yoqiladi."]},{"version":1,"notes":["Arabicbek ilovasining 1-versiyasi ishga tushirildi.","A1 bosqichining dastlabki 5 ta to‘liq darsi (28 harfli arab alifbosi, harakatlar, salomlashish, oila va sonlar) ochildi.","Arabcha talaffuz (TTS), so‘z kartochkalari, moslashtirish, marra, reyting va admin panel qo‘shildi."]}]
+[{"version":11,"notes":["Bayna Yadak: har mavzuda 30 ta takrorlanmaydigan majburiy so‘z (8 mavzu — 240 yangi so‘z), yashil o‘qilishi, 30 savollik majburiy lug‘at testi va aralash umumiy test."]},{"version":10,"notes":["Bayna Yadak: har mavzuda 7 bo‘lim, mavzuni o‘qish, mavzu testi, lug‘at, majburiy so‘zlar va umumiy test. O‘zbekcha o‘qilishi yashil rangda."]},{"version":9,"notes":["Bayna Yadak 1-kitob, 1-qism: 8 mavzu, 160 so‘z, o‘zbekcha o‘qilishi, dialoglar, matnlar, testlar va MP3 yuklab olish."]},{"version":8,"notes":["Asosiy menyuga Bayna Yadak kursi qo‘shildi: 4 ta kitob, har birida 2 ta qism."]},{"version":7,"notes":["Arabicbek Arena: yakka o‘yin, jumla to‘ldirish, ovozli test, jamoaviy poyga, xatolar daftari va onlayn turnir."]},{"version":6,"notes":["Majburiy so‘zlar me’yori: A1 — 20, A2 — 25, B1 — 30, B2 — 35, C1 — 40.","A1 ning 5 ta darsi kengaytirildi, A2–C1 uchun dastlabki mavzuli lug‘at darslari qo‘shildi. Majburiy test barcha so‘zlarni qamrab oladi."]},{"version":5,"notes":["Arabcha talaffuz uchun ilova ichidagi MP3 audio kutubxonasi va ketma-ket tinglash qo‘shildi."]},{"version":4,"notes":["Arabicbek alohida Supabase Auth loyihasiga ulandi.","Email hisoblari va qurilmadagi UID bo‘yicha alohida natijalar tayyor. Email tasdiqlash imkoniyati server sozlamalariga bog‘liq."]},{"version":3,"notes":["Deutschbek singari email bilan kirish, ro‘yxatdan o‘tish va mehmon rejimi qayta ko‘rsatildi.","Hisoblarni alohida saqlash va autentifikatsiya tayyorlandi; Supabase ulanishi talab etiladi."]},{"version":2,"notes":["GitHub Pages uchun fayl nomlari, ikonkalar va oflayn saqlash tuzatildi.","Dastlabki 5 ta dars mehmon rejimida sinov uchun tayyorlandi.","Bulutli hisob va to‘lovlar to‘liq xavfsizlik sinovidan keyin yoqiladi."]},{"version":1,"notes":["Arabicbek ilovasining 1-versiyasi ishga tushirildi.","A1 bosqichining dastlabki 5 ta to‘liq darsi (28 harfli arab alifbosi, harakatlar, salomlashish, oila va sonlar) ochildi.","Arabcha talaffuz (TTS), so‘z kartochkalari, moslashtirish, marra, reyting va admin panel qo‘shildi."]}]
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Arabicbek — Arab tili darslari</title>
@@ -2062,7 +2062,7 @@ function baynaHome(){
 function baynaBook(book){
   if(!Number.isInteger(book)||book<1||book>4){baynaHome();return}
   var h='<button type="button" class="back" id="bayna-back">‹ Bayna Yadak</button><h2 class="section-title">'+book+'-kitob</h2><div class="level-list">';
-  for(var part=1;part<=2;part++) h+=baynaCard(part,part+'-qism',book===1&&part===1?'8 ta mavzu · 160 ta so‘z':book+'-kitob · '+part+'-qism','data-bayna-part');
+  for(var part=1;part<=2;part++) h+=baynaCard(part,part+'-qism',book===1&&part===1?'8 ta mavzu · 400 ta so‘z':book+'-kitob · '+part+'-qism','data-bayna-part');
   $("#view").innerHTML=h+'</div>';
   $("#bayna-back").onclick=baynaHome;
   document.querySelectorAll("#view [data-bayna-part]").forEach(function(b){b.onclick=function(){baynaPart(book,Number(b.dataset.baynaPart))}});
@@ -2075,7 +2075,7 @@ function baynaPart(book,part){
   var units=book===1&&part===1&&Array.isArray(window.BAYNA_UNITS)?window.BAYNA_UNITS:[];
   var h='<button type="button" class="back" id="bayna-back">‹ '+book+'-kitob</button><h2 class="section-title">'+book+'-kitob · '+part+'-qism</h2>';
   if(units.length){
-    h+='<p class="m">8 mavzu · 160 so‘z · dialog, matn va test</p><div class="lesson-list">';
+    h+='<p class="m">8 mavzu · 160 mavzu so‘zi + 240 majburiy so‘z</p><div class="lesson-list">';
     units.forEach(function(u,i){h+=baynaCard(i+1,u.title,u.ar+' · 7 bo‘lim','data-bayna-unit')});
     h+='</div>';
   } else h+='<div class="card"><p class="m">Bu qismning darslari hali qo‘shilmagan.</p></div>';
@@ -2088,16 +2088,16 @@ function baynaFull(lines,col){
   return lines.map(function(r){var t=r[col].trim();return /[.!?؟]$/.test(t)?t:t+'.'}).join(' ');
 }
 function baynaAudios(u){
-  return Array.from(new Set(u.words.map(function(w){return w[0]}).concat(u.dialog.map(function(d){return d[1]}),u.reading.map(function(r){return r[0]}),[baynaFull(u.dialog,1),baynaFull(u.reading,0)]).map(audioKey)));
+  return Array.from(new Set(u.words.concat(baynaMandatory(u)).map(function(w){return w[0]}).concat(u.dialog.map(function(d){return d[1]}),u.reading.map(function(r){return r[0]}),[baynaFull(u.dialog,1),baynaFull(u.reading,0)]).map(audioKey)));
 }
 function baynaAudioButtons(ar){
   var clip=ARABIC_AUDIO[audioKey(ar)];
   return '<div class="by-audio"><button type="button" data-by-play="'+esc(ar)+'" class="by-action" aria-label="Arabcha tinglash">🔊 Tinglash</button>'+
     (clip?'<a class="by-action" href="'+esc(clip)+'" download aria-label="MP3 yuklab olish">↓ MP3</a>':'<span class="by-missing">MP3 kutilmoqda</span>')+'</div>';
 }
-function baynaProgressKey(index,section){return gmK('bayna-progress:1:1:'+index+':'+section)}
+function baynaProgressKey(index,section){return gmK('bayna-progress:1:1:'+index+':'+section+(['m','mt','f'].indexOf(section)>=0?':v11':''))}
 function baynaMark(index,section,score){store.set(baynaProgressKey(index,section),Math.max(Number(store.get(baynaProgressKey(index,section)))||0,score))}
-function baynaMandatory(u){return (u.must||[]).map(function(i){return u.words[i]}).filter(Boolean)}
+function baynaMandatory(u){return Array.isArray(u.mustWords)?u.mustWords:[]}
 function baynaUnit(i){
   stopSpeech();
   var u=(window.BAYNA_UNITS||[])[i];if(!u){baynaPart(1,1);return}
@@ -2108,7 +2108,7 @@ function baynaUnit(i){
     ['w','🔤 3. Mavzudagi so‘zlar ('+u.words.length+' ta)',function(){baynaWords(i,'w')}],
     ['wt','✍️ 4. Mavzudagi so‘zlar testi',function(){baynaQuiz(i,'wt')}],
     ['m','⭐ 5. Majburiy so‘zlar ('+M+' ta)',function(){baynaWords(i,'m')}],
-    ['mt','✍️ 6. Majburiy so‘zlar testi',function(){baynaQuiz(i,'mt')}],
+    ['mt','✍️ 6. Majburiy so‘zlar testi ('+M+' savol)',function(){baynaQuiz(i,'mt')}],
     ['f','🏆 7. Umumiy test (30 savol)',function(){baynaQuiz(i,'f')}]
   ];
   var h='<button type="button" class="back" id="bayna-back">‹ 1-kitob · 1-qism</button><h2 class="section-title">'+(i+1)+'-mavzu: '+esc(u.title)+'</h2><p class="by-ar" lang="ar" dir="rtl">'+esc(u.ar)+'</p><p class="m">7 ta bo‘lim, ketma-ket bajaring. ✓ — bajarilgan (ushbu qurilmada).</p>';
@@ -2123,7 +2123,7 @@ function baynaWords(i,section){
   var u=(window.BAYNA_UNITS||[])[i];if(!u){baynaPart(1,1);return}
   var list=section==='m'?baynaMandatory(u):u.words,label=section==='m'?'Majburiy so‘zlar':'Mavzudagi so‘zlar';
   var h='<button type="button" class="back" id="bayna-back">‹ Mavzu bo‘limlari</button><h2 class="section-title">'+label+'</h2><p class="m">'+list.length+' ta so‘z · '+esc(u.title)+'</p>';
-  if(section==='m')h+='<p class="m">Mavzudagi 20 ta so‘zdan eng muhim 12 tasi.</p>';
+  if(section==='m')h+='<p class="m">Boshqa mavzularda takrorlanmaydigan 30 ta yangi so‘z.</p>';
   h+='<button class="btn" type="button" id="by-flash">🃏 Kartochkalar</button>';
   list.forEach(function(w){h+='<div class="card by-entry"><p class="by-ar" lang="ar" dir="rtl">'+esc(w[0])+'</p><b>'+esc(w[1])+'</b><p class="by-reading" translate="no">O‘qilishi: '+esc(w[2])+'</p>'+baynaAudioButtons(w[0])+'</div>'});
   h+='<button type="button" class="btn" id="by-words-done">Takrorlab bo‘ldim ✓</button><button type="button" class="btn alt" id="by-quiz">So‘zlar testini boshlash</button>';
@@ -2198,7 +2198,7 @@ function baynaShuffle(list){
 }
 function baynaWordQuestions(list){
   return baynaShuffle(list).map(function(w,k){
-    var reverse=k%2===1,c=reverse?0:1;
+    var reverse=k%2===1&&list.filter(function(x){return x[1]===w[1]}).length===1,c=reverse?0:1;
     var wrong=baynaShuffle(list.filter(function(other){return other[c]!==w[c]})).map(function(other){return other[c]}).filter(function(x,j,a){return a.indexOf(x)===j}).slice(0,3);
     return {prompt:reverse?w[1]:w[0],instruction:reverse?'Arabchasini toping':'O‘zbekcha ma’nosini toping',answer:w[c],options:baynaShuffle([w[c]].concat(wrong)),arabic:w[0]};
   });
@@ -2218,7 +2218,7 @@ function baynaQuiz(index,section){
   section=section||'wt';
   var titles={x:'Mavzu testi',wt:'Mavzudagi so‘zlar testi',mt:'Majburiy so‘zlar testi',f:'Umumiy test'};
   if(!titles[section])section='wt';
-  var questions=section==='x'?baynaTopicQuestions(u):section==='mt'?baynaWordQuestions(baynaMandatory(u)):section==='f'?baynaShuffle(baynaWordQuestions(u.words).concat(baynaTopicQuestions(u))):baynaWordQuestions(u.words);
+  var questions=section==='x'?baynaTopicQuestions(u):section==='mt'?baynaWordQuestions(baynaMandatory(u)):section==='f'?baynaShuffle(baynaWordQuestions(u.words).slice(0,10).concat(baynaWordQuestions(baynaMandatory(u)).slice(0,10),baynaTopicQuestions(u).slice(0,10))):baynaWordQuestions(u.words);
   var pos=0,score=0,wrong=[];
   function render(){
     var h='<button type="button" class="back" id="bayna-back">‹ Mavzu bo‘limlari</button><h2 class="section-title">'+esc(u.title)+' · '+titles[section]+'</h2>';

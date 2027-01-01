@@ -65,7 +65,7 @@ jobs:
               return ' '.join(row[col].strip()+('' if row[col].strip()[-1] in '.!?؟' else '.') for row in rows)
           requested=set()
           for u in read_js(root/'bayna-data.js'):
-              requested.update(map(key,[w[0] for w in u['words']]+[d[1] for d in u['dialog']]+[r[0] for r in u['reading']]+[whole(u['dialog'],1),whole(u['reading'],0)]))
+              requested.update(map(key,[w[0] for w in u['words']+u['mustWords']]+[d[1] for d in u['dialog']]+[r[0] for r in u['reading']]+[whole(u['dialog'],1),whole(u['reading'],0)]))
           old=read_js(root/'audio/index.js')
           new=read_js(artifact/'bayna-index.js')
           missing={t for t in requested if t not in old or not (root/old[t]).is_file()}
