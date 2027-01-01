@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <script>
-var APP_VERSION = 14;
+var APP_VERSION = 15;
 // Clear sensitive Auth redirect fragments before rendering or loading third-party resources.
 var arabicbekAuthReturn = null;
 try{
@@ -33,7 +33,7 @@ try{document.documentElement.setAttribute('data-theme',arabicbekStorage.getItem(
 </script>
 <!-- Har yangi versiyani chiqarishda APP_VERSION, sw.js CACHE_NAME va ushbu ro‘yxatni yangilang. -->
 <script id="releaseNotes" type="application/json">
-[{"version":14,"notes":["Marra: 5 daqiqa faol vaqt, kunlik +5 token, uzluksiz marra tarixi, muzli kunlar, Bozordan 100 token evaziga muz va reytingdagi yangilanishlar. Serverga bog‘liq qoidalar server tasdiqlanmaguncha mahalliy balansdan yechilmaydi."]},{"version":13,"notes":["Bayna Yadak 2-kitob (A2): 2 qism, 16 mavzu va 112 bo‘lim. 320 mavzu so‘zi, 480 majburiy so‘z A1 bilan ham takrorlanmaydi. Yashil o‘qilish, grammatika, original dialog va matnlar, testlar hamda MP3 tizimi."]},{"version":12,"notes":["Bayna Yadak A1 (1-kitob) to‘liq: ikki qism, 16 mavzu, 112 dars bo‘limi va 800 ta so‘z. 2-qismga lug‘at, dialoglar, matnlar, grammatik mashqlar, testlar va audio tizimi qo‘shildi."]},{"version":11,"notes":["Bayna Yadak: har mavzuda 30 ta takrorlanmaydigan majburiy so‘z (8 mavzu — 240 yangi so‘z), yashil o‘qilishi, 30 savollik majburiy lug‘at testi va aralash umumiy test."]},{"version":10,"notes":["Bayna Yadak: har mavzuda 7 bo‘lim, mavzuni o‘qish, mavzu testi, lug‘at, majburiy so‘zlar va umumiy test. O‘zbekcha o‘qilishi yashil rangda."]},{"version":9,"notes":["Bayna Yadak 1-kitob, 1-qism: 8 mavzu, 160 so‘z, o‘zbekcha o‘qilishi, dialoglar, matnlar, testlar va MP3 yuklab olish."]},{"version":8,"notes":["Asosiy menyuga Bayna Yadak kursi qo‘shildi: 4 ta kitob, har birida 2 ta qism."]},{"version":7,"notes":["Arabicbek Arena: yakka o‘yin, jumla to‘ldirish, ovozli test, jamoaviy poyga, xatolar daftari va onlayn turnir."]},{"version":6,"notes":["Majburiy so‘zlar me’yori: A1 — 20, A2 — 25, B1 — 30, B2 — 35, C1 — 40.","A1 ning 5 ta darsi kengaytirildi, A2–C1 uchun dastlabki mavzuli lug‘at darslari qo‘shildi. Majburiy test barcha so‘zlarni qamrab oladi."]},{"version":5,"notes":["Arabcha talaffuz uchun ilova ichidagi MP3 audio kutubxonasi va ketma-ket tinglash qo‘shildi."]},{"version":4,"notes":["Arabicbek alohida Supabase Auth loyihasiga ulandi.","Email hisoblari va qurilmadagi UID bo‘yicha alohida natijalar tayyor. Email tasdiqlash imkoniyati server sozlamalariga bog‘liq."]},{"version":3,"notes":["Deutschbek singari email bilan kirish, ro‘yxatdan o‘tish va mehmon rejimi qayta ko‘rsatildi.","Hisoblarni alohida saqlash va autentifikatsiya tayyorlandi; Supabase ulanishi talab etiladi."]},{"version":2,"notes":["GitHub Pages uchun fayl nomlari, ikonkalar va oflayn saqlash tuzatildi.","Dastlabki 5 ta dars mehmon rejimida sinov uchun tayyorlandi.","Bulutli hisob va to‘lovlar to‘liq xavfsizlik sinovidan keyin yoqiladi."]},{"version":1,"notes":["Arabicbek ilovasining 1-versiyasi ishga tushirildi.","A1 bosqichining dastlabki 5 ta to‘liq darsi (28 harfli arab alifbosi, harakatlar, salomlashish, oila va sonlar) ochildi.","Arabcha talaffuz (TTS), so‘z kartochkalari, moslashtirish, marra, reyting va admin panel qo‘shildi."]}]
+[{"version":15,"notes":["Marra serverga ulandi: umumiy reyting, har soat −1 tanga, faolsizlik uchun qo‘shimcha −1, manfiy balans cheklanmaydi, 72 soatda musbat balans nollanadi. Serverda kunlik 5 daqiqa va muz. Eski dars tokenlari va natijalari qurilmada saqlanadi."]},{"version":14,"notes":["Marra: 5 daqiqa faol vaqt, kunlik +5 token, uzluksiz marra tarixi, muzli kunlar, Bozordan 100 token evaziga muz va reytingdagi yangilanishlar. Serverga bog‘liq qoidalar server tasdiqlanmaguncha mahalliy balansdan yechilmaydi."]},{"version":13,"notes":["Bayna Yadak 2-kitob (A2): 2 qism, 16 mavzu va 112 bo‘lim. 320 mavzu so‘zi, 480 majburiy so‘z A1 bilan ham takrorlanmaydi. Yashil o‘qilish, grammatika, original dialog va matnlar, testlar hamda MP3 tizimi."]},{"version":12,"notes":["Bayna Yadak A1 (1-kitob) to‘liq: ikki qism, 16 mavzu, 112 dars bo‘limi va 800 ta so‘z. 2-qismga lug‘at, dialoglar, matnlar, grammatik mashqlar, testlar va audio tizimi qo‘shildi."]},{"version":11,"notes":["Bayna Yadak: har mavzuda 30 ta takrorlanmaydigan majburiy so‘z (8 mavzu — 240 yangi so‘z), yashil o‘qilishi, 30 savollik majburiy lug‘at testi va aralash umumiy test."]},{"version":10,"notes":["Bayna Yadak: har mavzuda 7 bo‘lim, mavzuni o‘qish, mavzu testi, lug‘at, majburiy so‘zlar va umumiy test. O‘zbekcha o‘qilishi yashil rangda."]},{"version":9,"notes":["Bayna Yadak 1-kitob, 1-qism: 8 mavzu, 160 so‘z, o‘zbekcha o‘qilishi, dialoglar, matnlar, testlar va MP3 yuklab olish."]},{"version":8,"notes":["Asosiy menyuga Bayna Yadak kursi qo‘shildi: 4 ta kitob, har birida 2 ta qism."]},{"version":7,"notes":["Arabicbek Arena: yakka o‘yin, jumla to‘ldirish, ovozli test, jamoaviy poyga, xatolar daftari va onlayn turnir."]},{"version":6,"notes":["Majburiy so‘zlar me’yori: A1 — 20, A2 — 25, B1 — 30, B2 — 35, C1 — 40.","A1 ning 5 ta darsi kengaytirildi, A2–C1 uchun dastlabki mavzuli lug‘at darslari qo‘shildi. Majburiy test barcha so‘zlarni qamrab oladi."]},{"version":5,"notes":["Arabcha talaffuz uchun ilova ichidagi MP3 audio kutubxonasi va ketma-ket tinglash qo‘shildi."]},{"version":4,"notes":["Arabicbek alohida Supabase Auth loyihasiga ulandi.","Email hisoblari va qurilmadagi UID bo‘yicha alohida natijalar tayyor. Email tasdiqlash imkoniyati server sozlamalariga bog‘liq."]},{"version":3,"notes":["Deutschbek singari email bilan kirish, ro‘yxatdan o‘tish va mehmon rejimi qayta ko‘rsatildi.","Hisoblarni alohida saqlash va autentifikatsiya tayyorlandi; Supabase ulanishi talab etiladi."]},{"version":2,"notes":["GitHub Pages uchun fayl nomlari, ikonkalar va oflayn saqlash tuzatildi.","Dastlabki 5 ta dars mehmon rejimida sinov uchun tayyorlandi.","Bulutli hisob va to‘lovlar to‘liq xavfsizlik sinovidan keyin yoqiladi."]},{"version":1,"notes":["Arabicbek ilovasining 1-versiyasi ishga tushirildi.","A1 bosqichining dastlabki 5 ta to‘liq darsi (28 harfli arab alifbosi, harakatlar, salomlashish, oila va sonlar) ochildi.","Arabcha talaffuz (TTS), so‘z kartochkalari, moslashtirish, marra, reyting va admin panel qo‘shildi."]}]
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Arabicbek — Arab tili darslari</title>
@@ -1876,7 +1876,7 @@ function getMergedLessons(id,noRemote){
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
 function dirTag(s){return hasArabicChars(s)?' dir="auto"':'';}
 
-function enter(u){user=u; store.set("user",u); show()}
+function enter(u){user=u; store.set("user",u); show();marraPulse('state');}
 function show(){
   if(user)marraLocalIce();
   var loginEl = $("#login"), appEl = $("#app");
@@ -2522,7 +2522,7 @@ function sharedActivity(){
 function actAdd(q,c,x){var a=actLoad(),t=dstr(),r=a.d[t]||(a.d[t]={q:0,c:0,t:0}); r.q+=q; r.c+=c; a.xp=Math.max(0,a.xp+x); store.set('act',a); tokUpd(); if(x>0)pendAdd('p',x); else if(x<0)pendAdd('m',-x)}
 function tokUpd(){
   var tokens=actLoad().xp, header=$("#tk"), marketBalance=$("#marketTokens");
-  if(header)header.textContent='🪙 '+tokens;
+  if(header){header.textContent='🪙 '+tokens;header.title=marraAccount()?'Qurilmadagi dars tokenlari (Marra balansi alohida)':'Tokenlar';}
   if(marketBalance)marketBalance.textContent=tokens;
 }
 var MARRA_DAILY_SECONDS=300;
@@ -2530,7 +2530,7 @@ function isAct(r){return !!r&&(r.t||0)>=MARRA_DAILY_SECONDS}
 function marraDate(day,delta){var d=new Date(day+'T12:00:00');d.setDate(d.getDate()+delta);return dstr(d)}
 // Local ice is deliberately isolated from the cloud wallet until the server is verified.
 function marraLocalIce(){
-  if(!user||user.type!=='account')return;
+  if(marraAccount()||!user||user.type!=='account')return;
   var a=actLoad(),today=dstr();
   if(!a.marraIceDay){a.marraIceDay=today;store.set('act',a);return}
   if(a.marraIceDay>=today)return;
@@ -2767,29 +2767,75 @@ function applySrv(r,pendingTokens){
   if(r.welcome)toast('🎁 Xush kelibsiz! +300 🪙 token, +2 💎 olmos, +1 ❄️ muz!');
   return r;
 }
-function iceUpd(){var n=streakInfo(sharedActivity()).ice,e=$("#icen"),market=$("#marketIce");if(e)e.textContent=n;if(market)market.textContent=n;}
+// Server Marra wallet. Legacy lesson coins/progress remain intact and never enter the trusted balance.
+function marraAccount(){
+  var sess=store.get('sb');
+  return isSignedIn()&&sess&&sess.uid===user.uid?user.uid:null;
+}
+function marraState(){var id=marraAccount();var v=id&&store.get('marra15:'+id);return v&&v.policy==='hourly_v327'?v:null}
+var MARRA_PULSE=null,MARRA_ERROR='';
+function marraRpc(action,amount,request){
+  var id=marraAccount();
+  if(!id||!navigator.onLine)return Promise.reject(new Error('Internet va email hisobi kerak.'));
+  return api('/rest/v1/rpc/ar_marra_sync','POST',{p_action:action,p_amount:amount==null?null:amount,p_request:request||null}).then(function(v){
+    if(!v||v.policy!=='hourly_v327'||typeof v.tokens!=='number')throw Error('Marra javobi noto‘g‘ri.');
+    if(marraAccount()!==id)throw Error('Hisob o‘zgardi.');
+    var prev=marraState();
+    if(!prev||Date.parse(v.updated_at)>=Date.parse(prev.updated_at)){
+      store.set('marra15:'+id,v);MARRA_ERROR='';
+      if(action==='active'&&prev&&prev.today===v.today&&prev.seconds<300&&v.seconds>=300)toast('Bugungi 5 daqiqa bajarildi! +5 Marra tangasi 🎉');
+      iceUpd();refreshMarra();var p=$("#marraPolicyStatus");if(p)p.textContent=marraPolicyText();
+      var balance=$("#profileMarraBalance");if(balance)balance.textContent=v.tokens;var cur=$("#profileMarraStreak"),best=$("#profileMarraBest"),time=$("#profileMarraTime");if(cur)cur.textContent=v.streak;if(best)best.textContent=v.best;if(time)time.textContent=Math.round(v.total_seconds/60);
+    }
+    return v;
+  });
+}
+function marraPulse(action){
+  var id=marraAccount();if(!id||!navigator.onLine)return Promise.resolve();
+  if(action!=='pause'&&MARRA_PULSE&&MARRA_PULSE.id===id)return MARRA_PULSE.promise;
+  var job={id:id};if(action!=='pause')MARRA_PULSE=job;
+  job.promise=marraRpc(action).catch(function(e){if(marraAccount()===id){MARRA_ERROR='Serverga ulanib bo‘lmadi. Qayta ulanish kutilmoqda.';var p=$("#marraPolicyStatus");if(p)p.textContent=marraPolicyText()}}).finally(function(){if(MARRA_PULSE===job)MARRA_PULSE=null});
+  return job.promise;
+}
+function marraIceCount(){var v=marraState();return marraAccount()?(v?v.ice:'—'):streakInfo(sharedActivity()).ice}
+function iceUpd(){var n=marraIceCount(),e=$("#icen"),market=$("#marketIce"),v=marraState(),b=$("#marketMarraBalance");if(e)e.textContent=n;if(market)market.textContent=n;if(b)b.textContent=v?v.tokens:'—';}
+function marraPolicyText(){
+  if(!marraAccount())return 'Bu qoidalar email bilan kirgan hisoblar uchun. Mehmon hisobi qurilmada qoladi.';
+  var v=marraState();
+  if(!v)return MARRA_ERROR||'Serverdan hisob olinmoqda…';
+  if(!navigator.onLine||MARRA_ERROR)return 'Oxirgi server ma’lumoti. '+(MARRA_ERROR||'Internetga ulaning.');
+  return 'Keyingi soatbay yechim: '+Math.ceil(v.usage_remaining/60)+' daqiqa. Faolsizlik jarimasi: '+Math.ceil(v.idle_remaining/60)+' daqiqa. '+(v.expiry_remaining==null?'72 soatlik nollanish bajarilgan.':'72 soatlik nollanishgacha: '+Math.ceil(v.expiry_remaining/3600)+' soat.');
+}
 function marraPolicyCard(){
-  var sv=isCloud()&&store.get('srv'),ready=sv&&sv.wealth_policy==='hourly_v289';
-  var status=ready?'Keyingi foydalanish to‘lovi: '+Math.ceil(sv.wealth_usage_remaining_seconds/60)+' daqiqa. Faolsizlik jarimasi: '+Math.ceil(sv.wealth_remaining_seconds/60)+' daqiqa.':'Server tasdiqlanmaguncha soatbay yechim va 72 soatlik nollanish qo‘llanmaydi.';
-  return '<div class="mc"><div class="mh"><b>🪙 Tanga qoidalari</b></div><p class="m">Deutschbek tartibi: har soat −1 tanga, to‘liq faol bo‘lmagan soat uchun qo‘shimcha −1 tanga. 72 soat o‘qilmasa musbat balans 0 bo‘ladi; manfiy balans saqlanadi. Muz, olmos va natijalar saqlanadi.</p><p class="m" role="status">'+esc(status)+'</p></div>';
+  return '<div class="mc"><div class="mh"><b>🪙 Marra tanga qoidalari</b></div><p class="m">Har soat −1 tanga; to‘liq faol bo‘lmagan soat uchun qo‘shimcha −1. 72 soat o‘qilmasa musbat Marra balansi 0 bo‘ladi; manfiy balans cheklanmaydi. Muz, olmos va dars natijalari saqlanadi. Server O‘zbekiston vaqti bo‘yicha hisoblaydi.</p><p class="m" role="status" id="marraPolicyStatus">'+esc(marraPolicyText())+'</p><p class="m">Marra tangalari serverda. Avvalgi dars tokenlari va muzlar qurilmada arxiv sifatida saqlangan.</p></div>';
 }
 function iceModal(){
-  if(!isCloud()&&(!user||user.type!=='account')){toast('Muz uchun email bilan ro‘yxatdan o‘ting. Mehmonlarga muz berilmaydi.');return}
-  marraLocalIce();
-  var old=$("#icem"); if(old) old.remove();
-  var r=isCloud()?(store.get('srv')||{}):{ice:streakInfo(actLoad()).ice}, m=document.createElement('div'); m.id='icem'; m.className='icem';
-  m.innerHTML='<div class="icec"><h3>❄️ Muz</h3><p class="m">Muz o‘tkazib yuborilgan kunni muzlatadi: marra uzilmaydi, lekin o‘sha kun marraga qo‘shilmaydi. Narxi: 100 token. Har o‘tkazib yuborilgan faol kun uchun avtomatik 1 ta muz ishlatiladi.</p>'+(!isCloud()?'<p class="m">Hozircha muz va tangalar shu qurilmada saqlanadi.</p>':'')+
-   '<p>Sizda: <b id="icn">'+(r.ice||0)+'</b> ❄️ · <b id="ict">'+actLoad().xp+'</b> 🪙</p>'+
-   '<button class="btn" data-n="1">1 muz · 100 🪙</button><button class="btn alt" data-n="3" style="margin-top:8px">3 muz · 300 🪙</button>'+
-   '<p class="msg" id="icm" aria-live="polite"></p><button class="btn alt" id="icx">Yopish</button></div>';
-  document.body.appendChild(m);
-  m.onclick=function(e){ if(e.target===m) m.remove() }; $("#icx").onclick=function(){ m.remove() };
-  m.querySelectorAll('button[data-n]').forEach(function(b){ b.onclick=function(){
-    var bs=m.querySelectorAll('button[data-n]'); bs.forEach(function(x){x.disabled=true});
-    (isCloud()?srvCall('buy_ice',{p_n:+b.dataset.n}):marraBuyLocalIce(+b.dataset.n)).then(function(x){m.querySelector("#icn").textContent=x.ice;m.querySelector("#ict").textContent=x.tokens;m.querySelector("#icm").textContent='✓ '+b.dataset.n+' ❄️ olindi';})
-      .catch(function(e){m.querySelector("#icm").textContent=(e&&e.message)||'Xato';}).then(function(){ bs.forEach(function(x){x.disabled=false}) });
-  }});
+  if(!marraAccount()){toast('Muz uchun email bilan ro‘yxatdan o‘ting.');return}
+  if(!navigator.onLine){toast('Muz xaridi uchun internet kerak.');return}
+  var old=$("#icem");if(old)old.remove();
+  var m=document.createElement('div');m.id='icem';m.className='icem';
+  var v=marraState(),id=marraAccount();
+  m.innerHTML='<div class="icec"><h3>❄️ Muz</h3><p class="m">Bir muz o‘tkazib yuborilgan kunni saqlaydi. Narxi: 100 Marra tangasi.</p><p>Sizda: <b id="icn">'+(v?v.ice:'—')+'</b> ❄️ · <b id="ict">'+(v?v.tokens:'—')+'</b> 🪙</p><button class="btn" data-n="1">1 muz · 100 🪙</button><button class="btn alt" data-n="3" style="margin-top:8px">3 muz · 300 🪙</button><p class="msg" id="icm" role="status"></p><button class="btn alt" id="icx">Yopish</button></div>';
+  document.body.appendChild(m);m.onclick=function(e){if(e.target===m)m.remove()};m.querySelector("#icx").onclick=function(){m.remove()};
+  var bs=Array.from(m.querySelectorAll('button[data-n]')),pendingKey='marra15purchase:'+id;
+  function enable(on){bs.forEach(function(b){b.disabled=!on})}
+  function update(v){if(m.isConnected){m.querySelector("#icn").textContent=v.ice;m.querySelector("#ict").textContent=v.tokens;}}
+  function purchase(b){
+    if(!m.isConnected||marraAccount()!==id)return;
+    var amount=+b.dataset.n,previous=store.get(pendingKey);
+    if(previous&&previous.amount!==amount){m.querySelector("#icm").textContent='Avvalgi xaridni tasdiqlash uchun o‘sha tugmani qayta bosing.';return}
+    if(!previous){if(!crypto.randomUUID){m.querySelector("#icm").textContent='Xavfsiz ulanish kerak.';return}previous={amount:amount,request:crypto.randomUUID()};store.set(pendingKey,previous)}
+    enable(false);marraRpc('ice',amount,previous.request).then(function(v){
+      store.del(pendingKey);update(v);if(m.isConnected)m.querySelector("#icm").textContent='✓ '+amount+' muz xaridi tasdiqlandi.';
+    }).catch(function(e){
+      if(e.code==='P0001')store.del(pendingKey);
+      if(m.isConnected)m.querySelector("#icm").textContent=e.message||'Xato. Qayta urinib ko‘ring.';
+    }).finally(function(){if(m.isConnected&&marraAccount()===id)enable(true)});
+  }
+  bs.forEach(function(b){b.onclick=function(){purchase(b)}});
+  enable(false);marraRpc('state').then(update).catch(function(e){if(m.isConnected)m.querySelector("#icm").textContent=e.message;}).finally(function(){if(m.isConnected&&marraAccount()===id)enable(true)});
 }
+
 function lbPlan(r){
   if(r.id&&user&&r.id===user.uid) return currentPlan();
   return activePlan(r,r.is_admin===true);
@@ -2854,24 +2900,25 @@ function startTimer(){
     var t=dstr();
     if(t!==lastDay){lastDay=t;marraLocalIce();refreshMarra();iceUpd();}
     if(Date.now()-IDLE>60000||!document.hasFocus())return;
+    marraPulse('active');
     var account=user.uid||user.name,kind=user.type;
     function tick(){
       if(!user||(user.uid||user.name)!==account||user.type!==kind||document.visibilityState!=='visible'||Date.now()-IDLE>60000||!document.hasFocus())return;
       marraLocalIce();var a=actLoad(),day=dstr(),r=a.d[day]||(a.d[day]={q:0,c:0,t:0});
       var now=Date.now();if(a.marraLastTick&&now-a.marraLastTick<4000)return;a.marraLastTick=now;
       var b=r.t||0;r.t=b+5;pendAdd('s',5,day);
-      var got=b<MARRA_DAILY_SECONDS&&isAct(r);if(got&&!isCloud())a.xp+=5;
-      store.set('act',a);refreshMarra();if(got){tokUpd();toast('Bugungi 5 daqiqa bajarildi! 🎉');sync()}
+      var got=b<MARRA_DAILY_SECONDS&&isAct(r);if(got&&!isCloud()&&!marraAccount())a.xp+=5;
+      store.set('act',a);refreshMarra();if(got&&!marraAccount()){tokUpd();toast('Bugungi 5 daqiqa bajarildi! 🎉');sync()}
     }
     if(navigator.locks)navigator.locks.request('marra-local:'+account,tick).catch(function(){});else tick();
   },5000);
-  setInterval(sync,60000);
+  setInterval(sync,60000);setInterval(function(){if(document.visibilityState==='visible')marraPulse('state')},60000);
   setInterval(function(){if(document.visibilityState==='visible'){applyOrders();refreshPlan()}},30000);
   document.addEventListener('visibilitychange',function(){
-    if(document.visibilityState==='visible'){marraLocalIce();refreshMarra();iceUpd();sync();applyOrders();refreshPlan()}else sync();
+    if(document.visibilityState==='visible'){marraPulse('state');marraLocalIce();refreshMarra();iceUpd();sync();applyOrders();refreshPlan()}else{marraPulse('pause');sync()}
   });
-  window.addEventListener('storage',function(e){if(e.key===scopedKey('act')||e.key===scopedKey('srv')){tokUpd();iceUpd();refreshMarra()}});
-  window.addEventListener('online',function(){sync();refreshPlan();applyOrders().then(function(){var select=$("#lbSort");if(select)loadLb(select.value)})});
+  window.addEventListener('storage',function(e){if(e.key===scopedKey('act')||e.key===scopedKey('srv')||e.key==='marra15:'+marraAccount()){tokUpd();iceUpd();refreshMarra()}});
+  window.addEventListener('blur',function(){marraPulse('pause')});window.addEventListener('online',function(){marraPulse('state');sync();refreshPlan();applyOrders().then(function(){var select=$("#lbSort");if(select)loadLb(select.value)})});
 }
 // ---------- Kirish va ro‘yxatdan o‘tish (Deutschbek tartibida) ----------
 (function(){
@@ -2930,27 +2977,22 @@ function dt(s){var d=new Date(s); if(isNaN(d))return '—'; return ('0'+d.getDat
 function loadLb(sortBy){
   sortBy = sortBy || 'streak';
   var el=$("#lb"); if(!el)return;
-  if(!isCloud()){el.innerHTML='<p class="m">Umumiy reyting server tasdiqlangach yoqiladi. Hozircha natijalar shu qurilmada saqlanadi.</p>'; if($("#podium"))$("#podium").innerHTML=''; return}
+  if(!marraAccount()){el.innerHTML='<p class="m">Umumiy reyting uchun email bilan kiring.</p>'; if($("#podium"))$("#podium").innerHTML=''; return}
   if(!navigator.onLine){el.innerHTML='<p class="m">Reyting uchun internet kerak.</p>'; if($("#podium"))$("#podium").innerHTML=''; return}
   var account=user.uid,request=(el._lbRequest||0)+1;el._lbRequest=request;
   function current(){return $("#lb")===el&&user&&user.uid===account&&el._lbRequest===request;}
   function draw(rows){
     if(!current())return;
     if(!rows) rows=[];
-    rows = rows.slice().sort(function(a,b){
-      var ta=a.total!=null?a.total:(a.tokens||0), tb=b.total!=null?b.total:(b.tokens||0);
-      if(sortBy==='tokens') return tb-ta || (b.streak||0)-(a.streak||0);
-      if(sortBy==='minutes') return (b.minutes||0)-(a.minutes||0) || tb-ta;
-      return (b.streak||0)-(a.streak||0) || tb-ta;
-    });
-    function rowIsMe(r){ return !!(r && (r.me || (user && ((r.id && user.uid && r.id===user.uid) || (r.username && r.username===user.name))))); }
+    rows=rows.slice().sort(function(a,b){return a.rank-b.rank});
+    function rowIsMe(r){return r.me===true;}
     function rowAvatar(r){
       var av=safeAvatarUrl(r&&r.avatar);
       if(!av && rowIsMe(r)){ try{ av=safeAvatarUrl(arabicbekStorage.getItem(avKey())||''); }catch(e){} }
       return av;
     }
     var me=-1; rows.forEach(function(r,i){if(rowIsMe(r)) me=i});
-    $("#lbme").textContent=me>=0?'Siz: '+(me+1)+'-o‘rin':'';
+    $("#lbme").textContent=me>=0?'Siz: '+rows[me].rank+'-o‘rin':'';
 
     var pod=$("#podium");
     if(pod && rows.length>=1){
@@ -2970,36 +3012,16 @@ function loadLb(sortBy){
     $("#lb").innerHTML=rows.map(function(r,i){
       var sub = sortBy==='streak' ? ('🔥'+(r.streak||0)) : (sortBy==='minutes' ? (Math.round(r.minutes||0)+' daq') : ((r.total!=null?r.total:(r.tokens||0))+' 🪙'));
       var isMe = rowIsMe(r), plan=lbPlan(r), initial=(r.username||'?').charAt(0).toUpperCase(), av=rowAvatar(r);
-      return '<div class="lr'+(isMe?' me':'')+'"><span class="rk">'+(i+1)+'</span><span class="lrav'+planClass(plan)+'" translate="no">'+(av?'<img alt="" src="'+esc(av)+'">':esc(initial))+'</span><span class="nm" translate="no">'+esc(r.username||'?')+lbBadge(plan)+'</span><span class="sk">🔥'+(r.streak||0)+'</span><b>'+sub+'</b></div>';
+      return '<div class="lr'+(isMe?' me':'')+'"><span class="rk">'+r.rank+'</span><span class="lrav'+planClass(plan)+'" translate="no">'+(av?'<img alt="" src="'+esc(av)+'">':esc(initial))+'</span><span class="nm" translate="no">'+esc(r.username||'?')+lbBadge(plan)+'</span><span class="sk">🔥'+(r.streak||0)+'</span><b>'+sub+'</b></div>';
     }).join('')||'<p class="m">Hozircha hech kim yo‘q.</p>';
   }
-  sync().then(function(){
-    return api('/rest/v1/rpc/leaderboard_plans','POST',{}).catch(function(){return api('/rest/v1/rpc/leaderboard2','POST',{})}).catch(function(){return api('/rest/v1/rpc/leaderboard','POST',{})});
-  }).then(function(rows){
-    if(!Array.isArray(rows)) return rows;
-    var hasAv=rows.some(function(r){ return r && Object.prototype.hasOwnProperty.call(r,'avatar'); });
-    if(hasAv || !rows.length) return rows;
-    return api('/rest/v1/profiles?select=username,avatar','GET').then(function(avs){
-      var mp={}; (avs||[]).forEach(function(a){ if(a&&a.username&&a.avatar) mp[a.username]=a.avatar; });
-      rows.forEach(function(r){ if(r&&r.username&&!r.avatar&&mp[r.username]) r.avatar=mp[r.username]; });
-      return rows;
-    }).catch(function(){ return rows; });
-  }).then(draw).catch(function(){
-    if(!current())return;
-    api('/rest/v1/profiles?select=id,username,tokens,streak,minutes,plan,avatar&order=tokens.desc','GET')
-      .catch(function(){return api('/rest/v1/profiles?select=username,tokens,streak,minutes,plan&order=tokens.desc','GET');})
-      .then(function(rows){
-        if(rows && user) rows.forEach(function(r){ if((r.id&&user.uid&&r.id===user.uid)||r.username===user.name) r.me=true; });
-        draw(rows||[]);
-      })
-       .catch(function(){if(!current())return;if($("#lb"))$("#lb").innerHTML='<p class="m">Reytingni yuklab bo‘lmadi. Internet yoki server sozlamasini tekshiring.</p>'; if($("#podium"))$("#podium").innerHTML=''; });
-  });
+  marraPulse('state').then(function(){if(!current())return [];return api('/rest/v1/rpc/ar_marra_leaderboard','POST',{p_sort:sortBy})}).then(draw).catch(function(){if(current()){el.innerHTML='<p class="m">Reytingni yuklab bo‘lmadi. Qayta urinib ko‘ring.</p>';if($("#podium"))$("#podium").innerHTML='';}});
 }
 
 function ring(p){var c=2*Math.PI*54; return '<svg viewBox="0 0 140 140" width="150" height="150"><circle cx="70" cy="70" r="54" fill="none" stroke="var(--line)" stroke-width="12"/><circle cx="70" cy="70" r="54" fill="none" stroke="var(--ac)" stroke-width="12" stroke-linecap="round" stroke-dasharray="'+(c*p)+' '+c+'" transform="rotate(-90 70 70)"/></svg>'}
 function treeOf(n){return n<3?'🌱':n<7?'🌿':n<14?'🪴':n<30?'🌳':'🌴'}
-function calMonth(y,m,a){
-  var dn=new Date(y,m+1,0).getDate(), first=(new Date(y,m,1).getDay()+6)%7, cnt=0, td=dstr(), cells='';
+function calMonth(y,m,a,serverDay){
+  var dn=new Date(y,m+1,0).getDate(), first=(new Date(y,m,1).getDay()+6)%7, cnt=0, td=serverDay||dstr(), cells='';
   for(var i=0;i<first;i++)cells+='<span></span>';
   for(var d=1;d<=dn;d++){var k=y+'-'+('0'+(m+1)).slice(-2)+'-'+('0'+d).slice(-2), on=isAct(a.d[k]); if(on)cnt++; cells+='<span class="dot'+(on?' on':(a.d[k]&&a.d[k].fz?' fz':''))+(k==td?' td':'')+'">'+d+'</span>'}
   return '<div class="mc"><div class="mh"><b>'+MO[m]+' '+y+'</b><span>'+cnt+'/'+dn+'</span></div><div class="cal">'+WD.map(function(x){return '<small>'+x+'</small>'}).join('')+cells+'</div></div>';
@@ -3008,20 +3030,20 @@ function fmt(x){return Math.floor(x/60)+':'+('0'+(x%60)).slice(-2)}
 function refreshMarra(){
   var progress=$("#marraProgress"), history=$("#marraHistory");
   if(!progress||!history)return;
-  var a=sharedActivity(), si=streakInfo(a), t=a.d[dstr()]||{q:0,c:0,t:0}, sec=t.t||0, done=isAct(t), p=Math.min(1,sec/MARRA_DAILY_SECONDS);
-  var nx=MS.filter(function(m){return m>si.cur})[0]||si.cur, now=new Date(), wd=(now.getDay()+6)%7, wk='';
-  for(var i=0;i<7;i++){var d=new Date(now); d.setDate(now.getDate()-wd+i); var k=dstr(d); wk+='<div class="wd"><span class="dot'+(isAct(a.d[k])?' on':(a.d[k]&&a.d[k].fz?' fz':''))+(k==dstr()?' td':'')+'">'+d.getDate()+'</span><small>'+WD[i]+'</small></div>'}
+  var v=marraState(),signed=!!marraAccount();if(signed&&!v){progress.innerHTML='<div class="card"><p class="m">Serverdagi marrangiz yuklanmoqda…</p></div>';history.innerHTML='';return}var a=signed?{d:v.days||{},xp:v.tokens,s:v.started}:sharedActivity(),si=signed?{cur:v.streak,best:v.best,days:v.active_days,ice:v.ice,burned:v.streak===0&&v.best>0,lost:0}:streakInfo(a),t=a.d[signed?v.today:dstr()]||{q:0,c:0,t:0},sec=signed?v.seconds:t.t||0,done=sec>=MARRA_DAILY_SECONDS,p=Math.min(1,sec/MARRA_DAILY_SECONDS);
+  var nx=MS.filter(function(m){return m>si.cur})[0]||si.cur, now=signed?new Date(v.today+'T12:00:00'):new Date(), wd=(now.getDay()+6)%7, wk='';
+  for(var i=0;i<7;i++){var d=new Date(now); d.setDate(now.getDate()-wd+i); var k=dstr(d); wk+='<div class="wd"><span class="dot'+(isAct(a.d[k])?' on':(a.d[k]&&a.d[k].fz?' fz':''))+(k==dstr(now)?' td':'')+'">'+d.getDate()+'</span><small>'+WD[i]+'</small></div>'}
   var pm=new Date(now.getFullYear(),now.getMonth()-1,1);
   progress.innerHTML='<div class="hero'+(si.burned?' burn':'')+'"><div class="rw">'+ring(p)+'<div class="rc">'+(done?'<i class="ck">✓</i><span>Bugungi reja bajarildi</span>':'<b>'+fmt(sec)+'</b><span>/ 5:00 daqiqa</span>')+'</div></div><div class="tr">'+treeOf(si.cur)+'</div></div>'+
-  '<div class="ban'+(si.burned?' red':'')+'">'+(si.burned?'🔥 Marra kuydi ('+si.lost+' kun). Bugun 5 daqiqa o‘qib, yangidan boshlang. ❄️ Muz olib qo‘ying!':done?'Bugun 5 daqiqa bajarildi! Marra: '+si.cur+' kun ✓':'Kuniga 5 daqiqa ilovada bo‘ling: marra ortadi va +5 token olasiz')+'</div>'+
-  '<div class="sg"><div class="sc"><b>'+si.cur+' kun</b><small>Joriy marra 📅</small></div><div class="sc"><b>'+nx+' kun</b><small>Keyingi marra 🏆</small></div><div class="sc"><b>'+a.xp+'</b><small>Tokenlar 🪙</small></div><div class="sc"><b>'+si.best+' kun</b><small>Eng uzun marra 🔥</small></div></div>';
+  '<div class="ban'+(si.burned?' red':'')+'">'+(si.burned?'🔥 Marra uzildi. Bugun 5 daqiqa o‘qib, yangidan boshlang. ❄️ Muz olib qo‘ying!':done?'Bugun 5 daqiqa bajarildi! Marra: '+si.cur+' kun ✓':'Kuniga 5 daqiqa ilovada bo‘ling: marra ortadi va +5 token olasiz')+'</div>'+
+  '<div class="sg"><div class="sc"><b>'+si.cur+' kun</b><small>Joriy marra 📅</small></div><div class="sc"><b>'+nx+' kun</b><small>Keyingi marra 🏆</small></div><div class="sc"><b>'+a.xp+'</b><small>'+ (signed?'Marra tangasi 🪙':'Tokenlar 🪙') +'</small></div><div class="sc"><b>'+si.best+' kun</b><small>Eng uzun marra 🔥</small></div></div>';
   history.innerHTML='<div class="mc"><div class="mh"><b>Shu hafta</b></div><div class="wk">'+wk+'</div></div>'+
-  calMonth(now.getFullYear(),now.getMonth(),a)+calMonth(pm.getFullYear(),pm.getMonth(),a)+
-  '<p class="m" style="text-align:center">Boshlangan: '+esc(a.s)+' · Faol kunlar: '+si.days+' · Jami: '+Math.round(totalSecs(a)/60)+' daq.</p>';
+  calMonth(now.getFullYear(),now.getMonth(),a,dstr(now))+calMonth(pm.getFullYear(),pm.getMonth(),a,dstr(now))+
+  '<p class="m" style="text-align:center">Boshlangan: '+esc(a.s)+' · Faol kunlar: '+si.days+' · Jami: '+Math.round((signed?v.total_seconds:totalSecs(a))/60)+' daq.</p>';
 }
 function marra(){
   marraLocalIce();
-  $("#view").innerHTML='<div class="mt"><h2>Marra</h2><button class="icechip" id="ice" aria-label="Muz sotib olish">❄️ <b id="icen">'+streakInfo(actLoad()).ice+'</b></button></div><div id="marraProgress"></div>'+marraPolicyCard()+
+  $("#view").innerHTML='<div class="mt"><h2>Marra</h2><button class="icechip" id="ice" aria-label="Muz sotib olish">❄️ <b id="icen">'+marraIceCount()+'</b></button></div><div id="marraProgress"></div>'+marraPolicyCard()+
   '<div class="mc"><div class="mh"><b>Reyting 🏆</b><span id="lbme"></span></div>'+
   '<div class="lb-filter"><select id="lbSort"><option value="streak">Marra bo‘yicha</option><option value="tokens">Jami token</option><option value="minutes">Vaqt bo‘yicha</option></select></div>'+
   '<div id="podium" class="podium"></div>'+
@@ -3215,10 +3237,10 @@ function proBadge(plan){
   return '💎 '+PLAN_NAMES[plan]+(left?' · '+left+' kun qoldi':'');
 }
 function profil(){
-  piEdit=null; VK='ui';
-  var a=sharedActivity(), si=streakInfo(a), lv=Math.floor(a.xp/100)+1, pr=a.xp%100,
+  piEdit=null; VK='ui';marraPulse('state');
+  var a=sharedActivity(), ms=marraState(), signed=!!marraAccount(), si=signed?{cur:ms?ms.streak:'—',best:ms?ms.best:'—'}:streakInfo(a), lv=Math.floor(a.xp/100)+1, pr=a.xp%100,
       nq=Object.keys(a.d).reduce(function(s,k){return s+(a.d[k].q||0)},0),
-      mins=Math.round(totalSecs(a)/60),
+      mins=signed?(ms?Math.round(ms.total_seconds/60):'—'):Math.round(totalSecs(a)/60),
       plan=currentPlan(), adm=isAdmin(), bd=proBadge(plan),
       initial=esc((user.name||'?').charAt(0).toUpperCase());
   var photo=''; try{photo=safeAvatarUrl(arabicbekStorage.getItem(avKey())||'')}catch(e){}
@@ -3234,15 +3256,15 @@ function profil(){
       '<p class="err" id="ne" role="alert" style="min-height:0;margin:4px 0 0"></p>'+
     '</div>'+
     '<div class="mc" style="margin-bottom:12px">'+
-      '<div class="mh"><b>Daraja '+lv+'</b><span style="font-weight:700">'+a.xp+' 🪙</span></div>'+
+      '<div class="mh"><b>Dars darajasi '+lv+'</b><span style="font-weight:700">'+a.xp+' 🪙</span></div>'+
       '<div class="bar"><i style="width:'+pr+'%"></i></div>'+
-      '<small style="color:var(--mute)">Keyingi darajagacha '+(100-pr)+' token · Testda to‘g‘ri +'+quizReward(3)+' · Xato −1</small>'+
+      (marraAccount()?'<p class="m">Server Marra tangasi: <b id="profileMarraBalance">'+(marraState()?marraState().tokens:'—')+'</b> 🪙</p>':'')+'<small style="color:var(--mute)">Keyingi darajagacha '+(100-pr)+' token · Testda to‘g‘ri +'+quizReward(3)+' · Xato −1</small>'+
     '</div>'+
     '<div class="sg" style="margin-bottom:14px">'+
-      '<div class="sc"><b>'+si.cur+'</b><small>Joriy marra 🔥</small></div>'+
-      '<div class="sc"><b>'+si.best+'</b><small>Eng uzun marra</small></div>'+
+      '<div class="sc"><b id="profileMarraStreak">'+si.cur+'</b><small>Joriy marra 🔥</small></div>'+
+      '<div class="sc"><b id="profileMarraBest">'+si.best+'</b><small>Eng uzun marra</small></div>'+
       '<div class="sc"><b>'+nq+'</b><small>Tugatilgan testlar</small></div>'+
-      '<div class="sc"><b>'+mins+'</b><small>Jami daqiqa</small></div>'+
+      '<div class="sc"><b id="profileMarraTime">'+mins+'</b><small>Jami daqiqa</small></div>'+
     '</div>'+
     '<div class="mc"><div class="mh"><b>Shaxsiy ma’lumotlar</b><small style="color:var(--mute)">✏️ — tahrirlash</small></div><div id="pic"></div></div>'+
     (adm?'<button type="button" class="navbtn" id="adm"><i>🛠️</i><span>Admin panel<small>Foydalanuvchilar, buyurtmalar, darslar</small></span><b>›</b></button>':'')+
@@ -3358,15 +3380,15 @@ function settings(){
 // ===== BOZOR =====
 var ST_TXT={pending:'⏳ Kutilmoqda',approved:'✅ Tasdiqlandi',done:'✅ Tasdiqlandi',rejected:'❌ Rad etildi'};
 function market(){
-  VK='ui';marraLocalIce();
+  VK='ui';marraLocalIce();marraPulse('state');
   var adm=isAdmin();
   var h='<button class="back" id="bk">‹ Profil</button><h2>Bozor 🛒</h2><p class="m">Tokenni olmosga almashtirishingiz mumkin. Pulli xaridlar hozircha yoqilmagan.</p>'+
     '<div class="mk gem"><span class="pro" style="background:linear-gradient(90deg,#8fe3ff,#a58bff)">💎 Olmos</span><h3 style="margin-top:8px">Sizda: <span id="gbal">'+gmBal()+'</span> 💎</h3>'+
       '<p class="m" style="margin:0 0 6px">Oddiy: A1 da dastlabki '+Math.max(BUILTIN.A1.length,FREE_A1)+' dars bepul, keyingilari 2 💎 · Pro / Plus: 1 💎 · Pro Plus: barchasi bepul.</p>'+
       GEM_PACKS.map(function(p){ return '<button class="btn alt gp"'+' disabled'+' data-n="'+p.n+'"><span>💎 '+p.n+' olmos</span><b>'+fm(p.p)+' so‘m</b></button>'; }).join('')+
       '<button class="btn" id="gx" style="margin-top:12px">🪙 '+GEM_TOKENS+' token → 1 💎</button>'+
-      '<small style="display:block;color:var(--mute);margin-top:6px">Tokeningiz: <span id="marketTokens">'+actLoad().xp+'</span> 🪙</small></div>'+
-    '<div class="mk"><h3>❄️ Muz</h3><p class="m">O‘tkazib yuborilgan kun marra uzilishidan saqlanadi. Har bir kun uchun 1 muz. Qoldiq: <b id="marketIce">'+streakInfo(sharedActivity()).ice+'</b> ❄️</p><button class="btn alt" id="marketBuyIce">100 🪙 → 1 ❄️</button></div>'+
+      '<small style="display:block;color:var(--mute);margin-top:6px">Dars tokeningiz: <span id="marketTokens">'+actLoad().xp+'</span> 🪙</small></div>'+
+    '<div class="mk"><h3>❄️ Muz</h3><p class="m">O‘tkazib yuborilgan kun marra uzilishidan saqlanadi. Har bir kun uchun 1 muz. Qoldiq: <b id="marketIce">'+marraIceCount()+'</b> ❄️ · Marra tangasi: <b id="marketMarraBalance">'+(marraState()?marraState().tokens:'—')+'</b> 🪙</p><button class="btn alt" id="marketBuyIce">100 🪙 → 1 ❄️</button></div>'+
     '<div class="mk pro"><span class="pro">💎 Pro Plus</span><h3 style="margin-top:8px">Pro Plus · 1 oy</h3>'+
       '<div class="pr">'+fm(PRICE_PRO)+' <small>so‘m / oyiga</small></div>'+
       '<p class="m" style="margin:0 0 8px">'+PRO_DAYS+' kun davomida barcha darslar ochiq, testlarda ×2 token va profilda yaltiroq moviy xalqa!'+
@@ -4632,7 +4654,7 @@ migrateAccountData();
 migratePending();
 
 show();
-restoreAuthAccount().then(cloudInit); startTimer();
+restoreAuthAccount().then(function(){cloudInit();marraPulse('state')}); startTimer();
 </script>
 <script>
 window.addEventListener("beforeinstallprompt",function(e){
