@@ -1,6 +1,6 @@
 const CACHE_PREFIX = 'arabicbek:' + self.registration.scope + ':';
-const CACHE_NAME = CACHE_PREFIX + 'v8';
-const STATIC_ASSETS = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon.svg', './audio/index.js', './arena.js', './arena.css'];
+const CACHE_NAME = CACHE_PREFIX + 'v9';
+const STATIC_ASSETS = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon.svg', './audio/index.js', './audio/bayna-index.js', './bayna-data.js', './arena.js', './arena.css'];
 const ASSET_URLS = new Set(STATIC_ASSETS.map(p => new URL(p, self.registration.scope).href));
 
 self.addEventListener('install', event => {
@@ -56,10 +56,10 @@ self.addEventListener('fetch', event => {
     })());
     return;
   }
-  if (url.pathname === audioPath+'index.js') {
+  if (url.pathname === audioPath+'index.js' || url.pathname === audioPath+'bayna-index.js') {
     event.respondWith(caches.open(CACHE_NAME).then(async cache => {
       try {const res=await fetch(req);if(res.ok)await cache.put(req,res.clone());return res;}
-      catch (_) {return (await cache.match(req)) || new Response('window.ARABICBEK_AUDIO={};',{headers:{'Content-Type':'application/javascript'}});}
+      catch (_) {return (await cache.match(req)) || new Response(url.pathname.endsWith('/bayna-index.js')?'window.BAYNA_AUDIO={};':'window.ARABICBEK_AUDIO={};',{headers:{'Content-Type':'application/javascript'}});}
     }));
     return;
   }
